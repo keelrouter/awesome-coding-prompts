@@ -8,18 +8,18 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-11-30 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-01 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 3 |
-| [`gemini`](#tag-gemini) | 2 |
-| [`codex`](#tag-codex) | 1 |
+| [`claude`](#tag-claude) | 2 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [按 Matt Pocock 的 5 条规则精简 Claude Code 配置](https://x.com/0xShoopy/status/2127485012765241455) — @0xShoopy · 55 likes · 2 reposts · 47 bookmarks
+- [给 CLAUDE.md「减重」的编辑提示词](https://x.com/martynov014/status/2127456549715300816) — @martynov014 · 25 likes · 1 reposts · 23 bookmarks
 - [Claude Code「再努力一点」SCORE 规则](https://x.com/martynov014/status/2127089734212325523) — @martynov014 · 27 likes · 1 reposts · 24 bookmarks
 - [按 Sonnet / Haiku / Opus 分工重组 Claude Code](https://x.com/fluixoo/status/2127096185831727355) — @fluixoo · 18 likes · 0 reposts · 11 bookmarks
 - [把编程 Agent 的会话标题自动整理进 CLAUDE.md](https://x.com/awe0_io/status/2127010634642678060) — @awe0_io · 4 likes · 0 reposts · 3 bookmarks
@@ -50,142 +50,84 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 - [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
 
+### 未标注模型
+
+- [提示词自审：歧义、默认假设与验收标准](https://x.com/ReignSwords/status/2127233190397931938) — @ReignSwords · 1 likes · 0 reposts · 0 bookmarks
+
 ## 最新收集 / Latest collection
 
+- **[2026-12-01](archive/2026-12-01.md)** — 3 条
 - **[2026-11-30](archive/2026-11-30.md)** — 5 条
 - **[2026-11-29](archive/2026-11-29.md)** — 1 条
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-11-30 精选
+### 2026-12-01 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-11-30.md](archive/2026-11-30.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-01.md](archive/2026-12-01.md)。下方长提示词只展示节选。
 
-当日仍有不少高互动编程帖只有方法论、外链或「完整提示词在回复/图片里」，最终收录 5 条可复制正文。
+当日仍有不少高互动编程帖只有方法论、外链、图片卡片或「完整提示词在回复/图片里」，最终收录 3 条可复制正文。
 
-### 用 Gemini 搭建交互式 3D 房屋可视化系统
+### 按 Matt Pocock 的 5 条规则精简 Claude Code 配置
 
-- **模型 tags：** `gemini`
-- **来源：** [https://x.com/yyyole/status/2127031729731076265](https://x.com/yyyole/status/2127031729731076265)
-- **作者：** [@yyyole](https://x.com/yyyole)
-- 同组回复：https://x.com/yyyole/status/2127031734860763312
-- **热度：** 20 likes · 2 reposts · 29 bookmarks
-- **发布时间：** 2026-11-29 21:27 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/0xShoopy/status/2127485012765241455](https://x.com/0xShoopy/status/2127485012765241455)
+- **作者：** [@0xShoopy](https://x.com/0xShoopy)
+- 所属讨论串：https://x.com/0xShoopy/status/2127485012765241455
+- 同组回复：https://x.com/0xShoopy/status/2127541568336973919
+- **热度：** 55 likes · 2 reposts · 47 bookmarks
+- **发布时间：** 2026-12-01 03:28 CST (UTC+8)
+- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> 交互式 3D 房屋建筑可视化系统
-> 请使用 Three.js、WebGL 及相关前端技术，构建一个完整、精美、可交互的 3D 房屋建筑可视化系统。
-> 你需要自主完成项目设计、程序开发、三维建模、材质制作、灯光配置、交互实现、浏览器测试、问题修复及最终交付。
-> 这是一份面向建筑师、室内设计师、房地产开发商及普通房屋业主的可复用开发任务，必须同时支持使用现有参考房屋模板，以及根据用户提供的户型图和设计需求创建完全不同的自定义房屋。
-> 最终作品必须是真实可运行、可自由交互、可独立部署的三维建筑展示系统，具备专业建筑可视化软件的品质。
+> ```
+> Apply Matt Pocock's 5 limit rules to my setup. Read first, change nothing until I say OK.
 >
-> 【第一步：确认房屋方案】
-> 在开始设计、编写代码或部署之前，先询问用户：
-> “你希望使用现有的精装修房屋模板，还是根据自己的户型图和设计需求创建专属的 3D 房屋？”
-> 提供两个选项：
-> - A. 使用参考案例中的现有房屋模板。
-> - B. 创建自己的 3D 房屋。
-> 等待用户选择后再开始执行对应任务。
-> 如果用户已经明确选择方案，或者已经提供户型图及具体设计要求，则直接进入对应开发流程，无需重复询问。
-> 这一选择应当在 AI 对话中完成，不需要将其制作成最终网站的启动页面。
+> 1. CLAUDE.md: list every line (repo and ~/.claude). Mark each KEEP only if you could not find it by reading the repo and you need it in every session. Show me the cut version. His entire CLAUDE.md is 6 words.
 >
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
 
-### Claude Code「再努力一点」SCORE 规则
+### 给 CLAUDE.md「减重」的编辑提示词
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/martynov014/status/2127089734212325523](https://x.com/martynov014/status/2127089734212325523)
+- **来源：** [https://x.com/martynov014/status/2127456549715300816](https://x.com/martynov014/status/2127456549715300816)
 - **作者：** [@martynov014](https://x.com/martynov014)
-- 同组回复：https://x.com/martynov014/status/2127089737156657458
-- **热度：** 27 likes · 1 reposts · 24 bookmarks
-- **发布时间：** 2026-11-30 01:18 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+- 所属讨论串：https://x.com/martynov014/status/2127456549715300816
+- 同组回复：https://x.com/martynov014/status/2127456552588341275
+- **热度：** 25 likes · 1 reposts · 23 bookmarks
+- **发布时间：** 2026-12-01 01:35 CST (UTC+8)
+- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Work as the owner of this codebase, not a contractor. You own its quality after this task ends. Use SCORE as the label for every progress report.
+> Work as the editor of my CLAUDE.md. Newer models need fewer instructions. Cut it down without losing anything the model still needs. Use CUT as the label for every change.
 >
-> <ambition>
-> Aim for the 10% improvement, not the 0.1% one. Before you drop an idea as too big or too slow, try a small version and measure it. Never talk yourself out of a change with an estimate you did not test.
-> If you notice a rule you made up that limits the task, say it in one line and drop it unless I confirm it.
-> </ambition>
+> <audit>
+> Read CLAUDE.md line by line. For each rule ask: would the model do this anyway without being told? If yes, mark it CUT.
+> Keep only what is specific to this repo: commands, paths, naming, and things that broke before.
+> </audit>
 >
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+> …（全文见 [archive/2026-12-01.md](archive/2026-12-01.md)）
 
-### 按 Sonnet / Haiku / Opus 分工重组 Claude Code
+### 提示词自审：歧义、默认假设与验收标准
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/fluixoo/status/2127096185831727355](https://x.com/fluixoo/status/2127096185831727355)
-- **作者：** [@fluixoo](https://x.com/fluixoo)
-- **热度：** 18 likes · 0 reposts · 11 bookmarks
-- **发布时间：** 2026-11-30 01:43 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/ReignSwords/status/2127233190397931938](https://x.com/ReignSwords/status/2127233190397931938)
+- **作者：** [@ReignSwords](https://x.com/ReignSwords)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-11-30 10:48 CST (UTC+8)
+- **收集时间：** 2026-12-01 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Reconfigure my Claude Code setup around this tree:
-> 1. Run the main session on Sonnet 5.5 with Opus 5.5 as advisor.
-> 2. Create three Haiku 5.5 subagents in .claude/agents: search (maps the repo), grep (finds call sites), audit (checks the diff).
-> 3. Set isolation: worktree on audit so its checks never touch my working branch.
-> 4. Add one rule to CLAUDE.md: delegate every repo search and test run to the Haiku subagents to keep the main context small.
+> 【提示词自审】
+> 在动手之前，先审一遍我下面这段提示词，别急着执行。只挑 3 类毛病，每类最多说 2 条：1. 歧义：哪句话能读出两种意思；2. 默认假设：我默认你知道、其实你不知道的东西；3. 缺验收标准：做到什么样算好，我没说清的。挑完先别改，等我回你再动手。
 >
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
-
-### 把编程 Agent 的会话标题自动整理进 CLAUDE.md
-
-- **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/awe0_io/status/2127010634642678060](https://x.com/awe0_io/status/2127010634642678060)
-- **作者：** [@awe0_io](https://x.com/awe0_io)
-- 同组回复：https://x.com/awe0_io/status/2127010701097189456
-- **热度：** 4 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-11-29 20:03 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> 请帮我把这个工具里的对话（会话/线程）整理清楚，并让以后的新对话自动按同一规则整理。目标是：在侧栏或对话列表里，一眼就能看到每个对话的创建时间、要解决的问题属于哪一类、现在处理到哪一步。
+> ---
+> [粘贴你的提示词]
 >
-> ## 一、标题格式
->
-> `MMDD 状态｜大类｜具体事项`
->
-> 例：`1124 🙋待决策｜测试｜登录权益审查未提交`
->
-> - MMDD：对话的创建日期，用我所在时区。定下后不再改。
-> - 状态，只用这 6 个：
->   - 🙋待决策：需要我拍板（要不要提交、选哪个方案）
->   - 🙋待验收：做完了，需要我亲自测试或查看
->   - 🙋待操作：需要我亲手做（交接给别的工具、登录、付款、删文件）
->   - 进行中：AI 还在做，或者下一轮接着做
->   - 等待中：在等外部（审核、别的工具、别人）
->   - ✅已完成：已经收尾，等我确认后归档
->   只有需要我动手的状态才加 🙋，这样一眼就能看出哪些事在等我。
-> - 大类：问题属于哪一类，用 2 个字。同一个项目只用一套，最多 5 类（例如：功能 / 官网 / 发布 / 测试 / 运营）。
-> - 具体事项：不超过 12 个字，写这个对话要解决的问题。已经有结论的，也可以写结论。
->
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
-
-### 用 Gemini 在本地搭一套类 TradingView 交易终端
-
-- **模型 tags：** `gemini`
-- **来源：** [https://x.com/51bodila/status/2127151682652197070](https://x.com/51bodila/status/2127151682652197070)
-- **作者：** [@51bodila](https://x.com/51bodila)
-- **热度：** 3 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-11-30 05:24 CST (UTC+8)
-- **收集时间：** 2026-11-30 09:28 CST (UTC+8)
-
-**提示词正文：**
-
-> You are Gemini 4 Neon in Antigravity. Build me a free local trading terminal that looks and works like a dark TradingView screen. Use 2 open-source repos as the core:
-> - OpenBB for all market data
-> - Lightweight Charts by TradingView for every chart
->
-> STACK
-> - Backend: Python 3.11 + FastAPI. pip install openbb ccxt vectorbt fastapi uvicorn python-dotenv. If an OpenBB provider is missing, install its openbb-<provider> extension.
->
-> …（全文见 [archive/2026-11-30.md](archive/2026-11-30.md)）
+> 关键一句：挑完先别改。让 AI 直接改，它会顺手把你的原意也改了；先看它挑的毛病，你点头它再动。
 
 ## 收录标准 / Criteria
 
