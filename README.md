@@ -8,25 +8,22 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-03 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-04 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
+| [`claude`](#tag-claude) | 3 |
+| [`codex`](#tag-codex) | 1 |
 | [`gemini`](#tag-gemini) | 1 |
+| [`minimax`](#tag-minimax) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
-### <a id="tag-gemini"></a>`gemini`
-
-- [用 Gemini / Antigravity 在本机安装可离线使用的私有模型](https://x.com/AIExplorerTim/status/2127973032618819749) — @AIExplorerTim · 20 likes · 5 reposts · 32 bookmarks
-- [给全局 CLAUDE.md 减负并控制上下文消耗的一组规则](https://x.com/EXM7777/status/2127764737677205845) — @EXM7777 · 265 likes · 15 reposts · 529 bookmarks
-- [用 Gemini 搭建交互式 3D 房屋可视化系统](https://x.com/yyyole/status/2127031729731076265) — @yyyole · 20 likes · 2 reposts · 29 bookmarks
-- [用 Gemini 在本地搭一套类 TradingView 交易终端](https://x.com/51bodila/status/2127151682652197070) — @51bodila · 3 likes · 0 reposts · 1 bookmarks
-- [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
-- [新模型发布时审计代码库的提示词](https://x.com/Mack_Levine_/status/2126279619397742651) — @Mack_Levine_ · 2 likes · 0 reposts · 1 bookmarks
-
 ### <a id="tag-claude"></a>`claude`
 
+- [把本机 Claude Code 工作区迁移到 Gemini 4 Neon 的分步提示词](https://x.com/Mr_Buzzoni/status/2128379456062693695) — @Mr_Buzzoni · 41 likes · 4 reposts · 40 bookmarks
+- [长任务中用规则台账防止 Agent 悄悄改写需求](https://x.com/LimestoneHQ/status/2128482339990946058) — @LimestoneHQ · 18 likes · 4 reposts · 30 bookmarks
+- [CLAUDE.md 片段：用 ASD-STE100 并只汇报变更](https://x.com/asifhossainn/status/2128517324105752593) — @asifhossainn · 2 likes · 0 reposts · 0 bookmarks
 - [给全局 CLAUDE.md 减负并控制上下文消耗的一组规则](https://x.com/EXM7777/status/2127764737677205845) — @EXM7777 · 265 likes · 15 reposts · 529 bookmarks
 - [用 Claude Opus 在 Blender 里复刻动漫女剑士的分阶段提示词](https://x.com/0xOrionVega/status/2127839045715923159) — @0xOrionVega · 32 likes · 2 reposts · 33 bookmarks
 - [清点并精简 CLAUDE.md / AGENTS.md 的五步提示词](https://x.com/laopai1990/status/2127927298070659263) — @laopai1990 · 4 likes · 0 reposts · 1 bookmarks
@@ -44,9 +41,24 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [长任务中用规则台账防止 Agent 悄悄改写需求](https://x.com/LimestoneHQ/status/2128482339990946058) — @LimestoneHQ · 18 likes · 4 reposts · 30 bookmarks
 - [清点并精简 CLAUDE.md / AGENTS.md 的五步提示词](https://x.com/laopai1990/status/2127927298070659263) — @laopai1990 · 4 likes · 0 reposts · 1 bookmarks
 - [把编程 Agent 的会话标题自动整理进 CLAUDE.md](https://x.com/awe0_io/status/2127010634642678060) — @awe0_io · 4 likes · 0 reposts · 3 bookmarks
 - [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
+
+### <a id="tag-gemini"></a>`gemini`
+
+- [把本机 Claude Code 工作区迁移到 Gemini 4 Neon 的分步提示词](https://x.com/Mr_Buzzoni/status/2128379456062693695) — @Mr_Buzzoni · 41 likes · 4 reposts · 40 bookmarks
+- [用 Gemini / Antigravity 在本机安装可离线使用的私有模型](https://x.com/AIExplorerTim/status/2127973032618819749) — @AIExplorerTim · 20 likes · 5 reposts · 32 bookmarks
+- [给全局 CLAUDE.md 减负并控制上下文消耗的一组规则](https://x.com/EXM7777/status/2127764737677205845) — @EXM7777 · 265 likes · 15 reposts · 529 bookmarks
+- [用 Gemini 搭建交互式 3D 房屋可视化系统](https://x.com/yyyole/status/2127031729731076265) — @yyyole · 20 likes · 2 reposts · 29 bookmarks
+- [用 Gemini 在本地搭一套类 TradingView 交易终端](https://x.com/51bodila/status/2127151682652197070) — @51bodila · 3 likes · 0 reposts · 1 bookmarks
+- [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
+- [新模型发布时审计代码库的提示词](https://x.com/Mack_Levine_/status/2126279619397742651) — @Mack_Levine_ · 2 likes · 0 reposts · 1 bookmarks
+
+### <a id="tag-minimax"></a>`minimax`
+
+- [MiniMax M4：单文件 HTML 鹈鹕骑自行车（SVG 短测与 Three.js 完整版）](https://x.com/meishengsimon/status/2128574048095649793) — @meishengsimon · 12 likes · 0 reposts · 2 bookmarks
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
@@ -62,6 +74,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-04](archive/2026-12-04.md)** — 4 条
 - **[2026-12-03](archive/2026-12-03.md)** — 1 条
 - **[2026-12-02](archive/2026-12-02.md)** — 3 条
 - **[2026-12-01](archive/2026-12-01.md)** — 3 条
@@ -70,50 +83,88 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-03 精选
+### 2026-12-04 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-03.md](archive/2026-12-03.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-04.md](archive/2026-12-04.md)。下方长提示词只展示节选。
 
-当日大量高互动编程帖只有论文、产品发布、外链或「完整提示词在图/礼包里」，最终从作者自回拼接收录 1 条可复制正文。
+当日大量高互动编程帖仍是产品发布、方法论或外链，最终收录 4 条可复制正文。
 
-### 用 Gemini / Antigravity 在本机安装可离线使用的私有模型
+### 把本机 Claude Code 工作区迁移到 Gemini 4 Neon 的分步提示词
 
-- **模型 tags：** `gemini`
-- **来源：** [https://x.com/AIExplorerTim/status/2127973032618819749](https://x.com/AIExplorerTim/status/2127973032618819749)
-- **作者：** [@AIExplorerTim](https://x.com/AIExplorerTim)
-- 所属讨论串：https://x.com/AIExplorerTim/status/2127973032618819749
-- 同组回复：https://x.com/AIExplorerTim/status/2127973034384650405
-- 同组回复：https://x.com/AIExplorerTim/status/2127973036280385629
-- 同组回复：https://x.com/AIExplorerTim/status/2127973038251782604
-- 同组回复：https://x.com/AIExplorerTim/status/2127973040197972247
-- 同组回复：https://x.com/AIExplorerTim/status/2127973042290847774
-- 同组回复：https://x.com/AIExplorerTim/status/2127973044383781071
-- 同组回复：https://x.com/AIExplorerTim/status/2127973046279655672
-- **热度：** 20 likes · 5 reposts · 32 bookmarks
-- **发布时间：** 2026-12-02 11:48 CST (UTC+8)
-- **收集时间：** 2026-12-03 09:23 CST (UTC+8)
+- **模型 tags：** `claude` `gemini`
+- **来源：** [https://x.com/Mr_Buzzoni/status/2128379456062693695](https://x.com/Mr_Buzzoni/status/2128379456062693695)
+- **作者：** [@Mr_Buzzoni](https://x.com/Mr_Buzzoni)
+- **热度：** 41 likes · 4 reposts · 40 bookmarks
+- **发布时间：** 2026-12-03 14:43 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
 
 **提示词正文：**
 
-> 1️⃣ 打开 Antigravity，粘贴这段
+> Port every Claude Code workspace on this machine to Gemini 4 Neon in the Gemini CLI.
+> ~/.claude and every .claude/ folder are read only: create new files, never edit or delete old ones.
 >
-> "在我电脑上装一个我这台机器扛得住的最强私有、无审查 AI，断网也能用。先装聊天。图片功能只在机器撑得住时才装。
+> 1. FIND
+> List every workspace in ~/.claude/projects/ with its project path, session count, last activity and size. Stop and wait for my OK.
 >
-> 你在云端电脑上做调研，装到我这台机器上。模型只在我本机运行。
+> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+
+### 长任务中用规则台账防止 Agent 悄悄改写需求
+
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/LimestoneHQ/status/2128482339990946058](https://x.com/LimestoneHQ/status/2128482339990946058)
+- **作者：** [@LimestoneHQ](https://x.com/LimestoneHQ)
+- **热度：** 18 likes · 4 reposts · 30 bookmarks
+- **发布时间：** 2026-12-03 21:31 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+
+**提示词正文：**
+
+> Work on [task] on a new branch. Never push or merge. Keep a rules ledger as you work.
+> 1. Before starting, turn my request into a numbered checklist. Show it to me and wait for my OK.
+> 2. Record every rule you make for yourself in .scratch/RULES.md, including assumptions, limits and decisions to never do something. For each rule, give the reason and the step where you made it. Add .scratch/ to the file that git rev-parse --git-path info/exclude prints, so it never gets committed.
 >
-> 我机器上的每条命令都要经过终端审批，设为「始终询问」。执行前先给我看。"
+> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+
+### MiniMax M4：单文件 HTML 鹈鹕骑自行车（SVG 短测与 Three.js 完整版）
+
+- **模型 tags：** `minimax`
+- **来源：** [https://x.com/meishengsimon/status/2128574048095649793](https://x.com/meishengsimon/status/2128574048095649793)
+- **作者：** [@meishengsimon](https://x.com/meishengsimon)
+- 所属讨论串：https://x.com/meishengsimon/status/2128574048095649793
+- 同组回复：https://x.com/meishengsimon/status/2128574274147692939
+- **热度：** 12 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-04 03:36 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+
+**提示词正文：**
+
+> 【短测试提示词】
 >
-> 2️⃣ 让它看你的机器
+> 编写单文件HTML，内含SVG动画：卡通鹈鹕（白/浅黄色、大喉囊）骑带辐条自行车，车轮旋转、腿部踩踏板、背景后移模拟移动，纯CSS Keyframes控制，无外部库
 >
-> 继续粘贴：
+> 【完整单文件 Three.js 提示词】
 >
-> "1. 带我到命令审批设置，设为「始终询问」。
-> 2. 用只读命令读取我的设备：系统、内存、显卡及其显存、剩余磁盘。
-> 3. 预算：NVIDIA 或 AMD 显卡，按显存算。Apple Silicon 的 Mac，按内存的三分之二。没有显卡，按内存的一半，并提醒我会很慢。模型要在这个预算里留出 2 GB 空闲、磁盘留 10 GB，才算装得下。"
+> 一次性交付一个可直接在现代浏览器打开的完整单文件 HTML（从 <!DOCTYPE html> 到 </html>）。用 Three.js（建议 r160）做精致可交互的 3D 场景；three.js 与 OrbitControls 内联进文件（可带 CDN 兜底），禁止外部图片/模型/字体/纹理资源，所有贴图用 Canvas/程序化生成。风格：写实偏插画，不要 cel-shade、不要低多边形玩具感、不要圆球堆砌角色。
 >
-> 3️⃣ 让它选模型
+> 【核心题材】
+> 一只可辨认的成年白鹈鹕，真实骑自行车前进。必须一眼读出：长勺状喙 + 丰满褶皱大喉囊、叠瓦羽毛、黑白翼缘、四趾全蹼足；自行车是复古旅行车气质，后货架可带藤篓与几条湿亮的鱼作为点缀。
 >
-> …（全文见 [archive/2026-12-03.md](archive/2026-12-03.md)）
+> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+
+### CLAUDE.md 片段：用 ASD-STE100 并只汇报变更
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/asifhossainn/status/2128517324105752593](https://x.com/asifhossainn/status/2128517324105752593)
+- **作者：** [@asifhossainn](https://x.com/asifhossainn)
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-03 23:50 CST (UTC+8)
+- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+
+**提示词正文：**
+
+> Use ASD-STE100 Simplified Technical English. Audit and red team your assumptions internally. Execute, verify, and report only what changed and any unresolved issues.
+>
+> Maximum reasoning depth. Minimum output length.
 
 ## 收录标准 / Criteria
 
