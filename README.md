@@ -8,19 +8,20 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-04 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-05 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
 | [`claude`](#tag-claude) | 3 |
-| [`codex`](#tag-codex) | 1 |
-| [`gemini`](#tag-gemini) | 1 |
-| [`minimax`](#tag-minimax) | 1 |
+| [`cursor`](#tag-cursor) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [重构前只读审计代码库的提示词](https://x.com/TestedByLeo/status/2128851833141534911) — @TestedByLeo · 0 likes · 0 reposts · 0 bookmarks
+- [根据仓库起草 CLAUDE.md 的提示词](https://x.com/AIBrainDaily/status/2128912954108056041) — @AIBrainDaily · 0 likes · 0 reposts · 0 bookmarks
+- [审计 CLAUDE.md 与 MCP 工具链噪音的提示词](https://x.com/Yuanxianling/status/2128985164776931424) — @Yuanxianling · 0 likes · 0 reposts · 0 bookmarks
 - [把本机 Claude Code 工作区迁移到 Gemini 4 Neon 的分步提示词](https://x.com/Mr_Buzzoni/status/2128379456062693695) — @Mr_Buzzoni · 41 likes · 4 reposts · 40 bookmarks
 - [长任务中用规则台账防止 Agent 悄悄改写需求](https://x.com/LimestoneHQ/status/2128482339990946058) — @LimestoneHQ · 18 likes · 4 reposts · 30 bookmarks
 - [CLAUDE.md 片段：用 ASD-STE100 并只汇报变更](https://x.com/asifhossainn/status/2128517324105752593) — @asifhossainn · 2 likes · 0 reposts · 0 bookmarks
@@ -38,6 +39,11 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - [CLAUDE.md 片段：每个回复结尾加 80/20 Summary](https://x.com/girish_builds/status/2126217723927544082) — @girish_builds · 1 likes · 0 reposts · 0 bookmarks
 - [Claude Code Auto Mode 配置完整提示词](https://x.com/HoodieFade_/status/2126064007530557797) — @HoodieFade_ · 0 likes · 0 reposts · 0 bookmarks
 - [把 Obsidian 仓库当作 Claude 记忆的设置提示词](https://x.com/CyberSpartanX/status/2125961180107723034) — @CyberSpartanX · 0 likes · 0 reposts · 0 bookmarks
+
+### <a id="tag-cursor"></a>`cursor`
+
+- [重构前只读审计代码库的提示词](https://x.com/TestedByLeo/status/2128851833141534911) — @TestedByLeo · 0 likes · 0 reposts · 0 bookmarks
+- [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
 
 ### <a id="tag-codex"></a>`codex`
 
@@ -64,16 +70,14 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 - [新模型发布时审计代码库的提示词](https://x.com/Mack_Levine_/status/2126279619397742651) — @Mack_Levine_ · 2 likes · 0 reposts · 1 bookmarks
 
-### <a id="tag-cursor"></a>`cursor`
-
-- [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
-
 ### 未标注模型
 
+- [Antigravity 防超时自动续跑规则](https://x.com/Tan2Here/status/2128751577112711412) — @Tan2Here · 0 likes · 0 reposts · 2 bookmarks
 - [提示词自审：歧义、默认假设与验收标准](https://x.com/ReignSwords/status/2127233190397931938) — @ReignSwords · 1 likes · 0 reposts · 0 bookmarks
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-05](archive/2026-12-05.md)** — 4 条
 - **[2026-12-04](archive/2026-12-04.md)** — 4 条
 - **[2026-12-03](archive/2026-12-03.md)** — 1 条
 - **[2026-12-02](archive/2026-12-02.md)** — 3 条
@@ -83,88 +87,73 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-04 精选
+### 2026-12-05 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-04.md](archive/2026-12-04.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-05.md](archive/2026-12-05.md)。下方长提示词只展示节选。
 
-当日大量高互动编程帖仍是产品发布、方法论或外链，最终收录 4 条可复制正文。
+当日大量高互动编程帖仍是产品发布、方法论、销售向「Paste this prompt」串或无可复制正文，最终收录 4 条可复制正文。
 
-### 把本机 Claude Code 工作区迁移到 Gemini 4 Neon 的分步提示词
+### Antigravity 防超时自动续跑规则
 
-- **模型 tags：** `claude` `gemini`
-- **来源：** [https://x.com/Mr_Buzzoni/status/2128379456062693695](https://x.com/Mr_Buzzoni/status/2128379456062693695)
-- **作者：** [@Mr_Buzzoni](https://x.com/Mr_Buzzoni)
-- **热度：** 41 likes · 4 reposts · 40 bookmarks
-- **发布时间：** 2026-12-03 14:43 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
-
-**提示词正文：**
-
-> Port every Claude Code workspace on this machine to Gemini 4 Neon in the Gemini CLI.
-> ~/.claude and every .claude/ folder are read only: create new files, never edit or delete old ones.
->
-> 1. FIND
-> List every workspace in ~/.claude/projects/ with its project path, session count, last activity and size. Stop and wait for my OK.
->
-> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
-
-### 长任务中用规则台账防止 Agent 悄悄改写需求
-
-- **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/LimestoneHQ/status/2128482339990946058](https://x.com/LimestoneHQ/status/2128482339990946058)
-- **作者：** [@LimestoneHQ](https://x.com/LimestoneHQ)
-- **热度：** 18 likes · 4 reposts · 30 bookmarks
-- **发布时间：** 2026-12-03 21:31 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/Tan2Here/status/2128751577112711412](https://x.com/Tan2Here/status/2128751577112711412)
+- **作者：** [@Tan2Here](https://x.com/Tan2Here)
+- **热度：** 0 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-04 15:21 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Work on [task] on a new branch. Never push or merge. Keep a rules ledger as you work.
-> 1. Before starting, turn my request into a numbered checklist. Show it to me and wait for my OK.
-> 2. Record every rule you make for yourself in .scratch/RULES.md, including assumptions, limits and decisions to never do something. For each rule, give the reason and the step where you made it. Add .scratch/ to the file that git rev-parse --git-path info/exclude prints, so it never gets committed.
+> [Anti-Timeout Execution Rules - Auto-Continue]
+> To prevent stream timeouts or context overload, finish the remaining tasks autonomously without pausing:
 >
-> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+> 1. Targeted reads only: Never scan the whole repo. Read only the target file + 1–2 directly related files right before editing.
+> 2. One file per step: Create or edit strictly 1 file per step. Move immediately to the next once written.
+>
+> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
 
-### MiniMax M4：单文件 HTML 鹈鹕骑自行车（SVG 短测与 Three.js 完整版）
+### 重构前只读审计代码库的提示词
 
-- **模型 tags：** `minimax`
-- **来源：** [https://x.com/meishengsimon/status/2128574048095649793](https://x.com/meishengsimon/status/2128574048095649793)
-- **作者：** [@meishengsimon](https://x.com/meishengsimon)
-- 所属讨论串：https://x.com/meishengsimon/status/2128574048095649793
-- 同组回复：https://x.com/meishengsimon/status/2128574274147692939
-- **热度：** 12 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-04 03:36 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+- **模型 tags：** `claude` `cursor`
+- **来源：** [https://x.com/TestedByLeo/status/2128851833141534911](https://x.com/TestedByLeo/status/2128851833141534911)
+- **作者：** [@TestedByLeo](https://x.com/TestedByLeo)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-04 22:00 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> 【短测试提示词】
->
-> 编写单文件HTML，内含SVG动画：卡通鹈鹕（白/浅黄色、大喉囊）骑带辐条自行车，车轮旋转、腿部踩踏板、背景后移模拟移动，纯CSS Keyframes控制，无外部库
->
-> 【完整单文件 Three.js 提示词】
->
-> 一次性交付一个可直接在现代浏览器打开的完整单文件 HTML（从 <!DOCTYPE html> 到 </html>）。用 Three.js（建议 r160）做精致可交互的 3D 场景；three.js 与 OrbitControls 内联进文件（可带 CDN 兜底），禁止外部图片/模型/字体/纹理资源，所有贴图用 Canvas/程序化生成。风格：写实偏插画，不要 cel-shade、不要低多边形玩具感、不要圆球堆砌角色。
->
-> 【核心题材】
-> 一只可辨认的成年白鹈鹕，真实骑自行车前进。必须一眼读出：长勺状喙 + 丰满褶皱大喉囊、叠瓦羽毛、黑白翼缘、四趾全蹼足；自行车是复古旅行车气质，后货架可带藤篓与几条湿亮的鱼作为点缀。
->
-> …（全文见 [archive/2026-12-04.md](archive/2026-12-04.md)）
+> Read-only. Do not edit any files.
+> 1. Find implicit state machines, duplicated helpers, and stale fallbacks across this repo
+> 2. List any file over 400 lines doing two unrelated jobs
+> 3. Flag missing edge-case tests in core paths
+> Give me a prioritized fix plan in under 20 lines.
 
-### CLAUDE.md 片段：用 ASD-STE100 并只汇报变更
+### 根据仓库起草 CLAUDE.md 的提示词
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/asifhossainn/status/2128517324105752593](https://x.com/asifhossainn/status/2128517324105752593)
-- **作者：** [@asifhossainn](https://x.com/asifhossainn)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-03 23:50 CST (UTC+8)
-- **收集时间：** 2026-12-04 09:22 CST (UTC+8)
+- **来源：** [https://x.com/AIBrainDaily/status/2128912954108056041](https://x.com/AIBrainDaily/status/2128912954108056041)
+- **作者：** [@AIBrainDaily](https://x.com/AIBrainDaily)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-05 02:02 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Use ASD-STE100 Simplified Technical English. Audit and red team your assumptions internally. Execute, verify, and report only what changed and any unresolved issues.
->
-> Maximum reasoning depth. Minimum output length.
+> Read this repo and draft a CLAUDE.md: project goals, folder map, coding style, test command, and 3 things you must never do.
+
+### 审计 CLAUDE.md 与 MCP 工具链噪音的提示词
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/Yuanxianling/status/2128985164776931424](https://x.com/Yuanxianling/status/2128985164776931424)
+- **作者：** [@Yuanxianling](https://x.com/Yuanxianling)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-05 06:49 CST (UTC+8)
+- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Audit my CLAUDE.md, local configs, skills, and MCP toolchain for silent context noise, overlapping tool schemas, and slow handoffs. List what is bloated or misconfigured, and propose a minimal cleanup plan before editing anything.
 
 ## 收录标准 / Criteria
 
