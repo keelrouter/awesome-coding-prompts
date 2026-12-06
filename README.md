@@ -8,17 +8,22 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-05 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-06 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
 | [`claude`](#tag-claude) | 3 |
-| [`cursor`](#tag-cursor) | 1 |
+| [`cursor`](#tag-cursor) | 2 |
+| [`codex`](#tag-codex) | 1 |
+
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [Claude：先对账再做数据决策的分析提示词](https://x.com/LimestoneHQ/status/2129200114128552407) — @LimestoneHQ · 33 likes · 21 reposts · 24 bookmarks
+- [检查 CLI 在 Agent / SSH / CI 等场景下的登录行为](https://x.com/andrelandgraf/status/2129381148178645149) — @andrelandgraf · 4 likes · 0 reposts · 1 bookmarks
+- [只读审计 AGENTS.md / CLAUDE.md / rules 的中文提示词](https://x.com/xiangxiang103/status/2129070852780224789) — @xiangxiang103 · 1 likes · 0 reposts · 1 bookmarks
 - [重构前只读审计代码库的提示词](https://x.com/TestedByLeo/status/2128851833141534911) — @TestedByLeo · 0 likes · 0 reposts · 0 bookmarks
 - [根据仓库起草 CLAUDE.md 的提示词](https://x.com/AIBrainDaily/status/2128912954108056041) — @AIBrainDaily · 0 likes · 0 reposts · 0 bookmarks
 - [审计 CLAUDE.md 与 MCP 工具链噪音的提示词](https://x.com/Yuanxianling/status/2128985164776931424) — @Yuanxianling · 0 likes · 0 reposts · 0 bookmarks
@@ -42,11 +47,14 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [检查 CLI 在 Agent / SSH / CI 等场景下的登录行为](https://x.com/andrelandgraf/status/2129381148178645149) — @andrelandgraf · 4 likes · 0 reposts · 1 bookmarks
+- [只读审计 AGENTS.md / CLAUDE.md / rules 的中文提示词](https://x.com/xiangxiang103/status/2129070852780224789) — @xiangxiang103 · 1 likes · 0 reposts · 1 bookmarks
 - [重构前只读审计代码库的提示词](https://x.com/TestedByLeo/status/2128851833141534911) — @TestedByLeo · 0 likes · 0 reposts · 0 bookmarks
 - [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
 
 ### <a id="tag-codex"></a>`codex`
 
+- [检查 CLI 在 Agent / SSH / CI 等场景下的登录行为](https://x.com/andrelandgraf/status/2129381148178645149) — @andrelandgraf · 4 likes · 0 reposts · 1 bookmarks
 - [长任务中用规则台账防止 Agent 悄悄改写需求](https://x.com/LimestoneHQ/status/2128482339990946058) — @LimestoneHQ · 18 likes · 4 reposts · 30 bookmarks
 - [清点并精简 CLAUDE.md / AGENTS.md 的五步提示词](https://x.com/laopai1990/status/2127927298070659263) — @laopai1990 · 4 likes · 0 reposts · 1 bookmarks
 - [把编程 Agent 的会话标题自动整理进 CLAUDE.md](https://x.com/awe0_io/status/2127010634642678060) — @awe0_io · 4 likes · 0 reposts · 3 bookmarks
@@ -77,6 +85,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-06](archive/2026-12-06.md)** — 3 条
 - **[2026-12-05](archive/2026-12-05.md)** — 4 条
 - **[2026-12-04](archive/2026-12-04.md)** — 4 条
 - **[2026-12-03](archive/2026-12-03.md)** — 1 条
@@ -87,73 +96,73 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-05 精选
+### 2026-12-06 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-05.md](archive/2026-12-05.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-06.md](archive/2026-12-06.md)。下方长提示词只展示节选。
 
-当日大量高互动编程帖仍是产品发布、方法论、销售向「Paste this prompt」串或无可复制正文，最终收录 4 条可复制正文。
+当日大量高互动编程帖仍是产品发布、方法论、系统提示词外链或销售向「Paste this prompt」导流，没有可复制正文，已如实少收，最终收录 3 条。
 
-### Antigravity 防超时自动续跑规则
+### Claude：先对账再做数据决策的分析提示词
 
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/Tan2Here/status/2128751577112711412](https://x.com/Tan2Here/status/2128751577112711412)
-- **作者：** [@Tan2Here](https://x.com/Tan2Here)
-- **热度：** 0 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-04 15:21 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/LimestoneHQ/status/2129200114128552407](https://x.com/LimestoneHQ/status/2129200114128552407)
+- **作者：** [@LimestoneHQ](https://x.com/LimestoneHQ)
+- 所属讨论串：完整提示词见作者自回 https://x.com/LimestoneHQ/status/2129200126279528797
+- 同组回复：https://x.com/LimestoneHQ/status/2129200126279528797
+- **热度：** 33 likes · 21 reposts · 24 bookmarks
+- **发布时间：** 2026-12-05 21:04 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> [Anti-Timeout Execution Rules - Auto-Continue]
-> To prevent stream timeouts or context overload, finish the remaining tasks autonomously without pausing:
+> I need to decide: [DECISION]. The data is attached.
+> 1. Before analyzing the data, check the date range and look for missing months or days, duplicate rows, partial periods and totals that don't match. Reconcile one total to [A NUMBER I KNOW, like last month's revenue]. If it doesn't match, stop and show me the gap.
+> 2. Propose the 3 numbers that matter most for this decision. Define each one by its formula, columns and filters, then wait for my pick.
 >
-> 1. Targeted reads only: Never scan the whole repo. Read only the target file + 1–2 directly related files right before editing.
-> 2. One file per step: Create or edit strictly 1 file per step. Move immediately to the next once written.
 >
-> …（全文见 [archive/2026-12-05.md](archive/2026-12-05.md)）
+> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
 
-### 重构前只读审计代码库的提示词
+### 检查 CLI 在 Agent / SSH / CI 等场景下的登录行为
+
+- **模型 tags：** `claude` `cursor` `codex`
+- **来源：** [https://x.com/andrelandgraf/status/2129381148178645149](https://x.com/andrelandgraf/status/2129381148178645149)
+- **作者：** [@andrelandgraf](https://x.com/andrelandgraf)
+- **热度：** 4 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-06 09:03 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Check the CLI's auth behavior and output in each of these scenarios, and fix what's missing. Use https://t.co/Zm604TCz5b as the reference implementation.
+>
+> • Detected agent shell (Cursor, Claude Code, Codex): tell the agent to keep the login command running and give the user the auth URL. API keys go in an env var the user sets, never pasted into chat.
+> • Non-interactive mode (no TTY, no agent detected): never block on a browser. Exit with next steps.
+> • SSH: the OAuth callback hits 127.0.0.1 on the remote host, so a browser on the user's laptop can't finish it. Say so and lead with an API key.
+> • Cloud sandbox: set the API key as a sandbox secret.
+>
+>
+> …（全文见 [archive/2026-12-06.md](archive/2026-12-06.md)）
+
+### 只读审计 AGENTS.md / CLAUDE.md / rules 的中文提示词
 
 - **模型 tags：** `claude` `cursor`
-- **来源：** [https://x.com/TestedByLeo/status/2128851833141534911](https://x.com/TestedByLeo/status/2128851833141534911)
-- **作者：** [@TestedByLeo](https://x.com/TestedByLeo)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-04 22:00 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
+- **来源：** [https://x.com/xiangxiang103/status/2129070852780224789](https://x.com/xiangxiang103/status/2129070852780224789)
+- **作者：** [@xiangxiang103](https://x.com/xiangxiang103)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-05 12:30 CST (UTC+8)
+- **收集时间：** 2026-12-06 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Read-only. Do not edit any files.
-> 1. Find implicit state machines, duplicated helpers, and stale fallbacks across this repo
-> 2. List any file over 400 lines doing two unrelated jobs
-> 3. Flag missing edge-case tests in core paths
-> Give me a prioritized fix plan in under 20 lines.
-
-### 根据仓库起草 CLAUDE.md 的提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/AIBrainDaily/status/2128912954108056041](https://x.com/AIBrainDaily/status/2128912954108056041)
-- **作者：** [@AIBrainDaily](https://x.com/AIBrainDaily)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-05 02:02 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> Read this repo and draft a CLAUDE.md: project goals, folder map, coding style, test command, and 3 things you must never do.
-
-### 审计 CLAUDE.md 与 MCP 工具链噪音的提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/Yuanxianling/status/2128985164776931424](https://x.com/Yuanxianling/status/2128985164776931424)
-- **作者：** [@Yuanxianling](https://x.com/Yuanxianling)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-05 06:49 CST (UTC+8)
-- **收集时间：** 2026-12-05 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> Audit my CLAUDE.md, local configs, skills, and MCP toolchain for silent context noise, overlapping tool schemas, and slow handoffs. List what is bloated or misconfigured, and propose a minimal cleanup plan before editing anything.
+> 请对当前仓库里所有面向 AI 的文档与规则（AGENTS.md、CLAUDE.md、.cursor/rules、skills、规范类 markdown）做一次只读审计，严禁修改或删除任何文件：
+>
+> 1. 全量盘点：列出每个文档的路径、字节大小、是否存在逐字节重复文件，以及是否存在指向不存在文件的断链。
+>
+> 2. 依赖排雷：全仓搜索代码和单元测试，标出哪些 md 被生产代码运行时读取或被测试断言，列为红线不可直接删。
+>
+> 3. 三类归类并举具体反例：复述代码或与现行代码自相矛盾的（标出行号和对应代码真源）；本应写成 lint 或测试的硬约束；不可替代的判断原则与入口导航（建议压到 4 KB 以内）。
+>
+> 4. 输出一份可安全瘦身清单和预计节省字节数，等我确认后再动手改，改完顺手补一个防反弹的卫生检查脚本写进测试。
 
 ## 收录标准 / Criteria
 
