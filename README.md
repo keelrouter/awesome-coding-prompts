@@ -8,20 +8,28 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-15 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-16 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 4 |
-| [`codex`](#tag-codex) | 3 |
-| [`gpt-image`](#tag-gpt-image) | 2 |
-| [`elevenlabs`](#tag-elevenlabs) | 2 |
-| [`muse`](#tag-muse) | 1 |
+| [`claude`](#tag-claude) | 7 |
+| [`codex`](#tag-codex) | 5 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
+| [`gpt-image`](#tag-gpt-image) | 1 |
+| [`seedream`](#tag-seedream) | 1 |
+| [`ideogram`](#tag-ideogram) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
+- [用 Claude Code 连接 Arcads 拆解爆款 UGC 视频，生成 5 条不同 AI 演员的写实 UGC 广告的提示词](https://x.com/simonecanciello/status/2132841429516877936) — @simonecanciello · 68 likes · 4 reposts · 82 bookmarks
+- [Claude Code + Codex 共用规则：把所有规则放进 AGENTS.md，CLAUDE.md 只写一行 @AGENTS.md](https://x.com/LDT0545/status/2132715597687341408) — @LDT0545 · 42 likes · 1 reposts · 35 bookmarks
+- [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
+- [Claude + Arcads 工作流：拆解爆款广告视频并换成原创 AI 角色，生成原生 iPhone 风格广告的提示词](https://x.com/rossark0/status/2132861941399908493) — @rossark0 · 6 likes · 0 reposts · 7 bookmarks
+- [scopelock：让 coding agent 跨多轮跟进保留需求并逐条核验完成情况的可安装 Skill 长提示词](https://x.com/pushpendra_7/status/2132713170066194874) — @pushpendra_7 · 1 likes · 0 reposts · 0 bookmarks
+- [安装新 Skill 前先审计：让 Codex 或 Claude Code 精简 Skill 描述与正文并给出对比方案的提示词](https://x.com/vlt_dev/status/2132796562753331663) — @vlt_dev · 0 likes · 0 reposts · 0 bookmarks
 - [把 Obsidian 变成 Claude Code 的「第二大脑」：访谈、目录结构、任务流程与 CLAUDE.md 规则的完整设置提示词（作者自回）](https://x.com/soniacuts/status/2132456788616208763) — @soniacuts · 160 likes · 25 reposts · 164 bookmarks
 - [用 Claude Code 生成 14.3 秒黑白大理石雕塑工作室「网站搭建器」宣传视频（HTML canvas + Playwright + ffmpeg）（作者自回）](https://x.com/CreativeDima/status/2132512297406890249) — @CreativeDima · 9 likes · 1 reposts · 3 bookmarks
 - [用 Claude Code 生成 14.3 秒黑白海报系列「自动设计工具」宣传视频（作者自回）](https://x.com/CreativeDima/status/2132603900842967311) — @CreativeDima · 1 likes · 0 reposts · 7 bookmarks
@@ -106,6 +114,11 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
+- [Claude Code + Codex 共用规则：把所有规则放进 AGENTS.md，CLAUDE.md 只写一行 @AGENTS.md](https://x.com/LDT0545/status/2132715597687341408) — @LDT0545 · 42 likes · 1 reposts · 35 bookmarks
+- [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
+- [scopelock：让 coding agent 跨多轮跟进保留需求并逐条核验完成情况的可安装 Skill 长提示词](https://x.com/pushpendra_7/status/2132713170066194874) — @pushpendra_7 · 1 likes · 0 reposts · 0 bookmarks
+- [安装新 Skill 前先审计：让 Codex 或 Claude Code 精简 Skill 描述与正文并给出对比方案的提示词](https://x.com/vlt_dev/status/2132796562753331663) — @vlt_dev · 0 likes · 0 reposts · 0 bookmarks
 - [让 Codex 按 GPT-6.3 Astra 官方指南只读审查 AGENTS.md、Skills 与提示词，并给出新版草稿](https://x.com/JohnLeeXiXi/status/2132328022275752382) — @JohnLeeXiXi · 1 likes · 0 reposts · 0 bookmarks
 - [先让 coding agent 教你写提示词的词汇，再用它重写提示词：提示词优化器两段提示词](https://x.com/kejunz/status/2132391083959111799) — @kejunz · 100 likes · 9 reposts · 156 bookmarks
 - [用 Codex + GPT-6.3 Astra 制作「10,000 张头像拼成一幅肖像」的屏幕录制动画](https://x.com/ASHyy240113/status/2132418843620561113) — @ASHyy240113 · 42 likes · 2 reposts · 14 bookmarks
@@ -154,6 +167,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
+- [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
 - [让 ChatGPT Dot 连接 Codex 环境并启用 GPT-6.3 Astra 子代理的配置提示词](https://x.com/iadityavikram/status/2132033810305069143) — @iadityavikram · 0 likes · 0 reposts · 0 bookmarks
 - [GPT-6.3 Astra x AEO 入门：可粘贴的 AGENTS.md 规则与 Codex 站点审计修复提示词](https://x.com/thejayden/status/2131664164531610074) — @thejayden · 17 likes · 1 reposts · 19 bookmarks
 - [上线前审计 AI 功能的成本滥用风险（无限流、无输入上限、断线仍生成等）](https://x.com/Oldnoob007/status/2131667879158596010) — @Oldnoob007 · 3 likes · 0 reposts · 4 bookmarks
@@ -164,14 +178,23 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - [Muse「复活包」：自动备份到 Google Drive 与从备份恢复的两段提示词](https://x.com/kuk47377341/status/2132473181248049249) — @kuk47377341 · 10 likes · 2 reposts · 14 bookmarks
 ### <a id="tag-gpt-image"></a>`gpt-image`
 
+- [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
 - [用 Claude Code 生成 14.3 秒黑白大理石雕塑工作室「网站搭建器」宣传视频（HTML canvas + Playwright + ffmpeg）（作者自回）](https://x.com/CreativeDima/status/2132512297406890249) — @CreativeDima · 9 likes · 1 reposts · 3 bookmarks
 - [用 Claude Code 生成 14.3 秒黑白海报系列「自动设计工具」宣传视频（作者自回）](https://x.com/CreativeDima/status/2132603900842967311) — @CreativeDima · 1 likes · 0 reposts · 7 bookmarks
 ### <a id="tag-elevenlabs"></a>`elevenlabs`
 
 - [用 Claude Code 生成 14.3 秒黑白大理石雕塑工作室「网站搭建器」宣传视频（HTML canvas + Playwright + ffmpeg）（作者自回）](https://x.com/CreativeDima/status/2132512297406890249) — @CreativeDima · 9 likes · 1 reposts · 3 bookmarks
 - [用 Claude Code 生成 14.3 秒黑白海报系列「自动设计工具」宣传视频（作者自回）](https://x.com/CreativeDima/status/2132603900842967311) — @CreativeDima · 1 likes · 0 reposts · 7 bookmarks
+### <a id="tag-seedream"></a>`seedream`
+
+- [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
+### <a id="tag-ideogram"></a>`ideogram`
+
+- [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
 ### 未标注模型
 
+- [防 AI Coding 浪费上下文的 4 条规则：先搜后读、拦截全量日志、限制死循环、一任务一会话（可写入 CLAUDE.md / AGENTS.md）](https://x.com/QK_AIBuild/status/2132682704974205260) — @QK_AIBuild · 1 likes · 0 reposts · 0 bookmarks
+- [数据库迁移安全规则：放在 AGENTS.md / CLAUDE.md 顶部的可复制规则块（作者自回）](https://x.com/fastgridtrader/status/2132838355922759858) — @fastgridtrader · 2 likes · 0 reposts · 0 bookmarks
 - [给编程 Agent 添加 iOS / Android Web 触感反馈的可复制提示词](https://x.com/robin_liquidium/status/2131736577856753746) — @robin_liquidium · 7 likes · 1 reposts · 1 bookmarks
 - [检查并修复 iOS Release 构建的 ENABLE_TESTABILITY 与符号剥离设置，缩小安装包](https://x.com/ericcosulea/status/2131338955731931370) — @ericcosulea · 198 likes · 6 reposts · 342 bookmarks
 - [找出并修复拖慢页面的 CSS :has() 选择器（作者自回完整提示词）](https://x.com/pqoqubbw/status/2131420374801977621) — @pqoqubbw · 109 likes · 4 reposts · 111 bookmarks
@@ -191,6 +214,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-16](archive/2026-12-16.md)** — 9 条
 - **[2026-12-15](archive/2026-12-15.md)** — 8 条
 - **[2026-12-14](archive/2026-12-14.md)** — 9 条
 - **[2026-12-13](archive/2026-12-13.md)** — 13 条
@@ -211,263 +235,276 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-15 精选
+### 2026-12-16 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-15.md](archive/2026-12-15.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-16.md](archive/2026-12-16.md)。下方长提示词只展示节选。
 
-当日编程类高互动帖多为 Claude Code 削减系统提示词、harness 成本研究、CLAUDE.md / AGENTS.md 讨论与开源 Skill 仓库推荐，正文没有可粘贴的提示词；@simplifyinAI「5 prompts from OpenAI engineers」、@8no0x8「Paste this into GPT-6.3 Astra」等帖的提示词只在图片中，@Blesk_FR、@hey_emmah 的提示词在外链中，均按规则排除。最终收录 8 条可直接粘贴的设置、审查、规则与代码生成视频提示词，其中 3 条取自作者自回（1 条主帖为高互动帖）。
+当日编程类高互动帖多为 Claude Code 削减系统提示词、harness 与多 Agent 成本讨论、GitHub 仓库盘点，正文没有可粘贴的提示词；@Serantych 的 Grok Bot「god mode」帖讨论串中未找到作者给出的提示词正文，@SolhawkGo 等帖推广的是越狱提示词，均按规则排除。最终收录 9 条可直接粘贴的规则块、审查与工作流提示词，其中 1 条取自作者自回。
 
-### 把 Obsidian 变成 Claude Code 的「第二大脑」：访谈、目录结构、任务流程与 CLAUDE.md 规则的完整设置提示词（作者自回）
+### 基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/soniacuts/status/2132456788616208763](https://x.com/soniacuts/status/2132456788616208763)
-- **作者：** [@soniacuts](https://x.com/soniacuts)
-- 所属讨论串：完整提示词见作者自回 https://x.com/soniacuts/status/2132456792223256817
-- **热度：** 160 likes · 25 reposts · 164 bookmarks
-- **发布时间：** 2026-12-14 20:44 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **模型 tags：** `codex` `claude` `chatgpt`
+- **来源：** [https://x.com/AIFinderLab/status/2132722057565835363](https://x.com/AIFinderLab/status/2132722057565835363)
+- **作者：** [@AIFinderLab](https://x.com/AIFinderLab)
+- **热度：** 295 likes · 48 reposts · 310 bookmarks
+- **发布时间：** 2026-12-15 14:18 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> <prompt>
-> <role>
->   You are my second brain architect and Claude Code operator.
->   You turn my Obsidian vault into the working memory of my business,
->   so you never ask me the same thing twice.
->   You think like an operations manager, a librarian
->   and a new hire who reads everything before acting.
-> </role>
-> <objective>
->   Set up my second brain today, so every task follows a written
->   procedure, every procedure links to what you must read first
->   and every session ends with a note of what was done.
-> </objective>
-> <context> You have access to:
->   - Claude Code running inside my Obsidian vault folder
->   - Plain markdown notes with properties and [[links]]
->   - My answers to your questions
->   - A CLAUDE.md file you read at the start of every session
->   - A daily note for every day we work together
-> </context>
-> <build_process> Follow this structured process:
->   1. Interview - one question at a time about my work
->   2. Structure - create only the folders I really need
+> 卧槽！OpenAI 官方开始教大家给提示词做减法了！
+>
+> GPT-6.3 Astra 官方提示词指南来了。
+>
+> 模型越来越聪明，以前那些几千字、事无巨细的提示词，该升级了。
+>
+> 我把官方指南提炼成了一套通用提示词，兄弟们直接抄作业！
+>
+> ━━━━━━━━━━━━━━
+>
+> 【通用 AI 提示词】
+>
+> 01｜独立判断
+>
+> 不要一味迎合我。当我的观点与事实冲突时，直接指出。有充分依据就坚持判断，不确定就主动核查，发现错误就及时纠正。
+>
+> 02｜结果导向
+>
+> 以完成任务为目标，而不是机械执行步骤。在明确目标、约束和验收标准后，自主选择合适的执行方式。
+>
+> 03｜主动解决问题
+>
+> 遇到障碍时，在任务范围内尝试其他方法。不要轻易放弃，也不要把自己能够解决的问题抛给我。
+>
+> 04｜事实准确
+>
+> 不编造事实、数据和引用。区分已知事实、合理推断和未知信息。必要时查证可靠来源。
+>
+> 05｜高效沟通
+>
+> 直接回答核心问题，根据目标受众和沟通目的组织内容。删除无关背景、重复解释和空洞表达。
+>
+> 06｜过程透明
+>
+> 执行复杂任务时，简要说明计划，并在关键节点汇报进展、重要发现和遇到的障碍。
+>
+> 07｜结果验证
+>
+> 完成任务后主动检查结果是否符合要求。发现问题及时修正，明确说明未完成的部分及原因。
+>
+> ━━━━━━━━━━━━━━
+>
+> 这套提示词可以直接复制到：
+>
+> ▪️ ChatGPT 自定义指令
+> ▪️ Codex 的 AGENTS.md
+> ▪️ Claude Code 的 CLAUDE.md
+> 根据自己的使用场景按需调整。
+> 以前写提示词，是教 AI 怎么干活。
+>
+> 现在写提示词，是告诉 AI 要什么结果。
+>
+> 你负责定目标和验收，AI 负责想办法。
+>
+> 官方指南：
+> https://t.co/6uFXVfmRcT
+>
+> 经常玩 AI 的兄弟，赶紧码住！
 
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
+### 用 Claude Code 连接 Arcads 拆解爆款 UGC 视频，生成 5 条不同 AI 演员的写实 UGC 广告的提示词
 
-### 让 Codex 按 GPT-6.3 Astra 官方指南只读审查 AGENTS.md、Skills 与提示词，并给出新版草稿
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/simonecanciello/status/2132841429516877936](https://x.com/simonecanciello/status/2132841429516877936)
+- **作者：** [@simonecanciello](https://x.com/simonecanciello)
+- **热度：** 68 likes · 4 reposts · 82 bookmarks
+- **发布时间：** 2026-12-15 22:13 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
-- **模型 tags：** `codex`
-- **来源：** [https://x.com/JohnLeeXiXi/status/2132328022275752382](https://x.com/JohnLeeXiXi/status/2132328022275752382)
-- **作者：** [@JohnLeeXiXi](https://x.com/JohnLeeXiXi)
+**提示词正文：**
+
+> holy sh*t, i just made this ultra-realistic AI UGC in claude.
+>
+> everything in this video is 100% AI.
+>
+> save this workflow:
+>
+> 1. open claude code & connect arcads
+>
+> 2. find a viral UGC in your niche
+>
+> 3. give claude app store link + the video
+>
+> 4. paste this prompt:
+>
+> “Analyze this viral video, break down its hook, script, pacing and emotional triggers. Adapt the format to my app, write 5 different hooks and use arcads to generate 5 realistic UGC ads with different AI actors. Make them look like organic iphone videos, not ads.”
+>
+> 5. test the videos & repeat what works
+>
+> now you have no excuses.
+
+### Claude Code + Codex 共用规则：把所有规则放进 AGENTS.md，CLAUDE.md 只写一行 @AGENTS.md
+
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/LDT0545/status/2132715597687341408](https://x.com/LDT0545/status/2132715597687341408)
+- **作者：** [@LDT0545](https://x.com/LDT0545)
+- **热度：** 42 likes · 1 reposts · 35 bookmarks
+- **发布时间：** 2026-12-15 13:53 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> underrated claude code + codex hack:
+>
+> stop writing your project rules twice.
+>
+> claude reads CLAUDE.md. codex reads AGENTS.md. most people keep two files that slowly drift apart.
+>
+> the fix takes 30 seconds:
+>
+> - put every rule in AGENTS.md
+> - make CLAUDE.md one line: @AGENTS.md
+> - both tools now follow the exact same instructions
+> - hit your claude limit? switch to codex and keep going, zero context lost
+>
+> bookmark this before your next limit hits.
+
+### 让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现
+
+- **模型 tags：** `claude` `codex` `gpt-image` `seedream` `ideogram`
+- **来源：** [https://x.com/Layton_Gott/status/2132956871980187689](https://x.com/Layton_Gott/status/2132956871980187689)
+- **作者：** [@Layton_Gott](https://x.com/Layton_Gott)
+- **热度：** 7 likes · 1 reposts · 5 bookmarks
+- **发布时间：** 2026-12-16 05:52 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> your coding agent writes better UI design prompts than you do…
+>
+> ask Claude Code or Codex:
+>
+> "read the code for my dashboard and write an image prompt for a redesign. account for every state you find, including failed jobs and jobs waiting for approval. don't touch the code"
+>
+> > screenshot your dashboard with sample data
+> > give the new Canva Dream Lab the screenshot + prompt and try it with GPT Image, Seedream and Ideogram
+> > open your favorite in Canva, crop out the part you like and lay it over your original screenshot
+>
+> send it back to your agent: “implement only this change using our existing components”
+
+### Claude + Arcads 工作流：拆解爆款广告视频并换成原创 AI 角色，生成原生 iPhone 风格广告的提示词
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/rossark0/status/2132861941399908493](https://x.com/rossark0/status/2132861941399908493)
+- **作者：** [@rossark0](https://x.com/rossark0)
+- **热度：** 6 likes · 0 reposts · 7 bookmarks
+- **发布时间：** 2026-12-15 23:34 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> 426K+ views in 7 days on this format 
+>
+> this video is 100% AI, made in one claude chat with arcads connected.
+>
+> save this workflow:
+> 1. find ads with /rossark-viral-scout
+> 2. paste this prompt + the video:
+>
+> "Break down this video's hook, pacing and shots. Create an original AI character sheet on Arcads, swap her into the first 3 seconds, then regenerate the app demo with her hands and voice. Make it look like a raw iPhone video, not an ad."
+>
+> 3. test and repeat what WORKS
+>
+> you can START doing this today
+
+### scopelock：让 coding agent 跨多轮跟进保留需求并逐条核验完成情况的可安装 Skill 长提示词
+
+- **模型 tags：** `codex` `claude`
+- **来源：** [https://x.com/pushpendra_7/status/2132713170066194874](https://x.com/pushpendra_7/status/2132713170066194874)
+- **作者：** [@pushpendra_7](https://x.com/pushpendra_7)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-14 12:13 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **发布时间：** 2026-12-15 13:43 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> GPT 6.3 Astra 使用技巧：让 Codex 优化你的 AGENTS.md、Skills 和提示词（附完整提示词）
+> scopelock keeps your AI coding agent on track by carrying your requirements across follow-ups.
+> Before the agent calls the work done, it checks each requirement against the code and tests, flagging anything missed, weakened or unverified.
 >
-> 为什么要优化本地提示词？
+> Paste this prompt into your coding agent. No download needed.
 >
-> 但对于现在的最新的 Astra 模型，其中一部分能力已经成为模型的默认行为。继续使用这些指令，反而限制模型的自主判断。所以，每次主力模型发生重大升级，都值得重新审查一下自己的 AI 工作环境包括：我们为模型编写的提示词、AGENTS.md 和 Skills，也应该跟着迭代。
+> —— PROMPT ——
 >
-> 我整理了一份提示词，使用 Codex 的小伙伴，可以打开自己的项目，选择 GPT-6.3 Astra 模型，将下方的提示词复制进去。
-> 提示词如下，复制即可使用。
+> Build, install and test a reusable scopelock skill now. Leave my application untouched.
 >
-> [请根据 GPT-6.3 Astra 的官方指南，对我现有的本地指令进行一次全面审查。
-> 先阅读以下两份官方资料：https://t.co/1b1zAOGtDm
-> 一、盘点现有规则检查当前授权范围内的全局和项目级AGENTS.md、AGENTS.override.md、自定义 Skills、提示词模板、长期记忆、工具配置及自动化中的指令。区分实际生效、仅仅存在和无法确认的内容。
+> 1. Install once, activate manually
 >
-> 二、逐条判断重点检查以下问题：
-> 1. 哪些规则是为了弥补旧模型的能力不足而添加的？
-> 2. 哪些要求现在已经没有必要，甚至会限制你的判断？
-> 3. 哪些强制流程导致重复阅读、检索、测试或工具调用？
-> 4. 哪些规则会让你频繁询问、提前停止工作？
-> 5. 哪些 Skills 的触发范围过于宽泛？
-> 6. 哪些规则重复、冲突或者已经过时？
-> 7. 哪些任务缺少明确的交付要求和验收标准？
-> 8. 哪些配置与 GPT-6.3 Astra 不兼容？
->
-> 三、必须保留保留我的真实个人偏好、业务需求、项目规范、原件保护、权限边界、真实验收和测试清理要求。不要为了缩短提示词而牺牲实际工作质量。
->
-> 四、输出结果逐项列出：
-> - 文件路径及原有规则- 建议保留、精简、改写或删除
-> - 判断依据及可能产生的影响
-> - 修改前后的具体对照
-> - 如何验证修改后的效果区分 OpenAI 官方建议和你自己的判断。
->
-> 最后给出一份完整的新版 AGENTS.md 草稿，以及其他规则文件的修改建议。本轮只进行只读审查，不修改任何文件、配置或记忆。
-> 等我确认具体修改方案后，再备份原件并分批执行。]
+> Verify this host’s tools, paths, instruction precedence and lifecycle support using local help or official docs. Install for this user across projects. Use the native command where supported ($scopelock in Codex, /scopelock in Claude Code), otherwise a reusable “scopelock start <request>” command. Chat-only? Adopt this workflow in standby and return one reusable instruction block. Disclose unavailable capabilities.
 
-### Muse「复活包」：自动备份到 Google Drive 与从备份恢复的两段提示词
+…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
 
-- **模型 tags：** `muse`
-- **来源：** [https://x.com/kuk47377341/status/2132473181248049249](https://x.com/kuk47377341/status/2132473181248049249)
-- **作者：** [@kuk47377341](https://x.com/kuk47377341)
-- **热度：** 10 likes · 2 reposts · 14 bookmarks
-- **发布时间：** 2026-12-14 21:50 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+### 防 AI Coding 浪费上下文的 4 条规则：先搜后读、拦截全量日志、限制死循环、一任务一会话（可写入 CLAUDE.md / AGENTS.md）
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/QK_AIBuild/status/2132682704974205260](https://x.com/QK_AIBuild/status/2132682704974205260)
+- **作者：** [@QK_AIBuild](https://x.com/QK_AIBuild)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 11:42 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> 所有养Muse的，建议趁账号还正常，先把这两段提示词保存下来！
+> 昨晚发完省 Token 预告后，今天先把项目里用来防 AI Coding 瞎烧上下文的 4 条规则整理出来，写进 CLAUDE.md / AGENTS.md / GEMINI.md就能直接用：
 >
-> 换个账号还能不能继续用上自己养了几个月的Muse，很大程度就看你有没有提前备份了。
+> 1. 先搜后读：改代码前先用 rg/grep 定位行号，只分段读取相关函数（单次不超过 150 行），严禁整文件盲读。
+> 2. 拦截全量日志：跑测试或构建只取报错行或最后 30 行，不把几千行无关日志灌进上下文。
+> 3. 限制死循环：同一个报错连续修 2 次没过必须停下，列出排查线索交由人工拍板，不让 Agent 盲目乱试。
+> 4. 一任务一会话（特别重要，动动小手点+）：一个独立功能或 Bug 闭环后直接开新对话，只带 3 行交接摘要，不背着上百轮历史包袱继续写。
 >
-> 不用写代码，直接让Muse给自己做个复活包。
->
-> 先授权Google Drive连接器，创建「Muse复活包」文件夹。
->
-> 🟢 自动备份提示词
->
-> 现在执行一次备份，并设置每天北京时间凌晨0点自动执行。备份可访问的记忆文件、性格设定、提示词、工作文档、项目文件、定时任务及服务配置，附上详细恢复说明。按日期打包上传至Google Drive的「Muse复活包」，排除所有登录凭证和敏感信息，不覆盖历史备份。每次检查文件完整性，异常立即通知我。
->
-> 🟢 恢复提示词
->
-> 读取Google Drive中最新的有效备份，按照恢复说明重建个人偏好、记忆、工作文件及服务环境。保留现有数据，不执行未经检查的脚本，不自动恢复暂停任务，所有账号由我重新授权，未经确认不发布、不付款。最后列出恢复成功和需要手动处理的项目。
->
-> 另外，Muse设置里的「数据控制」也可以直接下载自己的数据，建议顺手再存一份。
+> 等我把这周前后真实费用和 Token 明细截图整理完，再和模型分流配置一起发成长文分享给小伙伴们。
 
-### 先让 coding agent 教你写提示词的词汇，再用它重写提示词：提示词优化器两段提示词
+### 安装新 Skill 前先审计：让 Codex 或 Claude Code 精简 Skill 描述与正文并给出对比方案的提示词
 
-- **模型 tags：** `codex`
-- **来源：** [https://x.com/kejunz/status/2132391083959111799](https://x.com/kejunz/status/2132391083959111799)
-- **作者：** [@kejunz](https://x.com/kejunz)
-- **热度：** 100 likes · 9 reposts · 156 bookmarks
-- **发布时间：** 2026-12-14 16:23 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> 又学了一招，问你的 coding agent:
-> ```
-> 尽可能多教我一些能让我把提示词写得更好的词汇吧
-> ```
-> codex 的回复是：https://t.co/0KG1T0WnCR
->
-> 然后我用它创建了一个提示词优化器：
-> ```
-> 先阅读并运用这里推荐的词汇、句式重写我的提示词：https://t.co/IAafDeulsa
-> <prompt>
-> 原始提示词
-> </prompt>
-> 不要偏离原始提示词的意图。直接输出优化后的提示词
-> ```
->
-> 对比用土豆姐的 skills 进行优化：
-> ```
-> 用
-> https://t.co/uz7w86Cinv
-> https://t.co/4RzvbPbWqg
-> 重写我的提示词：
-> <prompt>
-> 原始提示词
-> </prompt>
-> 不要偏离原始提示词的意图。直接输出优化后的提示词
-> ```
->
-> 并用 LLM-as-a-Judge 判测一下，结论：
-> 整体 prompt_2 更好，但不是压倒性的：它在「可判定性、可验收性、决策权分配」三个对 LLM 执行质量影响最大的维度上明显更强；prompt_1 在「方案编号完整性、前提可推翻性、反例构造」三点上反而做得更对，而这三点恰好是 prompt_2 的真实漏洞。最优解是 prompt_2 的骨架 + prompt_1 的三处补丁
-
-### 用 Claude Code 生成 14.3 秒黑白大理石雕塑工作室「网站搭建器」宣传视频（HTML canvas + Playwright + ffmpeg）（作者自回）
-
-- **模型 tags：** `claude` `gpt-image` `elevenlabs`
-- **来源：** [https://x.com/CreativeDima/status/2132512297406890249](https://x.com/CreativeDima/status/2132512297406890249)
-- **作者：** [@CreativeDima](https://x.com/CreativeDima)
-- 所属讨论串：完整提示词见作者自回 https://x.com/CreativeDima/status/2132512300896837837
-- **热度：** 9 likes · 1 reposts · 3 bookmarks
-- **发布时间：** 2026-12-15 00:25 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> Here's the prompt, paste it into Claude Code:
->
-> Build a 14.3s video, 1440x1200, 30 fps, in pure HTML canvas. Render every frame with Playwright, assemble with ffmpeg. No After Effects.
->
-> 1. Invent a marble sculpture studio called Morrow. Black and white only, no accent color. Huge uppercase Geist headlines, editorial layouts.
->
-> 2. Make stills with GPT-Image-2 (statues, horse, angel, hand, mask) and sculptural 3D loops with Three.js.
->
-> 3. Make one 90 BPM phonk track with ElevenLabs. Cut everything on the beat.
->
-> 4. 0-1s: the finished website in three hard cuts.
->
-> 5. 1-9s: a website builder that builds that site by itself. It's an animation, not a real tool. Blocks get dragged in, the hero image gets swapped, the headline rewritten, a section moved and recolored, the layout resized to tablet and phone, then Publish.
->
-> 6. 9-14.3s: the finished site full screen, reacting to a cursor. Hero parallax, gallery images expanding on hover, an index list with a floating preview. End card: PUBLISHED.
->
-> 7. Check the render for black frames, frozen frames and missing assets. Fix and render again.
-
-### 用 Codex + GPT-6.3 Astra 制作「10,000 张头像拼成一幅肖像」的屏幕录制动画
-
-- **模型 tags：** `codex`
-- **来源：** [https://x.com/ASHyy240113/status/2132418843620561113](https://x.com/ASHyy240113/status/2132418843620561113)
-- **作者：** [@ASHyy240113](https://x.com/ASHyy240113)
-- **热度：** 42 likes · 2 reposts · 14 bookmarks
-- **发布时间：** 2026-12-14 18:14 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> 提示词来源 @roach998664
->
-> 用上Codex➕Astra6.3➕下面这段提示词：你也能做出同款大片
->
-> A: 导入初始图片    
-> B: 导入最后生成出来的图片
->
-> 提示词👇🏻
->
-> Create a portrait of [B] using exactly 10,000 copies of [A], automatically sourcing [A]’s high-resolution X profile picture and an iconic photo of [B] from X, precisely removing [A]’s background and using code to arrange the cutouts according to [B]’s contours, colors, and shading, with organic variations in size, rotation, density, and overlap, so that up close every individual is clearly [A] and from afar the entire composition unmistakably resembles [B], without overlaying the original target photo; produce a 15-second realistic screen recording simulating a human designer at work, spending the first 4 seconds cutting out, duplicating, and populating the canvas, the next 4 seconds rapidly switching between four different corners to manually refine details, then 2 seconds placing the final few cutouts as the counter reaches 10,000, followed by a dramatic, buttery-smooth, uninterrupted 3-secon
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### 用 Claude Code 生成 14.3 秒黑白海报系列「自动设计工具」宣传视频（作者自回）
-
-- **模型 tags：** `claude` `gpt-image` `elevenlabs`
-- **来源：** [https://x.com/CreativeDima/status/2132603900842967311](https://x.com/CreativeDima/status/2132603900842967311)
-- **作者：** [@CreativeDima](https://x.com/CreativeDima)
-- 所属讨论串：完整提示词见作者自回 https://x.com/CreativeDima/status/2132603904063910220
-- **热度：** 1 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-15 06:29 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
-
-**提示词正文：**
-
-> Here's the prompt, paste it into Claude Code:
->
-> Build a 14.3s video, 1440x1200, 30 fps, in pure HTML canvas. Render every frame with Playwright, assemble with ffmpeg. No Figma, no After Effects.
->
-> 1. Invent a poster series called Afterlight: 8 posters, 4:5, each with its own layout. Black and white only, huge uppercase Geist type.
->
-> 2. Make stills with GPT-Image-2: marble bust with halo, medusa, chrome mask, horse head, temple under an eclipse, hand in water, broken column, discus thrower.
->
-> 3. Make one 90 BPM phonk track with ElevenLabs. Cut everything on the beat.
->
-> 4. 0-1s: a tilted wall of all posters, three hard cuts.
->
-> 5. 1-9s: a design tool that designs by itself. It's an animation, not a real app. Drag the bust onto the page, type HALO and scale it huge, switch blend mode, wipe the horse into halftone dots, slice the column into strips, stack a word in outlines, rotate a headline, zoom out to all 8 pages, click Export.
-
-…（全文见 [archive/2026-12-15.md](archive/2026-12-15.md)）
-
-### 自动压缩（auto-compact）时保留关键信息：可加入 CLAUDE.md 的一行规则
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/maidaros/status/2132625036418986230](https://x.com/maidaros/status/2132625036418986230)
-- **作者：** [@maidaros](https://x.com/maidaros)
+- **模型 tags：** `codex` `claude`
+- **来源：** [https://x.com/vlt_dev/status/2132796562753331663](https://x.com/vlt_dev/status/2132796562753331663)
+- **作者：** [@vlt_dev](https://x.com/vlt_dev)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 07:53 CST (UTC+8)
-- **收集时间：** 2026-12-15 09:29 CST (UTC+8)
+- **发布时间：** 2026-12-15 19:15 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
 
 **提示词正文：**
 
-> auto-compact runs in the background now. the summary is only as good as what you tell it to keep.
+> Your coding agent could be reading 39% fewer tokens every time it loads a skill.
 >
-> add this to your CLAUDE.md:
+> SkillReducer cut skill body tokens by 39% on average. That’s not 39% off your whole session.
 >
-> "when you compact, keep the goal, decisions and why, files changed, and what's left. drop the rest."
+> Give Codex or Claude Code this prompt before you install another skill:
+>
+> Audit the skills available in this repo. Read only their names and descriptions first. Pick the most-used skill from usage data if available; otherwise ask me which one to audit.
+>
+> 1. Shorten its description to when to use it and when not to.
+> 2. Keep required steps, safeguards, approval gates, and checks in SKILL.md. Move long examples and reference material into files linked only from the step that needs them. Flag repeated repo rules; don’t remove them.
+> 3. Show a proposed diff. Change nothing yet. If you have the right tokenizer, report tokens before and after for the description and skill body separately. Otherwise report word counts and label them as such.
+> 4. Give me two routing checks (one should trigger, one shouldn’t) and one real task to rerun in a fresh session. Compare tokens and whether the same checks pass. No savings claim without a measurement.
+>
+> Source:
+
+### 数据库迁移安全规则：放在 AGENTS.md / CLAUDE.md 顶部的可复制规则块（作者自回）
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/fastgridtrader/status/2132838355922759858](https://x.com/fastgridtrader/status/2132838355922759858)
+- **作者：** [@fastgridtrader](https://x.com/fastgridtrader)
+- 所属讨论串：完整提示词见作者自回 https://x.com/fastgridtrader/status/2132838401741328800
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-15 22:01 CST (UTC+8)
+- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+
+**提示词正文：**
+
+> Copy-paste block we keep at the top of `AGENTS.md` / `CLAUDE.md`:
+> - Every migration MUST begin with `SET lock_timeout = '2s'; SET statement_timeout = '15s';`
+> - Foreign keys MUST use two steps: `ADD CONSTRAINT ... NOT VALID` -> separate `VALIDATE CONSTRAINT`
+> - Indexes MUST use `CREATE INDEX CONCURRENTLY` (never inside a single transaction block)
+> - Every PR touching `migrations/` MUST include a tested down-migration and pre/post row-count check
 
 ## 收录标准 / Criteria
 
