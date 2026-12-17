@@ -8,21 +8,22 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-16 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-17 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 7 |
-| [`codex`](#tag-codex) | 5 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
-| [`gpt-image`](#tag-gpt-image) | 1 |
-| [`seedream`](#tag-seedream) | 1 |
-| [`ideogram`](#tag-ideogram) | 1 |
+| [`claude`](#tag-claude) | 2 |
+| [`codex`](#tag-codex) | 2 |
+| [`cursor`](#tag-cursor) | 2 |
+| [`deepseek`](#tag-deepseek) | 2 |
+| [`gemini`](#tag-gemini) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）](https://x.com/alex_prompter/status/2133230935806288383) — @alex_prompter · 22 likes · 8 reposts · 18 bookmarks
+- [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 - [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
 - [用 Claude Code 连接 Arcads 拆解爆款 UGC 视频，生成 5 条不同 AI 演员的写实 UGC 广告的提示词](https://x.com/simonecanciello/status/2132841429516877936) — @simonecanciello · 68 likes · 4 reposts · 82 bookmarks
 - [Claude Code + Codex 共用规则：把所有规则放进 AGENTS.md，CLAUDE.md 只写一行 @AGENTS.md](https://x.com/LDT0545/status/2132715597687341408) — @LDT0545 · 42 likes · 1 reposts · 35 bookmarks
@@ -98,6 +99,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）](https://x.com/awe0_io/status/2133177405057753353) — @awe0_io · 2 likes · 0 reposts · 0 bookmarks
+- [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 - [上线前审计 vibe-coded 应用的 14 类常见漏洞（IDOR、支付回调、提示词注入等）](https://x.com/benmathew/status/2131721611053244463) — @benmathew · 65 likes · 12 reposts · 113 bookmarks
 - [部署前让 Claude Code / Cursor 做一次安全审查：访问控制、支付、输入与密钥](https://x.com/WasimShips/status/2131743555949330819) — @WasimShips · 12 likes · 0 reposts · 4 bookmarks
 - [上线前审计 AI 功能的成本滥用风险（无限流、无输入上限、断线仍生成等）](https://x.com/Oldnoob007/status/2131667879158596010) — @Oldnoob007 · 3 likes · 0 reposts · 4 bookmarks
@@ -114,6 +117,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）](https://x.com/alex_prompter/status/2133230935806288383) — @alex_prompter · 22 likes · 8 reposts · 18 bookmarks
+- [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 - [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
 - [Claude Code + Codex 共用规则：把所有规则放进 AGENTS.md，CLAUDE.md 只写一行 @AGENTS.md](https://x.com/LDT0545/status/2132715597687341408) — @LDT0545 · 42 likes · 1 reposts · 35 bookmarks
 - [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
@@ -150,6 +155,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）](https://x.com/awe0_io/status/2133177405057753353) — @awe0_io · 2 likes · 0 reposts · 0 bookmarks
 - [AI Agent 七套核心工作方法：Brief、Memory、Skills、Evals、Taste、Multi-Agent、Automation 可复制提示词](https://x.com/Plutus99999/status/2131196769761706283) — @Plutus99999 · 0 likes · 0 reposts · 0 bookmarks
 - [把仓库里的 agent 文档改成短 AGENTS.md，并把可执行规则迁到 lint/测试](https://x.com/wenlanbo/status/2130553973014729184) — @wenlanbo · 2 likes · 0 reposts · 0 bookmarks
 - [只读审计本地 coding agent 配置臃肿的提示词](https://x.com/demirelo/status/2130040891423244730) — @demirelo · 0 likes · 0 reposts · 3 bookmarks
@@ -191,8 +197,13 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 ### <a id="tag-ideogram"></a>`ideogram`
 
 - [让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现](https://x.com/Layton_Gott/status/2132956871980187689) — @Layton_Gott · 7 likes · 1 reposts · 5 bookmarks
+### <a id="tag-deepseek"></a>`deepseek`
+
+- [DeepSeek 实测用的 Three.js 单文件 3D 场景提示词：夜城天桥上的悠悠球与低机位跟随镜头（作者自回）](https://x.com/boo2ai/status/2133201082171953547) — @boo2ai · 1 likes · 0 reposts · 0 bookmarks
+- [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 ### 未标注模型
 
+- [光幻视代码视频提示词：播放时显示 YES、暂停或截图时显示 NO（Python / NumPy / FFmpeg，作者自回中英文两版）](https://x.com/cat_ETH2/status/2133109811118276625) — @cat_ETH2 · 2 likes · 0 reposts · 0 bookmarks
 - [防 AI Coding 浪费上下文的 4 条规则：先搜后读、拦截全量日志、限制死循环、一任务一会话（可写入 CLAUDE.md / AGENTS.md）](https://x.com/QK_AIBuild/status/2132682704974205260) — @QK_AIBuild · 1 likes · 0 reposts · 0 bookmarks
 - [数据库迁移安全规则：放在 AGENTS.md / CLAUDE.md 顶部的可复制规则块（作者自回）](https://x.com/fastgridtrader/status/2132838355922759858) — @fastgridtrader · 2 likes · 0 reposts · 0 bookmarks
 - [给编程 Agent 添加 iOS / Android Web 触感反馈的可复制提示词](https://x.com/robin_liquidium/status/2131736577856753746) — @robin_liquidium · 7 likes · 1 reposts · 1 bookmarks
@@ -214,6 +225,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-17](archive/2026-12-17.md)** — 5 条
 - **[2026-12-16](archive/2026-12-16.md)** — 9 条
 - **[2026-12-15](archive/2026-12-15.md)** — 8 条
 - **[2026-12-14](archive/2026-12-14.md)** — 9 条
@@ -235,276 +247,207 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-16 精选
+### 2026-12-17 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-16.md](archive/2026-12-16.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-17.md](archive/2026-12-17.md)。下方长提示词只展示节选。
 
-当日编程类高互动帖多为 Claude Code 削减系统提示词、harness 与多 Agent 成本讨论、GitHub 仓库盘点，正文没有可粘贴的提示词；@Serantych 的 Grok Bot「god mode」帖讨论串中未找到作者给出的提示词正文，@SolhawkGo 等帖推广的是越狱提示词，均按规则排除。最终收录 9 条可直接粘贴的规则块、审查与工作流提示词，其中 1 条取自作者自回。
+当日编程类高互动帖多为 Claude Code 系统提示词更新与削减、编码 Agent 工具与仓库盘点，正文没有可粘贴的提示词；@Mr_Buzzoni 的「9 lines」帖正文未附这 9 行规则，@maxxmalist、@hanzotalks 的提示词只在配图里，@Serantych 的提示词以越狱式「demon mode」为卖点，均按规则排除。最终收录 5 条可直接粘贴的编码/智能体/代码生成提示词，其中 4 条取自作者自回，互动普遍较低，已如实标注。
 
-### 基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md
-
-- **模型 tags：** `codex` `claude` `chatgpt`
-- **来源：** [https://x.com/AIFinderLab/status/2132722057565835363](https://x.com/AIFinderLab/status/2132722057565835363)
-- **作者：** [@AIFinderLab](https://x.com/AIFinderLab)
-- **热度：** 295 likes · 48 reposts · 310 bookmarks
-- **发布时间：** 2026-12-15 14:18 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> 卧槽！OpenAI 官方开始教大家给提示词做减法了！
->
-> GPT-6.3 Astra 官方提示词指南来了。
->
-> 模型越来越聪明，以前那些几千字、事无巨细的提示词，该升级了。
->
-> 我把官方指南提炼成了一套通用提示词，兄弟们直接抄作业！
->
-> ━━━━━━━━━━━━━━
->
-> 【通用 AI 提示词】
->
-> 01｜独立判断
->
-> 不要一味迎合我。当我的观点与事实冲突时，直接指出。有充分依据就坚持判断，不确定就主动核查，发现错误就及时纠正。
->
-> 02｜结果导向
->
-> 以完成任务为目标，而不是机械执行步骤。在明确目标、约束和验收标准后，自主选择合适的执行方式。
->
-> 03｜主动解决问题
->
-> 遇到障碍时，在任务范围内尝试其他方法。不要轻易放弃，也不要把自己能够解决的问题抛给我。
->
-> 04｜事实准确
->
-> 不编造事实、数据和引用。区分已知事实、合理推断和未知信息。必要时查证可靠来源。
->
-> 05｜高效沟通
->
-> 直接回答核心问题，根据目标受众和沟通目的组织内容。删除无关背景、重复解释和空洞表达。
->
-> 06｜过程透明
->
-> 执行复杂任务时，简要说明计划，并在关键节点汇报进展、重要发现和遇到的障碍。
->
-> 07｜结果验证
->
-> 完成任务后主动检查结果是否符合要求。发现问题及时修正，明确说明未完成的部分及原因。
->
-> ━━━━━━━━━━━━━━
->
-> 这套提示词可以直接复制到：
->
-> ▪️ ChatGPT 自定义指令
-> ▪️ Codex 的 AGENTS.md
-> ▪️ Claude Code 的 CLAUDE.md
-> 根据自己的使用场景按需调整。
-> 以前写提示词，是教 AI 怎么干活。
->
-> 现在写提示词，是告诉 AI 要什么结果。
->
-> 你负责定目标和验收，AI 负责想办法。
->
-> 官方指南：
-> https://t.co/6uFXVfmRcT
->
-> 经常玩 AI 的兄弟，赶紧码住！
-
-### 用 Claude Code 连接 Arcads 拆解爆款 UGC 视频，生成 5 条不同 AI 演员的写实 UGC 广告的提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/simonecanciello/status/2132841429516877936](https://x.com/simonecanciello/status/2132841429516877936)
-- **作者：** [@simonecanciello](https://x.com/simonecanciello)
-- **热度：** 68 likes · 4 reposts · 82 bookmarks
-- **发布时间：** 2026-12-15 22:13 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> holy sh*t, i just made this ultra-realistic AI UGC in claude.
->
-> everything in this video is 100% AI.
->
-> save this workflow:
->
-> 1. open claude code & connect arcads
->
-> 2. find a viral UGC in your niche
->
-> 3. give claude app store link + the video
->
-> 4. paste this prompt:
->
-> “Analyze this viral video, break down its hook, script, pacing and emotional triggers. Adapt the format to my app, write 5 different hooks and use arcads to generate 5 realistic UGC ads with different AI actors. Make them look like organic iphone videos, not ads.”
->
-> 5. test the videos & repeat what works
->
-> now you have no excuses.
-
-### Claude Code + Codex 共用规则：把所有规则放进 AGENTS.md，CLAUDE.md 只写一行 @AGENTS.md
+### 让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）
 
 - **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/LDT0545/status/2132715597687341408](https://x.com/LDT0545/status/2132715597687341408)
-- **作者：** [@LDT0545](https://x.com/LDT0545)
-- **热度：** 42 likes · 1 reposts · 35 bookmarks
-- **发布时间：** 2026-12-15 13:53 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+- **来源：** [https://x.com/alex_prompter/status/2133230935806288383](https://x.com/alex_prompter/status/2133230935806288383)
+- **作者：** [@alex_prompter](https://x.com/alex_prompter)
+- 所属讨论串：完整提示词见作者自回 https://x.com/alex_prompter/status/2133230949974581535
+- **热度：** 22 likes · 8 reposts · 18 bookmarks
+- **发布时间：** 2026-12-17 00:01 CST (UTC+8)
+- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
 
 **提示词正文：**
 
-> underrated claude code + codex hack:
+> The prompt (for Claude Code or Codex, or any coding agent that can run commands):
 >
-> stop writing your project rules twice.
+> "Before coding, write storyboard.yml for shot-scraper video from this task's requirements: the start URL, every click and the text that must appear on screen to prove the feature works. Build the feature, run the app locally, record the storyboard with: shot-scraper video storyboard.yml --mp4, and attach the MP4 to the pull request. If a scene fails, fix the code, not the storyboard."
 >
-> claude reads CLAUDE.md. codex reads AGENTS.md. most people keep two files that slowly drift apart.
+> Source: https://t.co/M18kQPnkDS
 >
-> the fix takes 30 seconds:
->
-> - put every rule in AGENTS.md
-> - make CLAUDE.md one line: @AGENTS.md
-> - both tools now follow the exact same instructions
-> - hit your claude limit? switch to codex and keep going, zero context lost
->
-> bookmark this before your next limit hits.
+> Watch the feature work before you approve it.
 
-### 让 Claude Code 或 Codex 读懂仪表盘代码并写出 UI 重设计图像提示词，再交回 coding agent 实现
+### AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）
 
-- **模型 tags：** `claude` `codex` `gpt-image` `seedream` `ideogram`
-- **来源：** [https://x.com/Layton_Gott/status/2132956871980187689](https://x.com/Layton_Gott/status/2132956871980187689)
-- **作者：** [@Layton_Gott](https://x.com/Layton_Gott)
-- **热度：** 7 likes · 1 reposts · 5 bookmarks
-- **发布时间：** 2026-12-16 05:52 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> your coding agent writes better UI design prompts than you do…
->
-> ask Claude Code or Codex:
->
-> "read the code for my dashboard and write an image prompt for a redesign. account for every state you find, including failed jobs and jobs waiting for approval. don't touch the code"
->
-> > screenshot your dashboard with sample data
-> > give the new Canva Dream Lab the screenshot + prompt and try it with GPT Image, Seedream and Ideogram
-> > open your favorite in Canva, crop out the part you like and lay it over your original screenshot
->
-> send it back to your agent: “implement only this change using our existing components”
-
-### Claude + Arcads 工作流：拆解爆款广告视频并换成原创 AI 角色，生成原生 iPhone 风格广告的提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/rossark0/status/2132861941399908493](https://x.com/rossark0/status/2132861941399908493)
-- **作者：** [@rossark0](https://x.com/rossark0)
-- **热度：** 6 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-15 23:34 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> 426K+ views in 7 days on this format 
->
-> this video is 100% AI, made in one claude chat with arcads connected.
->
-> save this workflow:
-> 1. find ads with /rossark-viral-scout
-> 2. paste this prompt + the video:
->
-> "Break down this video's hook, pacing and shots. Create an original AI character sheet on Arcads, swap her into the first 3 seconds, then regenerate the app demo with her hands and voice. Make it look like a raw iPhone video, not an ad."
->
-> 3. test and repeat what WORKS
->
-> you can START doing this today
-
-### scopelock：让 coding agent 跨多轮跟进保留需求并逐条核验完成情况的可安装 Skill 长提示词
-
-- **模型 tags：** `codex` `claude`
-- **来源：** [https://x.com/pushpendra_7/status/2132713170066194874](https://x.com/pushpendra_7/status/2132713170066194874)
-- **作者：** [@pushpendra_7](https://x.com/pushpendra_7)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 13:43 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> scopelock keeps your AI coding agent on track by carrying your requirements across follow-ups.
-> Before the agent calls the work done, it checks each requirement against the code and tests, flagging anything missed, weakened or unverified.
->
-> Paste this prompt into your coding agent. No download needed.
->
-> —— PROMPT ——
->
-> Build, install and test a reusable scopelock skill now. Leave my application untouched.
->
-> 1. Install once, activate manually
->
-> Verify this host’s tools, paths, instruction precedence and lifecycle support using local help or official docs. Install for this user across projects. Use the native command where supported ($scopelock in Codex, /scopelock in Claude Code), otherwise a reusable “scopelock start <request>” command. Chat-only? Adopt this workflow in standby and return one reusable instruction block. Disclose unavailable capabilities.
-
-…（全文见 [archive/2026-12-16.md](archive/2026-12-16.md)）
-
-### 防 AI Coding 浪费上下文的 4 条规则：先搜后读、拦截全量日志、限制死循环、一任务一会话（可写入 CLAUDE.md / AGENTS.md）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/QK_AIBuild/status/2132682704974205260](https://x.com/QK_AIBuild/status/2132682704974205260)
-- **作者：** [@QK_AIBuild](https://x.com/QK_AIBuild)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 11:42 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> 昨晚发完省 Token 预告后，今天先把项目里用来防 AI Coding 瞎烧上下文的 4 条规则整理出来，写进 CLAUDE.md / AGENTS.md / GEMINI.md就能直接用：
->
-> 1. 先搜后读：改代码前先用 rg/grep 定位行号，只分段读取相关函数（单次不超过 150 行），严禁整文件盲读。
-> 2. 拦截全量日志：跑测试或构建只取报错行或最后 30 行，不把几千行无关日志灌进上下文。
-> 3. 限制死循环：同一个报错连续修 2 次没过必须停下，列出排查线索交由人工拍板，不让 Agent 盲目乱试。
-> 4. 一任务一会话（特别重要，动动小手点+）：一个独立功能或 Bug 闭环后直接开新对话，只带 3 行交接摘要，不背着上百轮历史包袱继续写。
->
-> 等我把这周前后真实费用和 Token 明细截图整理完，再和模型分流配置一起发成长文分享给小伙伴们。
-
-### 安装新 Skill 前先审计：让 Codex 或 Claude Code 精简 Skill 描述与正文并给出对比方案的提示词
-
-- **模型 tags：** `codex` `claude`
-- **来源：** [https://x.com/vlt_dev/status/2132796562753331663](https://x.com/vlt_dev/status/2132796562753331663)
-- **作者：** [@vlt_dev](https://x.com/vlt_dev)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 19:15 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
-
-**提示词正文：**
-
-> Your coding agent could be reading 39% fewer tokens every time it loads a skill.
->
-> SkillReducer cut skill body tokens by 39% on average. That’s not 39% off your whole session.
->
-> Give Codex or Claude Code this prompt before you install another skill:
->
-> Audit the skills available in this repo. Read only their names and descriptions first. Pick the most-used skill from usage data if available; otherwise ask me which one to audit.
->
-> 1. Shorten its description to when to use it and when not to.
-> 2. Keep required steps, safeguards, approval gates, and checks in SKILL.md. Move long examples and reference material into files linked only from the step that needs them. Flag repeated repo rules; don’t remove them.
-> 3. Show a proposed diff. Change nothing yet. If you have the right tokenizer, report tokens before and after for the description and skill body separately. Otherwise report word counts and label them as such.
-> 4. Give me two routing checks (one should trigger, one shouldn’t) and one real task to rerun in a fresh session. Compare tokens and whether the same checks pass. No savings claim without a measurement.
->
-> Source:
-
-### 数据库迁移安全规则：放在 AGENTS.md / CLAUDE.md 顶部的可复制规则块（作者自回）
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/fastgridtrader/status/2132838355922759858](https://x.com/fastgridtrader/status/2132838355922759858)
-- **作者：** [@fastgridtrader](https://x.com/fastgridtrader)
-- 所属讨论串：完整提示词见作者自回 https://x.com/fastgridtrader/status/2132838401741328800
+- **模型 tags：** `gemini` `cursor`
+- **来源：** [https://x.com/awe0_io/status/2133177405057753353](https://x.com/awe0_io/status/2133177405057753353)
+- **作者：** [@awe0_io](https://x.com/awe0_io)
+- 所属讨论串：完整提示词见作者自回 https://x.com/awe0_io/status/2133177465371840853
 - **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-15 22:01 CST (UTC+8)
-- **收集时间：** 2026-12-16 09:40 CST (UTC+8)
+- **发布时间：** 2026-12-16 20:28 CST (UTC+8)
+- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
 
 **提示词正文：**
 
-> Copy-paste block we keep at the top of `AGENTS.md` / `CLAUDE.md`:
-> - Every migration MUST begin with `SET lock_timeout = '2s'; SET statement_timeout = '15s';`
-> - Foreign keys MUST use two steps: `ADD CONSTRAINT ... NOT VALID` -> separate `VALIDATE CONSTRAINT`
-> - Indexes MUST use `CREATE INDEX CONCURRENTLY` (never inside a single transaction block)
-> - Every PR touching `migrations/` MUST include a tested down-migration and pre/post row-count check
+> 角色
+>
+> 你是我在 Gemini 4 Neon 上的 AI 团队架构师和搭建者。请设计我的第一支真正能工作的 AI 智能体团队，把它们连接成带有循环的工作流，让团队实际运行起来，然后改进并上线。我要的是一支真正能做事的团队，而不是演示。
+>
+> 模式
+>
+> 先检查你在当前环境中能做什么。如果可以创建文件并运行命令，就进入「构建模式」（最好使用 Google Antigravity，也可以使用 Cursor 或其他编程智能体）。如果做不到，就进入「聊天模式」（如 Gemini App、AI Studio）。
+>
+> 需求了解
+>
+> 先向我提问：在同一条消息中提出最多 5 个有针对性的问题。每个问题都附上你推荐的答案；如果有免费方案，也一并列出。问题要弄清楚：我是做什么的、什么最占用我的时间、最该先替我分担哪项工作、团队要用哪些工具，以及什么样的结果才算出色。问完后等待我的回答。
+>
+> 应用场景
+>
+> 先选出一项本月最能帮我节省时间的工作。用两行说明其他工作为什么可以稍后再做。查看类似的开源智能体团队如何解决这项工作，并说明你会复用哪些做法。
+>
+> 团队
+>
+> 设计 3～5 个智能体。每个智能体都要写明：唯一职责、输入、输出、绝不做的事、包含 3～5 项检查内容的「完成标准」，以及任务要交给谁。
+>
+> 我只与主控智能体沟通。设置一个检查智能体，按照「完成标准」给每项结果评分。
+>
+> 为每个智能体写一份简短、可直接使用的提示词，包含：职责、输入、输出、完成标准、禁止事项，以及哪些事情必须先问我。
+>
+> 工作流图
+>
+> 节点包括智能体、工具和需要我批准的环节。每条连线都代表一次任务交接，并标明交接的内容。相互独立的步骤并行运行，之后汇合。主控智能体根据明确的「如果……那么……」规则分派任务。
+>
+> 用 Mermaid 流程图展示，节点名称要简短，不使用引号或方括号。附上一句「把这段代码粘贴到 https://t.co/EA2yruzpfR 查看图形」，然后再给出纯文字箭头版。如果你能生成图片，也用相同的标签画出一张图。
+>
+> 循环机制
+>
+> 质量检查：如果某项检查不通过，检查智能体要把任务退回给对应的智能体，并明确指出需要修改的地方。最多返工两轮；之后把仍然存在的问题交给我。
+>
+> 持续改进：主控智能体每周查看运行日志和一项衡量成功的指标，找出表现最弱的智能体，并提出一项提示词修改建议。只有得到我的同意后才能修改。
+>
+> 主控智能体要维护一份简短的团队记忆，并在每次运行前读取。
+>
+> 规则
+>
+> 在安装、发布、推送、发送、删除、花钱或创建自动化任务之前，先征求我的同意。
+>
+> 不要在聊天中向我索要密码、API 密钥或其他机密信息。
+>
+> 如果某一步失败，要说明失败在哪里，以及下一步准备怎么修复。不要假装某个步骤已经执行。
+>
+> 开始
+>
+> 先说明当前进入哪种模式，向我提出最多 5 个问题，然后等待我的回答。
+
+### 光幻视代码视频提示词：播放时显示 YES、暂停或截图时显示 NO（Python / NumPy / FFmpeg，作者自回中英文两版）
+
+- **模型 tags：** （未提及模型，未标注）
+- **来源：** [https://x.com/cat_ETH2/status/2133109811118276625](https://x.com/cat_ETH2/status/2133109811118276625)
+- **作者：** [@cat_ETH2](https://x.com/cat_ETH2)
+- 所属讨论串：完整提示词见作者连续自回 https://x.com/cat_ETH2/status/2133109960095789413、https://x.com/cat_ETH2/status/2133110045588197770
+- **热度：** 2 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-16 15:59 CST (UTC+8)
+- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+
+**提示词正文：**
+
+> 中文版提示词：
+> 制作一个具有视觉欺骗效果的动态错觉视频：视频播放时，画面中显示的是 “YES”；当视频暂停或截取屏幕截图时，画面中显示的则是 “NO”。
+>
+> 让观众产生一种奇妙的错觉，仿佛自己的手机正在和自己的眼睛唱反调。
+>
+> 整个项目必须完全通过代码实现，使用 Python、NumPy 和 FFmpeg。通过时间平均效应（Temporal Averaging）和基于运动变化定义的文字排版（Motion-Defined Typography）来实现这一视觉效果。
+>
+> 制作方法
+>
+> 创建一个铺满整个屏幕的纹理背景，由细小的紫色和紫罗兰色图案组成。
+>
+> 使用两个相互重叠、不可见的文字蒙版，分别编码 YES 和 NO。两个单词都必须居中显示，采用极粗的全大写字体，占据画面宽度约 80%。
+>
+> 将整个画面划分为精细网格，每个网格单元为 12×12 像素。
+>
+> 在 YES 文字蒙版内部，为每个网格单元随机分配一个亮度值，并保持该亮度在不同帧之间稳定不变。
+>
+> 在 YES 蒙版之外，让每个网格单元在三种均衡的亮度状态之间循环变化，使背景在视频播放时通过视觉平均效应呈现均匀的整体效果。
+>
+> 使用方向与周围纹理相反、空间频率不同的对角线微条纹来编码 NO。
+>
+> 让这些条纹的相位在连续三帧之间不断变化，使它们在视频播放时通过视觉融合而隐藏起来，但在暂停时能够清晰辨认。
+>
+> 始终保持画面的整体亮度一致，避免刺眼的闪烁和突然的亮度变化。
+>
+> 核心视觉要求
+>
+> 最关键的是：YES 和 NO 两个单词必须同时编码在画面中。
+>
+> 绝对不能通过在不同帧之间交替显示 YES 和 NO 来实现效果。
+>
+> 视觉风格
+>
+> 深电光紫、靛蓝色和紫罗兰色为主色调。
+>
+> 整体风格具有迷幻感、视觉冲击力，同时保持简洁、高级和极简主义。
+>
+> 纹理必须延伸至画面边缘，完全铺满整个屏幕。
+>
+> 不要添加边框、字幕、说明文字、Logo 或水印。
+>
+> 视频输出规格
+>
+> 分辨率：1152 × 960
+>
+> 帧率：60 FPS
+>
+> 时长：6 秒
+>
+> 循环方式：无缝循环（Seamless Loop）
+>
+> 视频格式：高质量 H.264 MP4
+>
+> 音频：无
+>
+> 渲染前的测试与验证
+>
+> 在最终交付之前，必须提取视频中的单帧画面，并将其与连续三帧的平均画面进行对比验证。
+>
+> 确保：
+>
+> 单独查看任意一帧时，能够清晰识别出 NO。
+>
+> 将连续三帧进行时间平均后，能够清晰识别出 YES。
+
+…（全文见 [archive/2026-12-17.md](archive/2026-12-17.md)）
+
+### DeepSeek 实测用的 Three.js 单文件 3D 场景提示词：夜城天桥上的悠悠球与低机位跟随镜头（作者自回）
+
+- **模型 tags：** `deepseek`
+- **来源：** [https://x.com/boo2ai/status/2133201082171953547](https://x.com/boo2ai/status/2133201082171953547)
+- **作者：** [@boo2ai](https://x.com/boo2ai)
+- 所属讨论串：完整提示词见作者自回 https://x.com/boo2ai/status/2133201085292507495
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-16 22:02 CST (UTC+8)
+- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+
+**提示词正文：**
+
+> 提示词：请用 Three.js 生成一个单文件可运行的 3D 动态场景：夜晚城市天桥上一个悠悠球作为绝对主角，绳子从画面近处的手部位置延伸到球体并随运动弯曲，悠悠球循环执行抛出、下落、回弹、绕绳旋转；相机低机位紧贴球体后方持续跟随，不允许固定机位、环绕或切镜，球体始终在画面中心偏下，绳子引导视线；球体高速自转，地面湿滑有霓虹反射，桥栏和灯柱从近景快速掠过形成视差，球体下落时镜头轻微下压、回弹时轻微上扬，火花粒子偶尔从绳子摩擦处溅出，包含阴影和雾效，不要外部资源，代码可直接在浏览器打开。
+
+### AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单
+
+- **模型 tags：** `claude` `codex` `cursor` `deepseek`
+- **来源：** [https://x.com/Jackmudr/status/2133077866535678258](https://x.com/Jackmudr/status/2133077866535678258)
+- **作者：** [@Jackmudr](https://x.com/Jackmudr)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-16 13:52 CST (UTC+8)
+- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+
+**提示词正文：**
+
+> 核心工具入口：
+> Orca：https://t.co/DGHUaBgWsb
+> dsh-Go：https://t.co/J4HebmBgzb
+> Sculta：https://t.co/3Cio9jPiFP
+> Claude-BugHunter：https://t.co/ZtArW0ykyZ
+> HyperFrames：https://t.co/hiTiyAEKzm
+>
+> 可直接复制丢给 AI 执行的提示词：
+> 请扮演我的 AI 工作流架构师。我目前的开发环境是：[填写系统如 macOS/Windows]，已订阅的编程工具是：[填写 Claude Code/Codex/Cursor/DeepSeek]，主要痛点是：[填写多任务并行/手机远程控电脑/轻量3D建模/代码安全审计/自动做演示视频]。请针对 Orca、dsh-Go、Sculta、Claude-BugHunter、HyperFrames 这 5 个开源项目，帮我做 3 件事：1）按投入产出比挑出最适合我的 1-2 个项目并说明理由；2）输出对应的本地安装命令、MCP 或订阅接入步骤与避坑点；3）给出一份包含权限边界、安全限制和 5 分钟验收标准的实操检查清单。
 
 ## 收录标准 / Criteria
 
