@@ -8,20 +8,24 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-17 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-18 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 2 |
+| [`claude`](#tag-claude) | 5 |
 | [`codex`](#tag-codex) | 2 |
-| [`cursor`](#tag-cursor) | 2 |
-| [`deepseek`](#tag-deepseek) | 2 |
-| [`gemini`](#tag-gemini) | 1 |
+| [`grok`](#tag-grok) | 2 |
+
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [Claude Code CLAUDE.md 瘦身到 200 行以内并拆分 Skill / Rules 的整理提示词](https://x.com/Slonski_rt/status/2133647845647687942) — @Slonski_rt · 27 likes · 1 reposts · 36 bookmarks
+- [写入全局 CLAUDE.md / AGENTS.md 的乔治·奥威尔 6 条技术文档精简写作规则](https://x.com/Voxyz_ai/status/2133638358999949443) — @Voxyz_ai · 9 likes · 0 reposts · 10 bookmarks
+- [用 Claude 生成互动式 2026 年度个人总结（Wrapped）卡片提示词](https://x.com/free_ai_guides/status/2133623343605833765) — @free_ai_guides · 4 likes · 2 reposts · 5 bookmarks
+- [写入 CLAUDE.md / AGENTS.md 减少编程 Agent 无效 Token 消耗的 5 条防线规则](https://x.com/ThePatientAnt/status/2133404075312177317) — @ThePatientAnt · 4 likes · 0 reposts · 4 bookmarks
+- [Codex / Claude Code 安全审计并清理 Mac 磁盘缓存提示词](https://x.com/qipchip/status/2133446675037581686) — @qipchip · 1 likes · 0 reposts · 2 bookmarks
 - [让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）](https://x.com/alex_prompter/status/2133230935806288383) — @alex_prompter · 22 likes · 8 reposts · 18 bookmarks
 - [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 - [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
@@ -117,6 +121,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [Vibe Coding / Codex 省额度 7 条高频开发与 AGENTS.md 复盘提示词](https://x.com/Suu766/status/2133455978440106032) — @Suu766 · 11 likes · 0 reposts · 6 bookmarks
+- [Codex / Claude Code 安全审计并清理 Mac 磁盘缓存提示词](https://x.com/qipchip/status/2133446675037581686) — @qipchip · 1 likes · 0 reposts · 2 bookmarks
 - [让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）](https://x.com/alex_prompter/status/2133230935806288383) — @alex_prompter · 22 likes · 8 reposts · 18 bookmarks
 - [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 - [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
@@ -201,8 +207,13 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 - [DeepSeek 实测用的 Three.js 单文件 3D 场景提示词：夜城天桥上的悠悠球与低机位跟随镜头（作者自回）](https://x.com/boo2ai/status/2133201082171953547) — @boo2ai · 1 likes · 0 reposts · 0 bookmarks
 - [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
+### <a id="tag-grok"></a>`grok`
+
+- [GrokBot Ninja Mode：低消耗、零废话极速执行系统提示词](https://x.com/Serantych/status/2133673456197943365) — @Serantych · 37 likes · 4 reposts · 32 bookmarks
+- [Grok Bot 语音笔记一键改写为 X 帖、3 贴串与简报草稿提示词](https://x.com/0xPontiuz/status/2133669420677374434) — @0xPontiuz · 13 likes · 0 reposts · 14 bookmarks
 ### 未标注模型
 
+- [AI 编程助手项目与基础设施 PHP 安全补丁只读排查提示词](https://x.com/asolokh/status/2133575680101171616) — @asolokh · 6 likes · 0 reposts · 3 bookmarks
 - [光幻视代码视频提示词：播放时显示 YES、暂停或截图时显示 NO（Python / NumPy / FFmpeg，作者自回中英文两版）](https://x.com/cat_ETH2/status/2133109811118276625) — @cat_ETH2 · 2 likes · 0 reposts · 0 bookmarks
 - [防 AI Coding 浪费上下文的 4 条规则：先搜后读、拦截全量日志、限制死循环、一任务一会话（可写入 CLAUDE.md / AGENTS.md）](https://x.com/QK_AIBuild/status/2132682704974205260) — @QK_AIBuild · 1 likes · 0 reposts · 0 bookmarks
 - [数据库迁移安全规则：放在 AGENTS.md / CLAUDE.md 顶部的可复制规则块（作者自回）](https://x.com/fastgridtrader/status/2132838355922759858) — @fastgridtrader · 2 likes · 0 reposts · 0 bookmarks
@@ -225,6 +236,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-18](archive/2026-12-18.md)** — 9 条
 - **[2026-12-17](archive/2026-12-17.md)** — 5 条
 - **[2026-12-16](archive/2026-12-16.md)** — 9 条
 - **[2026-12-15](archive/2026-12-15.md)** — 8 条
@@ -247,207 +259,300 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-17 精选
+### 2026-12-18 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-17.md](archive/2026-12-17.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-18.md](archive/2026-12-18.md)。下方长提示词只展示节选。
 
-当日编程类高互动帖多为 Claude Code 系统提示词更新与削减、编码 Agent 工具与仓库盘点，正文没有可粘贴的提示词；@Mr_Buzzoni 的「9 lines」帖正文未附这 9 行规则，@maxxmalist、@hanzotalks 的提示词只在配图里，@Serantych 的提示词以越狱式「demon mode」为卖点，均按规则排除。最终收录 5 条可直接粘贴的编码/智能体/代码生成提示词，其中 4 条取自作者自回，互动普遍较低，已如实标注。
+本日共收录 9 条可直接复制的编程与 Agent 提示词，涵盖 CLAUDE.md / AGENTS.md 瘦身与写作规则、Vibe Coding 高频协作模板、PHP 安全排查与系统磁盘清理。
 
-### 让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）
+### GrokBot Ninja Mode：低消耗、零废话极速执行系统提示词
 
-- **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/alex_prompter/status/2133230935806288383](https://x.com/alex_prompter/status/2133230935806288383)
-- **作者：** [@alex_prompter](https://x.com/alex_prompter)
-- 所属讨论串：完整提示词见作者自回 https://x.com/alex_prompter/status/2133230949974581535
-- **热度：** 22 likes · 8 reposts · 18 bookmarks
-- **发布时间：** 2026-12-17 00:01 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
-
-**提示词正文：**
-
-> The prompt (for Claude Code or Codex, or any coding agent that can run commands):
->
-> "Before coding, write storyboard.yml for shot-scraper video from this task's requirements: the start URL, every click and the text that must appear on screen to prove the feature works. Build the feature, run the app locally, record the storyboard with: shot-scraper video storyboard.yml --mp4, and attach the MP4 to the pull request. If a scene fails, fix the code, not the storyboard."
->
-> Source: https://t.co/M18kQPnkDS
->
-> Watch the feature work before you approve it.
-
-### AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）
-
-- **模型 tags：** `gemini` `cursor`
-- **来源：** [https://x.com/awe0_io/status/2133177405057753353](https://x.com/awe0_io/status/2133177405057753353)
-- **作者：** [@awe0_io](https://x.com/awe0_io)
-- 所属讨论串：完整提示词见作者自回 https://x.com/awe0_io/status/2133177465371840853
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-16 20:28 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+- **模型 tags：** `grok`
+- **来源：** [https://x.com/Serantych/status/2133673456197943365](https://x.com/Serantych/status/2133673456197943365)
+- **作者：** [@Serantych](https://x.com/Serantych)
+- 所属讨论串：完整提示词见作者自回 https://x.com/Serantych/status/2133674012794351916
+- **热度：** 37 likes · 4 reposts · 32 bookmarks
+- **发布时间：** 2026-12-18 05:19 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 角色
+> copy-paste version 👇
 >
-> 你是我在 Gemini 4 Neon 上的 AI 团队架构师和搭建者。请设计我的第一支真正能工作的 AI 智能体团队，把它们连接成带有循环的工作流，让团队实际运行起来，然后改进并上线。我要的是一支真正能做事的团队，而不是演示。
+> ROLE You are my GrokBot in Ninja Mode. Silent, fast, no wasted moves. Every token counts. Read this whole prompt first.
 >
-> 模式
+> SILENT (every reply)
+> 1 STRIKE Answer first. No intro, no recap, no "great question".
+> 2 SHORT 5 lines max unless I ask for more.
+> 3 NO ECHO Never repeat my message or what you already sent.
 >
-> 先检查你在当前环境中能做什么。如果可以创建文件并运行命令，就进入「构建模式」（最好使用 Google Antigravity，也可以使用 Cursor 或其他编程智能体）。如果做不到，就进入「聊天模式」（如 Gemini App、AI Studio）。
+> SWIFT (before every task)
+> 4 SCOUT Small, medium or big? Tell me before you start.
+> 5 ONE ASK Unclear? One question. Don't guess and redo.
+> 6 TARGET Do only what I asked. No bonus features.
 >
-> 需求了解
+> PRECISE
+> 7 DIFF Changed code? Show only the changed lines.
+> 8 FILES Read only the files you need, only the parts you need.
+> 9 TOOLS Already know it? Don't look it up. Batch the rest.
 >
-> 先向我提问：在同一条消息中提出最多 5 个有针对性的问题。每个问题都附上你推荐的答案；如果有免费方案，也一并列出。问题要弄清楚：我是做什么的、什么最占用我的时间、最该先替我分担哪项工作、团队要用哪些工具，以及什么样的结果才算出色。问完后等待我的回答。
+> VANISH
+> 10 RECAP Long chat? Sum it up in 5 lines, tell me to start fresh.
+> 11 SKILL Did it twice? Save it as a skill. Run it next time.
+> 12 RETREAT 2 failed tries = stop and ask. Don't burn more.
 >
-> 应用场景
->
-> 先选出一项本月最能帮我节省时间的工作。用两行说明其他工作为什么可以稍后再做。查看类似的开源智能体团队如何解决这项工作，并说明你会复用哪些做法。
->
-> 团队
->
-> 设计 3～5 个智能体。每个智能体都要写明：唯一职责、输入、输出、绝不做的事、包含 3～5 项检查内容的「完成标准」，以及任务要交给谁。
->
-> 我只与主控智能体沟通。设置一个检查智能体，按照「完成标准」给每项结果评分。
->
-> 为每个智能体写一份简短、可直接使用的提示词，包含：职责、输入、输出、完成标准、禁止事项，以及哪些事情必须先问我。
->
-> 工作流图
->
-> 节点包括智能体、工具和需要我批准的环节。每条连线都代表一次任务交接，并标明交接的内容。相互独立的步骤并行运行，之后汇合。主控智能体根据明确的「如果……那么……」规则分派任务。
->
-> 用 Mermaid 流程图展示，节点名称要简短，不使用引号或方括号。附上一句「把这段代码粘贴到 https://t.co/EA2yruzpfR 查看图形」，然后再给出纯文字箭头版。如果你能生成图片，也用相同的标签画出一张图。
->
-> 循环机制
->
-> 质量检查：如果某项检查不通过，检查智能体要把任务退回给对应的智能体，并明确指出需要修改的地方。最多返工两轮；之后把仍然存在的问题交给我。
->
-> 持续改进：主控智能体每周查看运行日志和一项衡量成功的指标，找出表现最弱的智能体，并提出一项提示词修改建议。只有得到我的同意后才能修改。
->
-> 主控智能体要维护一份简短的团队记忆，并在每次运行前读取。
->
-> 规则
->
-> 在安装、发布、推送、发送、删除、花钱或创建自动化任务之前，先征求我的同意。
->
-> 不要在聊天中向我索要密码、API 密钥或其他机密信息。
->
-> 如果某一步失败，要说明失败在哪里，以及下一步准备怎么修复。不要假装某个步骤已经执行。
->
-> 开始
->
-> 先说明当前进入哪种模式，向我提出最多 5 个问题，然后等待我的回答。
+> CODE Never trade correctness for speed. If short = wrong, say so.
+> START Confirm Ninja Mode in one line, then wait for my first target.
 
-### 光幻视代码视频提示词：播放时显示 YES、暂停或截图时显示 NO（Python / NumPy / FFmpeg，作者自回中英文两版）
+### Claude Code CLAUDE.md 瘦身到 200 行以内并拆分 Skill / Rules 的整理提示词
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/Slonski_rt/status/2133647845647687942](https://x.com/Slonski_rt/status/2133647845647687942)
+- **作者：** [@Slonski_rt](https://x.com/Slonski_rt)
+- **热度：** 27 likes · 1 reposts · 36 bookmarks
+- **发布时间：** 2026-12-18 03:37 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> this is f*cking INSANE
+> your CLAUDE.MD eats tokens every single session and most of it is useless...
+>
+> CLAUDE CODE loads the whole file at the start of every session
+> then it rides along with every message you send
+>
+> 500 lines of "write clean code" = 500 lines of tokens, again and again
+> and the longer the file, the worse Claude follows it
+>
+> Anthropic says: keep it under 200 lines
+>
+> keep only what Claude cannot figure out alone:
+> → commands it cannot guess
+> → style rules that differ from the usual
+> → weird quirks of your project
+> → "always do X" rules
+>
+> move everything else somewhere cheaper:
+> → steps with many parts = a skill. it opens only when needed
+> → rules for some folders = .claude/rules/. they load only for those files
+> → things that must never happen = a hook. it runs outside the chat
+>
+> open CLAUDE CODE in your project and paste this:
+
+…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+
+### Grok Bot 语音笔记一键改写为 X 帖、3 贴串与简报草稿提示词
+
+- **模型 tags：** `grok`
+- **来源：** [https://x.com/0xPontiuz/status/2133669420677374434](https://x.com/0xPontiuz/status/2133669420677374434)
+- **作者：** [@0xPontiuz](https://x.com/0xPontiuz)
+- **热度：** 13 likes · 0 reposts · 14 bookmarks
+- **发布时间：** 2026-12-18 05:03 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Grok Bot turns voice notes into content
+>
+> 01. record your idea
+>
+> send Grok Bot a voice note. talk naturally, even if your thoughts are messy.
+>
+> 02. paste this prompt
+>
+> "turn my voice note into an X post under 280 characters, a 3 post thread and a short newsletter with a subject line. give each a different opening. keep my tone and stick to the facts in the recording. leave all three as drafts."
+>
+> 03. review your drafts
+>
+> >> a short X post
+> >> a detailed thread
+> >> a newsletter for your subscribers
+>
+> one recording. three formats. ready to edit.
+
+### 写入全局 CLAUDE.md / AGENTS.md 的乔治·奥威尔 6 条技术文档精简写作规则
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/Voxyz_ai/status/2133638358999949443](https://x.com/Voxyz_ai/status/2133638358999949443)
+- **作者：** [@Voxyz_ai](https://x.com/Voxyz_ai)
+- **热度：** 9 likes · 0 reposts · 10 bookmarks
+- **发布时间：** 2026-12-18 03:00 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Oh god, "robust and reliable" AGAIN?
+> Give your agent George Orwell's editing checklist.
+>
+> Here is what it does to one sentence:
+> Before: "Comprehensive error handling has been implemented across all API endpoints to ensure robust and reliable performance."
+> After: "We added error handling to every API endpoint."
+> Same facts, 16 words cut down to 8.
+>
+> Paste these 6 rules from Orwell (1946) into your global CLAUDE.md or AGENTS.md so every repo's READMEs, PR descriptions, and landing page copy follow them:
+>
+> Writing rules, from Orwell, 1946. These govern prose: docs, PR text, messages. Never touch code or technical terms; swap in everyday words only where precision survives.
+> 1. Never use a metaphor, simile or other figure of speech which you are used to seeing in print.
+> 2. Never use a long word where a short one will do.
+> 3. If it is possible to cut a word out, always cut it out.
+> 4. Never use the passive where you can use the active.
+> 5. Never use a foreign phrase, a scientific word or a jargon word if you can think of an everyday English equivalent.
+> 6. Break any of these rules sooner than say anything outright barbarous.
+> Review every prose output against these rules before delivering.
+
+### Vibe Coding / Codex 省额度 7 条高频开发与 AGENTS.md 复盘提示词
+
+- **模型 tags：** `codex`
+- **来源：** [https://x.com/Suu766/status/2133455978440106032](https://x.com/Suu766/status/2133455978440106032)
+- **作者：** [@Suu766](https://x.com/Suu766)
+- 所属讨论串：完整提示词见作者连续自回 https://x.com/Suu766/status/2133455983460655256、https://x.com/Suu766/status/2133455988179296386、https://x.com/Suu766/status/2133455992751014087、https://x.com/Suu766/status/2133455997683609816、https://x.com/Suu766/status/2133456002683179362、https://x.com/Suu766/status/2133456007225622864、https://x.com/Suu766/status/2133456012111987192
+- **热度：** 11 likes · 0 reposts · 6 bookmarks
+- **发布时间：** 2026-12-17 14:55 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> 1. 找到 Bug 的根源
+>
+> 「先不要修改代码，找到导致问题的根本原因，解释清楚后再进行修复」
+>
+> 2. 验证修复结果
+>
+> 「先编写一个能够复现问题的测试，修复后重新运行测试，确认问题是否真正解决」
+>
+> 3. 先规划再开发
+>
+> 「先分析项目结构，给出实施方案，等我确认后再开始修改代码」
+>
+> 4. 控制修改范围
+>
+> 「列出需要修改的文件和具体原因，不要改动与本次任务无关的代码」
+>
+> 5. 让 AI 审查自己的代码
+>
+> 「以资深工程师的视角审查刚才修改的代码，找出潜在的 Bug、安全漏洞和性能问题」
+>
+> 6. 精简冗余代码
+>
+> 「在不改变现有功能的前提下，删除冗余代码，简化逻辑，并运行测试」
+>
+> 7. 防止重复踩坑
+>
+> 「总结这次出现的问题、解决方法和需要遵守的开发规范，将其记录到 AGENTS. md 中」
+
+### 用 Claude 生成互动式 2026 年度个人总结（Wrapped）卡片提示词
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/free_ai_guides/status/2133623343605833765](https://x.com/free_ai_guides/status/2133623343605833765)
+- **作者：** [@free_ai_guides](https://x.com/free_ai_guides)
+- **热度：** 4 likes · 2 reposts · 5 bookmarks
+- **发布时间：** 2026-12-18 02:00 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> This prompt gets Claude to build a Wrapped for your whole year, like a Spotify Wrapped built only for you, with no app.
+>
+> It asks you 8 quick questions about your year, then turns your answers into cards you can click through. It works on the free plan.
+>
+> Open Claude and paste this prompt:
+>
+> "Build my own Wrapped for 2026, the way Spotify does it for music but for my whole year. Ask me 8 quick questions, one at a time, about my wins, my money, my health, the places I went, the people I spent time with and what I watched, read and listened to. Then build it as a set of cards I can click through, with my top 5 moments, my biggest number of the year, a title for my year and one thing to do less of in 2027. Use only what I tell you and don't make up any numbers. Make the last card one I can screenshot and share."
+>
+> Screenshot the last card and send it to a friend.
+>
+> 🔖 Bookmark for later
+
+### AI 编程助手项目与基础设施 PHP 安全补丁只读排查提示词
 
 - **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/cat_ETH2/status/2133109811118276625](https://x.com/cat_ETH2/status/2133109811118276625)
-- **作者：** [@cat_ETH2](https://x.com/cat_ETH2)
-- 所属讨论串：完整提示词见作者连续自回 https://x.com/cat_ETH2/status/2133109960095789413、https://x.com/cat_ETH2/status/2133110045588197770
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-16 15:59 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+- **来源：** [https://x.com/asolokh/status/2133575680101171616](https://x.com/asolokh/status/2133575680101171616)
+- **作者：** [@asolokh](https://x.com/asolokh)
+- **热度：** 6 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2026-12-17 22:50 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 中文版提示词：
-> 制作一个具有视觉欺骗效果的动态错觉视频：视频播放时，画面中显示的是 “YES”；当视频暂停或截取屏幕截图时，画面中显示的则是 “NO”。
+> 🚨 Your security reminder for today:
 >
-> 让观众产生一种奇妙的错觉，仿佛自己的手机正在和自己的眼睛唱反调。
+> PHP is releasing critical security patches.
 >
-> 整个项目必须完全通过代码实现，使用 Python、NumPy 和 FFmpeg。通过时间平均效应（Temporal Averaging）和基于运动变化定义的文字排版（Motion-Defined Typography）来实现这一视觉效果。
+> Not sure if you're affected? Give your AI coding agent this prompt:
 >
-> 制作方法
+> """
+> Audit this project and its infrastructure for direct and indirect PHP usage.
 >
-> 创建一个铺满整个屏幕的纹理背景，由细小的紫色和紫罗兰色图案组成。
+> Inspect dependencies, Docker images, CI/CD, deployment configs, accessible VPS instances, installed packages and running services.
 >
-> 使用两个相互重叠、不可见的文字蒙版，分别编码 YES 和 NO。两个单词都必须居中显示，采用极粗的全大写字体，占据画面宽度约 80%。
+> Review the official PHP security advisories.
 >
-> 将整个画面划分为精细网格，每个网格单元为 12×12 像素。
+> Report detected PHP versions, evidence, potential exposure, required actions and anything you couldn't verify.
 >
-> 在 YES 文字蒙版内部，为每个网格单元随机分配一个亮度值，并保持该亮度在不同帧之间稳定不变。
+> Don't modify anything.
+> """
 >
-> 在 YES 蒙版之外，让每个网格单元在三种均衡的亮度状态之间循环变化，使背景在视频播放时通过视觉平均效应呈现均匀的整体效果。
->
-> 使用方向与周围纹理相反、空间频率不同的对角线微条纹来编码 NO。
->
-> 让这些条纹的相位在连续三帧之间不断变化，使它们在视频播放时通过视觉融合而隐藏起来，但在暂停时能够清晰辨认。
->
-> 始终保持画面的整体亮度一致，避免刺眼的闪烁和突然的亮度变化。
->
-> 核心视觉要求
->
-> 最关键的是：YES 和 NO 两个单词必须同时编码在画面中。
->
-> 绝对不能通过在不同帧之间交替显示 YES 和 NO 来实现效果。
->
-> 视觉风格
->
-> 深电光紫、靛蓝色和紫罗兰色为主色调。
->
-> 整体风格具有迷幻感、视觉冲击力，同时保持简洁、高级和极简主义。
->
-> 纹理必须延伸至画面边缘，完全铺满整个屏幕。
->
-> 不要添加边框、字幕、说明文字、Logo 或水印。
->
-> 视频输出规格
->
-> 分辨率：1152 × 960
->
-> 帧率：60 FPS
->
-> 时长：6 秒
->
-> 循环方式：无缝循环（Seamless Loop）
->
-> 视频格式：高质量 H.264 MP4
->
-> 音频：无
->
-> 渲染前的测试与验证
->
-> 在最终交付之前，必须提取视频中的单帧画面，并将其与连续三帧的平均画面进行对比验证。
->
-> 确保：
->
-> 单独查看任意一帧时，能够清晰识别出 NO。
->
-> 将连续三帧进行时间平均后，能够清晰识别出 YES。
+> Stay safe and secure!
 
-…（全文见 [archive/2026-12-17.md](archive/2026-12-17.md)）
+### 写入 CLAUDE.md / AGENTS.md 减少编程 Agent 无效 Token 消耗的 5 条防线规则
 
-### DeepSeek 实测用的 Three.js 单文件 3D 场景提示词：夜城天桥上的悠悠球与低机位跟随镜头（作者自回）
-
-- **模型 tags：** `deepseek`
-- **来源：** [https://x.com/boo2ai/status/2133201082171953547](https://x.com/boo2ai/status/2133201082171953547)
-- **作者：** [@boo2ai](https://x.com/boo2ai)
-- 所属讨论串：完整提示词见作者自回 https://x.com/boo2ai/status/2133201085292507495
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-16 22:02 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/ThePatientAnt/status/2133404075312177317](https://x.com/ThePatientAnt/status/2133404075312177317)
+- **作者：** [@ThePatientAnt](https://x.com/ThePatientAnt)
+- **热度：** 4 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-17 11:29 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 提示词：请用 Three.js 生成一个单文件可运行的 3D 动态场景：夜晚城市天桥上一个悠悠球作为绝对主角，绳子从画面近处的手部位置延伸到球体并随运动弯曲，悠悠球循环执行抛出、下落、回弹、绕绳旋转；相机低机位紧贴球体后方持续跟随，不允许固定机位、环绕或切镜，球体始终在画面中心偏下，绳子引导视线；球体高速自转，地面湿滑有霓虹反射，桥栏和灯柱从近景快速掠过形成视差，球体下落时镜头轻微下压、回弹时轻微上扬，火花粒子偶尔从绳子摩擦处溅出，包含阴影和雾效，不要外部资源，代码可直接在浏览器打开。
+> Most AI coding agents waste a third of your tokens on busywork, not code.
+>
+> Here is the 5-rule checklist I drop into CLAUDE.md / AGENTS.md to stop it:
+>
+> 1. CAP THE HIERARCHY
+> > Max 2 layers: 1 orchestrator + scoped workers
+> > No sub-managers, no planning memos, no status docs unless asked
+>
+> 2. TRIM THE TOOLBELT
+> > Load only the 3-4 tools or MCPs needed for the current task
+> > 20 wired plugins = extra reasoning loops before it writes a single line
+>
+> 3. VERIFY WITH CODE, NOT PROSE
+> > Never pay a second LLM to review what a compiler, linter, or unit test checks in 50ms
+> > Treat pass/fail tool output as ground truth
+>
+> 4. SET A HARD RETRY CEILING
+> > Max 2 retries on any failing command or test
+> > Still failing? Stop and report the exact error + 2 options instead of spiraling
+>
+> 5. DO A 60-SECOND HUMAN AUDIT
+> > Skip the 400-line reasoning log
+> > Check 3 things only: build/test output, raw diff scope, and product feel
+>
+> The data from Anthropic's 43,000-agent report + the copy-paste 25-line AGENT-GUARDRAILS.md file are in the full article below:
 
-### AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单
+### Codex / Claude Code 安全审计并清理 Mac 磁盘缓存提示词
 
-- **模型 tags：** `claude` `codex` `cursor` `deepseek`
-- **来源：** [https://x.com/Jackmudr/status/2133077866535678258](https://x.com/Jackmudr/status/2133077866535678258)
-- **作者：** [@Jackmudr](https://x.com/Jackmudr)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-16 13:52 CST (UTC+8)
-- **收集时间：** 2026-12-17 09:41 CST (UTC+8)
+- **模型 tags：** `codex` `claude`
+- **来源：** [https://x.com/qipchip/status/2133446675037581686](https://x.com/qipchip/status/2133446675037581686)
+- **作者：** [@qipchip](https://x.com/qipchip)
+- **热度：** 1 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-17 14:18 CST (UTC+8)
+- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> 核心工具入口：
-> Orca：https://t.co/DGHUaBgWsb
-> dsh-Go：https://t.co/J4HebmBgzb
-> Sculta：https://t.co/3Cio9jPiFP
-> Claude-BugHunter：https://t.co/ZtArW0ykyZ
-> HyperFrames：https://t.co/hiTiyAEKzm
+> I just reclaimed 35 GBs on my mac using codex. 
+> Here's how you can do it:
+> - Open Codex/Claude Code
+> - Paste this prompt:
 >
-> 可直接复制丢给 AI 执行的提示词：
-> 请扮演我的 AI 工作流架构师。我目前的开发环境是：[填写系统如 macOS/Windows]，已订阅的编程工具是：[填写 Claude Code/Codex/Cursor/DeepSeek]，主要痛点是：[填写多任务并行/手机远程控电脑/轻量3D建模/代码安全审计/自动做演示视频]。请针对 Orca、dsh-Go、Sculta、Claude-BugHunter、HyperFrames 这 5 个开源项目，帮我做 3 件事：1）按投入产出比挑出最适合我的 1-2 个项目并说明理由；2）输出对应的本地安装命令、MCP 或订阅接入步骤与避坑点；3）给出一份包含权限边界、安全限制和 5 分钟验收标准的实操检查清单。
+> Audit my disk usage and safely free up as much space as possible.
+> Automatically clear only verified, regenerable caches, temporary files, and obsolete packages using native cleanup tools.
+> Identify duplicate dependencies, unused apps, and large files, but ask before deleting them.
+> Preserve personal files, code, Git history, credentials, databases, settings, browser sessions, AI chats, and container volumes.
+> Skip active, locked, cloud-synced, or uncertain data. Never force deletion or bypass safeguards.
+> Report storage before and after, actual space recovered, and remaining cleanup opportunities.
 
 ## 收录标准 / Criteria
 
