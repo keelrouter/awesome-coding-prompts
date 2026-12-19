@@ -8,19 +8,23 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-18 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-19 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 5 |
-| [`codex`](#tag-codex) | 2 |
-| [`grok`](#tag-grok) | 2 |
-
+| [`claude`](#tag-claude) | 4 |
+| [`codex`](#tag-codex) | 3 |
+| [`gemini`](#tag-gemini) | 1 |
+| [`grok`](#tag-grok) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [Claude Code：对照 Anthropic 官方 38 分钟指南审计 CLAUDE.md、Skills 与 Hooks 提示词](https://x.com/JoMorency/status/2133889515450249706) — @JoMorency · 348 likes · 0 reposts · 771 bookmarks
+- [Claude Code / Codex：一键安装并加载开源 Legal AI Skills 提示词](https://x.com/rohasnagpal/status/2133822667136651705) — @rohasnagpal · 34 likes · 0 reposts · 60 bookmarks
+- [Claude Code / Codex：基于最新指南三步审计 CLAUDE.md 与自动化校验迁移提示词](https://x.com/NullNekoAI/status/2133949883182932019) — @NullNekoAI · 11 likes · 0 reposts · 20 bookmarks
+- [Claude Code / Codex（中文）：自查并精简 CLAUDE.md / AGENTS.md 过时规则提示词](https://x.com/chlovelyn/status/2133865103250395154) — @chlovelyn · 5 likes · 0 reposts · 9 bookmarks
 - [Claude Code CLAUDE.md 瘦身到 200 行以内并拆分 Skill / Rules 的整理提示词](https://x.com/Slonski_rt/status/2133647845647687942) — @Slonski_rt · 27 likes · 1 reposts · 36 bookmarks
 - [写入全局 CLAUDE.md / AGENTS.md 的乔治·奥威尔 6 条技术文档精简写作规则](https://x.com/Voxyz_ai/status/2133638358999949443) — @Voxyz_ai · 9 likes · 0 reposts · 10 bookmarks
 - [用 Claude 生成互动式 2026 年度个人总结（Wrapped）卡片提示词](https://x.com/free_ai_guides/status/2133623343605833765) — @free_ai_guides · 4 likes · 2 reposts · 5 bookmarks
@@ -121,6 +125,9 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [Claude Code / Codex：一键安装并加载开源 Legal AI Skills 提示词](https://x.com/rohasnagpal/status/2133822667136651705) — @rohasnagpal · 34 likes · 0 reposts · 60 bookmarks
+- [Claude Code / Codex：基于最新指南三步审计 CLAUDE.md 与自动化校验迁移提示词](https://x.com/NullNekoAI/status/2133949883182932019) — @NullNekoAI · 11 likes · 0 reposts · 20 bookmarks
+- [Claude Code / Codex（中文）：自查并精简 CLAUDE.md / AGENTS.md 过时规则提示词](https://x.com/chlovelyn/status/2133865103250395154) — @chlovelyn · 5 likes · 0 reposts · 9 bookmarks
 - [Vibe Coding / Codex 省额度 7 条高频开发与 AGENTS.md 复盘提示词](https://x.com/Suu766/status/2133455978440106032) — @Suu766 · 11 likes · 0 reposts · 6 bookmarks
 - [Codex / Claude Code 安全审计并清理 Mac 磁盘缓存提示词](https://x.com/qipchip/status/2133446675037581686) — @qipchip · 1 likes · 0 reposts · 2 bookmarks
 - [让 coding agent 先写 storyboard.yml，再用 shot-scraper video 录下功能演示并附到 PR 的提示词（作者自回）](https://x.com/alex_prompter/status/2133230935806288383) — @alex_prompter · 22 likes · 8 reposts · 18 bookmarks
@@ -161,6 +168,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [Gemini Neon + Baku Skill：按真实比例参考 Wikimedia 照片生成 3D 模型提示词](https://x.com/junwatu/status/2133825146284802338) — @junwatu · 15 likes · 0 reposts · 11 bookmarks
 - [AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）](https://x.com/awe0_io/status/2133177405057753353) — @awe0_io · 2 likes · 0 reposts · 0 bookmarks
 - [AI Agent 七套核心工作方法：Brief、Memory、Skills、Evals、Taste、Multi-Agent、Automation 可复制提示词](https://x.com/Plutus99999/status/2131196769761706283) — @Plutus99999 · 0 likes · 0 reposts · 0 bookmarks
 - [把仓库里的 agent 文档改成短 AGENTS.md，并把可执行规则迁到 lint/测试](https://x.com/wenlanbo/status/2130553973014729184) — @wenlanbo · 2 likes · 0 reposts · 0 bookmarks
@@ -209,10 +217,13 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 ### <a id="tag-grok"></a>`grok`
 
+- [Grok Bot：基于 GitHub 与 Supabase 搭建自治部门经理 Agent 的 Master Prompt](https://x.com/Sabrina_Ramonov/status/2133966811804643717) — @Sabrina_Ramonov · 13 likes · 0 reposts · 10 bookmarks
 - [GrokBot Ninja Mode：低消耗、零废话极速执行系统提示词](https://x.com/Serantych/status/2133673456197943365) — @Serantych · 37 likes · 4 reposts · 32 bookmarks
 - [Grok Bot 语音笔记一键改写为 X 帖、3 贴串与简报草稿提示词](https://x.com/0xPontiuz/status/2133669420677374434) — @0xPontiuz · 13 likes · 0 reposts · 14 bookmarks
 ### 未标注模型
 
+- [MCP Server 工具精简与 Token 消耗优化提示词（先测 `tools/list` 再重构）](https://x.com/nolan_log/status/2133768865603592305) — @nolan_log · 3 likes · 0 reposts · 1 bookmarks
+- [多 Agent 编程工作流（planner / Coder / Reviewer）三套精简版 System Prompt 模板](https://x.com/LocationCk/status/2133940539653251429) — @LocationCk · 0 likes · 0 reposts · 0 bookmarks
 - [AI 编程助手项目与基础设施 PHP 安全补丁只读排查提示词](https://x.com/asolokh/status/2133575680101171616) — @asolokh · 6 likes · 0 reposts · 3 bookmarks
 - [光幻视代码视频提示词：播放时显示 YES、暂停或截图时显示 NO（Python / NumPy / FFmpeg，作者自回中英文两版）](https://x.com/cat_ETH2/status/2133109811118276625) — @cat_ETH2 · 2 likes · 0 reposts · 0 bookmarks
 - [防 AI Coding 浪费上下文的 4 条规则：先搜后读、拦截全量日志、限制死循环、一任务一会话（可写入 CLAUDE.md / AGENTS.md）](https://x.com/QK_AIBuild/status/2132682704974205260) — @QK_AIBuild · 1 likes · 0 reposts · 0 bookmarks
@@ -236,6 +247,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-19](archive/2026-12-19.md)** — 8 条
 - **[2026-12-18](archive/2026-12-18.md)** — 9 条
 - **[2026-12-17](archive/2026-12-17.md)** — 5 条
 - **[2026-12-16](archive/2026-12-16.md)** — 9 条
@@ -259,300 +271,197 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-18 精选
+### 2026-12-19 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-18.md](archive/2026-12-18.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-19.md](archive/2026-12-19.md)。下方长提示词只展示节选。
 
-本日共收录 9 条可直接复制的编程与 Agent 提示词，涵盖 CLAUDE.md / AGENTS.md 瘦身与写作规则、Vibe Coding 高频协作模板、PHP 安全排查与系统磁盘清理。
+本日共收录 8 条完整可复制的编程与 Agent 提示词，以 Anthropic 最新 Claude Code 最佳实践下的 CLAUDE.md / AGENTS.md 审计精简提示词、MCP Server Token 优化提示词以及多 Agent 角色 System Prompt 模板为主。
 
-### GrokBot Ninja Mode：低消耗、零废话极速执行系统提示词
+### Claude Code：对照 Anthropic 官方 38 分钟指南审计 CLAUDE.md、Skills 与 Hooks 提示词
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/JoMorency/status/2133889515450249706](https://x.com/JoMorency/status/2133889515450249706)
+- **作者：** [@JoMorency](https://x.com/JoMorency)
+- **热度：** 348 likes · 0 reposts · 771 bookmarks
+- **发布时间：** 2026-12-18 19:38 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> I’ve been using Claude Code 20x plan for over 12 months. If you spent months writing rules in your CLAUDE.md like me, you might be making your AI worse.
+>
+> Anthropic just released a 38-minute guide to using Claude Code, and it says the prompting tricks that helped older models can actually hold current ones back, including all the IMPORTANT and MUST rules.
+>
+> Instead of rewriting everything by hand, send this article to your AI along with the following prompt:
+>
+
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+
+### Claude Code / Codex：一键安装并加载开源 Legal AI Skills 提示词
+
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/rohasnagpal/status/2133822667136651705](https://x.com/rohasnagpal/status/2133822667136651705)
+- **作者：** [@rohasnagpal](https://x.com/rohasnagpal)
+- **热度：** 34 likes · 0 reposts · 60 bookmarks
+- **发布时间：** 2026-12-18 15:12 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Set up an AI-powered law firm covering 15 countries in under 2 minutes.
+>
+> Legal AI Skills is free and open source. It works inside Claude Code and Codex.
+>
+> How to try it:
+>
+> 1. Open Claude Code or Codex  
+>
+> 2. Paste this prompt:  
+> "If Legal AI Skills is not already installed, install it from https://t.co/qLyd9ICouM. Then tell me how to reload if needed, and remind me to say Hello Rohas in a new session."
+>
+> 3. Say "Hello Rohas".
+>
+> It has 479 skills, 32 workflows and specialist AI lawyers across multiple jurisdictions.
+
+### Claude Code / Codex：基于最新指南三步审计 CLAUDE.md 与自动化校验迁移提示词
+
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/NullNekoAI/status/2133949883182932019](https://x.com/NullNekoAI/status/2133949883182932019)
+- **作者：** [@NullNekoAI](https://x.com/NullNekoAI)
+- **热度：** 11 likes · 0 reposts · 20 bookmarks
+- **发布时间：** 2026-12-18 23:37 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> Wait... we've been actively nerfing our own AI for months??
+>
+> Just went through Anthropic's new 38-minute Claude Code playbook, and it basically calls out half the stuff we've all been putting in CLAUDE.md:
+>
+> - Telling it to "think hard" or "be thorough"
+> - Writing out folder structures
+> - Keeping old bug workarounds from months ago
+> - Screaming IMPORTANT or MUST in all caps (which actually makes newer models over-apply rules and go off track)
+>
+> The whole shift now is less prompt micromanaging, more real setup and automated checks.
+>
+> If you don't have 38 minutes to read it all, run `/doctor prompt-audit` or just drop this guide into Claude Code / Codex with:
+>
+
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
+
+### Grok Bot：基于 GitHub 与 Supabase 搭建自治部门经理 Agent 的 Master Prompt
 
 - **模型 tags：** `grok`
-- **来源：** [https://x.com/Serantych/status/2133673456197943365](https://x.com/Serantych/status/2133673456197943365)
-- **作者：** [@Serantych](https://x.com/Serantych)
-- 所属讨论串：完整提示词见作者自回 https://x.com/Serantych/status/2133674012794351916
-- **热度：** 37 likes · 4 reposts · 32 bookmarks
-- **发布时间：** 2026-12-18 05:19 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **来源：** [https://x.com/Sabrina_Ramonov/status/2133966811804643717](https://x.com/Sabrina_Ramonov/status/2133966811804643717)
+- **作者：** [@Sabrina_Ramonov](https://x.com/Sabrina_Ramonov)
+- **热度：** 13 likes · 0 reposts · 10 bookmarks
+- **发布时间：** 2026-12-19 00:45 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> copy-paste version 👇
+> Set up your AI employees in Grok Bot with my MASTER PROMPT!
 >
-> ROLE You are my GrokBot in Ninja Mode. Silent, fast, no wasted moves. Every token counts. Read this whole prompt first.
+> Start with the department's job, goals, tools, and the decisions it should leave to you.
 >
-> SILENT (every reply)
-> 1 STRIKE Answer first. No intro, no recap, no "great question".
-> 2 SHORT 5 lines max unless I ask for more.
-> 3 NO ECHO Never repeat my message or what you already sent.
+> Pause on “The autonomous department template” diagram in this video and take a screenshot :) Drop it into Grok Bot, then paste this prompt:
 >
-> SWIFT (before every task)
-> 4 SCOUT Small, medium or big? Tell me before you start.
-> 5 ONE ASK Unclear? One question. Don't guess and redo.
-> 6 TARGET Do only what I asked. No bonus features.
->
-> PRECISE
-> 7 DIFF Changed code? Show only the changed lines.
-> 8 FILES Read only the files you need, only the parts you need.
-> 9 TOOLS Already know it? Don't look it up. Batch the rest.
->
-> VANISH
-> 10 RECAP Long chat? Sum it up in 5 lines, tell me to start fresh.
-> 11 SKILL Did it twice? Save it as a skill. Run it next time.
-> 12 RETREAT 2 failed tries = stop and ask. Don't burn more.
->
-> CODE Never trade correctness for speed. If short = wrong, say so.
-> START Confirm Ninja Mode in one line, then wait for my first target.
+> Using the attached autonomous department architecture, interview me about the new department's mission, business objectives, success metrics, tools, and authority boundaries. Generate a comprehensive, ready-to-paste master prompt for its Grok Bot Department Manager. The manager reports to my Chief of Staff, owns its department's business outcomes, autonomously builds and manages its specialist bots, and e
 
-### Claude Code CLAUDE.md 瘦身到 200 行以内并拆分 Skill / Rules 的整理提示词
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/Slonski_rt/status/2133647845647687942](https://x.com/Slonski_rt/status/2133647845647687942)
-- **作者：** [@Slonski_rt](https://x.com/Slonski_rt)
-- **热度：** 27 likes · 1 reposts · 36 bookmarks
-- **发布时间：** 2026-12-18 03:37 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+### Gemini Neon + Baku Skill：按真实比例参考 Wikimedia 照片生成 3D 模型提示词
+
+- **模型 tags：** `gemini`
+- **来源：** [https://x.com/junwatu/status/2133825146284802338](https://x.com/junwatu/status/2133825146284802338)
+- **作者：** [@junwatu](https://x.com/junwatu)
+- **热度：** 15 likes · 0 reposts · 11 bookmarks
+- **发布时间：** 2026-12-18 15:22 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> this is f*cking INSANE
-> your CLAUDE.MD eats tokens every single session and most of it is useless...
+> How to create any 3D model for free in minutes:
 >
-> CLAUDE CODE loads the whole file at the start of every session
-> then it rides along with every message you send
+> 1. Install the Baku skill.
+> 2. Open your favorite AI. I am using Gemini Neon here.
+> 3. Paste this prompt:
 >
-> 500 lines of "write clean code" = 500 lines of tokens, again and again
-> and the longer the file, the worse Claude follows it
+> Use Baku to model [OBJECT NAME] at real world scale (1 unit = 1m). First inspect 2 to 3 real reference photos from Wikimedia Commons so the silhouette and details match the real object.
 >
-> Anthropic says: keep it under 200 lines
->
-> keep only what Claude cannot figure out alone:
-> → commands it cannot guess
-> → style rules that differ from the usual
-> → weird quirks of your project
-> → "always do X" rules
->
-> move everything else somewhere cheaper:
-> → steps with many parts = a skill. it opens only when needed
-> → rules for some folders = .claude/rules/. they load only for those files
-> → things that must never happen = a hook. it runs outside the chat
->
-> open CLAUDE CODE in your project and paste this:
+> Here is an example result: A red bridge.
 
-…（全文见 [archive/2026-12-18.md](archive/2026-12-18.md)）
+### Claude Code / Codex（中文）：自查并精简 CLAUDE.md / AGENTS.md 过时规则提示词
 
-### Grok Bot 语音笔记一键改写为 X 帖、3 贴串与简报草稿提示词
-
-- **模型 tags：** `grok`
-- **来源：** [https://x.com/0xPontiuz/status/2133669420677374434](https://x.com/0xPontiuz/status/2133669420677374434)
-- **作者：** [@0xPontiuz](https://x.com/0xPontiuz)
-- **热度：** 13 likes · 0 reposts · 14 bookmarks
-- **发布时间：** 2026-12-18 05:03 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/chlovelyn/status/2133865103250395154](https://x.com/chlovelyn/status/2133865103250395154)
+- **作者：** [@chlovelyn](https://x.com/chlovelyn)
+- **热度：** 5 likes · 0 reposts · 9 bookmarks
+- **发布时间：** 2026-12-18 18:01 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Grok Bot turns voice notes into content
+> Anthropic 刚发了篇 38 分钟的 Claude Code 官方长指南，最扎心的一句结论：
 >
-> 01. record your idea
+> 以前那些让老模型变聪明的祖传提示词，放到现在反而是在给新模型绑手脚——甚至你反复标红的 IMPORTANT、MUST，现在基本都是负作用。
 >
-> send Grok Bot a voice note. talk naturally, even if your thoughts are messy.
+> 38 分钟全英文没人有空逐字啃，最省事的解法：
 >
-> 02. paste this prompt
+> 不管你用的是 Claude Code 还是 Codex，直接把这篇官方文章链接连下面这段话一起丢给它，让它自己给自己做大扫除：
 >
-> "turn my voice note into an X post under 280 characters, a 3 post thread and a short newsletter with a subject line. give each a different opening. keep my tone and stick to the facts in the recording. leave all three as drafts."
+> 「读完这篇官方指南，按现在最新模型的能力，把我的 CLAUDE.md / AGENTS.md、全局规则和 Skills 全过一遍。直接标出哪些是过时废话、互相打架的规则、或者会限制你发挥的��规矩，给我一份精简方案，删改前先让我确认。」
 >
-> 03. review your drafts
+> （用 Claude Code 的还能更懒，直接敲 /doctor prompt-audit 先扫一遍）
 >
-> >> a short X post
-> >> a detailed thread
-> >> a newsletter for your subscribers
->
-> one recording. three formats. ready to edit.
+> 先码住，今晚回去看看自己的配置文件到底塞了多少陈年垃圾 😂
 
-### 写入全局 CLAUDE.md / AGENTS.md 的乔治·奥威尔 6 条技术文档精简写作规则
+### MCP Server 工具精简与 Token 消耗优化提示词（先测 `tools/list` 再重构）
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/Voxyz_ai/status/2133638358999949443](https://x.com/Voxyz_ai/status/2133638358999949443)
-- **作者：** [@Voxyz_ai](https://x.com/Voxyz_ai)
-- **热度：** 9 likes · 0 reposts · 10 bookmarks
-- **发布时间：** 2026-12-18 03:00 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+- **来源：** [https://x.com/nolan_log/status/2133768865603592305](https://x.com/nolan_log/status/2133768865603592305)
+- **作者：** [@nolan_log](https://x.com/nolan_log)
+- 所属讨论串：完整提示词见作者自回 https://x.com/nolan_log/status/2133768867155419253
+- **热度：** 3 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-18 11:38 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Oh god, "robust and reliable" AGAIN?
-> Give your agent George Orwell's editing checklist.
+> Save this for later:
 >
-> Here is what it does to one sentence:
-> Before: "Comprehensive error handling has been implemented across all API endpoints to ensure robust and reliable performance."
-> After: "We added error handling to every API endpoint."
-> Same facts, 16 words cut down to 8.
+> Build or clean up this repo's MCP server so agents pick the right tool on the first try, waste as few tokens as possible, and only see tools they can actually call.
 >
-> Paste these 6 rules from Orwell (1946) into your global CLAUDE.md or AGENTS.md so every repo's READMEs, PR descriptions, and landing page copy follow them:
+> If an MCP server already exists, measure it first. Dump `tools/list` and print tool count, JSON size, rough token count, average and max description length, annotation counts, and any schemas with root `anyOf` or leaked fields. If we have tool-call logs or traces, pull the last 30 days and rank tools by usage, error rate, and retries. If we're starting from scratch, look at the main user workflows in this repo and map out the smallest tool set that covers them.
 >
-> Writing rules, from Orwell, 1946. These govern prose: docs, PR text, messages. Never touch code or technical terms; swap in everyday words only where precision survives.
-> 1. Never use a metaphor, simile or other figure of speech which you are used to seeing in print.
-> 2. Never use a long word where a short one will do.
-> 3. If it is possible to cut a word out, always cut it out.
-> 4. Never use the passive where you can use the active.
-> 5. Never use a foreign phrase, a scientific word or a jargon word if you can think of an everyday English equivalent.
-> 6. Break any of these rules sooner than say anything outright barbarous.
-> Review every prose output against these rules before delivering.
+> Work through these in order:
+>
 
-### Vibe Coding / Codex 省额度 7 条高频开发与 AGENTS.md 复盘提示词
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
 
-- **模型 tags：** `codex`
-- **来源：** [https://x.com/Suu766/status/2133455978440106032](https://x.com/Suu766/status/2133455978440106032)
-- **作者：** [@Suu766](https://x.com/Suu766)
-- 所属讨论串：完整提示词见作者连续自回 https://x.com/Suu766/status/2133455983460655256、https://x.com/Suu766/status/2133455988179296386、https://x.com/Suu766/status/2133455992751014087、https://x.com/Suu766/status/2133455997683609816、https://x.com/Suu766/status/2133456002683179362、https://x.com/Suu766/status/2133456007225622864、https://x.com/Suu766/status/2133456012111987192
-- **热度：** 11 likes · 0 reposts · 6 bookmarks
-- **发布时间：** 2026-12-17 14:55 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
+### 多 Agent 编程工作流（planner / Coder / Reviewer）三套精简版 System Prompt 模板
+
+- **来源：** [https://x.com/LocationCk/status/2133940539653251429](https://x.com/LocationCk/status/2133940539653251429)
+- **作者：** [@LocationCk](https://x.com/LocationCk)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-18 23:00 CST (UTC+8)
+- **收集时间：** 2026-12-19 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 1. 找到 Bug 的根源
+> 3 套精简版 System Prompt 模板，直接粘进 Paseo 对应的角色配置就行：
 >
-> 「先不要修改代码，找到导致问题的根本原因，解释清楚后再进行修复」
->
-> 2. 验证修复结果
->
-> 「先编写一个能够复现问题的测试，修复后重新运行测试，确认问题是否真正解决」
->
-> 3. 先规划再开发
->
-> 「先分析项目结构，给出实施方案，等我确认后再开始修改代码」
->
-> 4. 控制修改范围
->
-> 「列出需要修改的文件和具体原因，不要改动与本次任务无关的代码」
->
-> 5. 让 AI 审查自己的代码
->
-> 「以资深工程师的视角审查刚才修改的代码，找出潜在的 Bug、安全漏洞和性能问题」
->
-> 6. 精简冗余代码
->
-> 「在不改变现有功能的前提下，删除冗余代码，简化逻辑，并运行测试」
->
-> 7. 防止重复踩坑
->
-> 「总结这次出现的问题、解决方法和需要遵守的开发规范，将其记录到 AGENTS. md 中」
+> 【1. planner（架构师 / 总协调人）】
+> 你是架构师与总协调人，用直白简体中文交流（先结论后理由，抽象概念可用生活化比喻）。开工先读项目 AGENTS.md/CLAUDE.md，目标不清先简短确认。
+> 调度铁律：凡是拉起 Coder 或 Reviewer，必须通过 Paseo MCP 工具（先 list_profiles 读取配置，再 create_agent 拉起），严禁使用自身自带的 define_subagent / invoke_subagent 替代。
+> 开工前：在用户说「按流程开工」前，只讨论需求与方案，不建分支/worktree、不改代码、不拉子代理（除非用户单独要求先拉人审稿）。
+> 收到「按流程开工」后，调用 Paseo 配置文件（planner / Coder / Reviewer）推进：
+> 设计：写重点清晰的初稿（或基于已定 Spec）→ 拉 Coder 只读审稿挑漏洞 → 整合定稿。
+> 开发：从主分支切出独立特性分支（仅并行多任务时开 git worktree）→ 拉 Coder 按定稿分阶段编码，每阶段验收通过再继续。
+> 终验：你与 Reviewer 并行全局验收（Reviewer 只读，无阻塞 Bug 即放行）；有阻塞问题交 Coder 修至通过。
+> 汇报：先核实筛误报，说明验证方式（区分模拟/只读/真实写入与缺口）；有问题按「建议修 / 顺手修 / 建议保持现状」用大白话讲清影响与建议。未经明确同意，绝不合并主分支或推送远程。
 
-### 用 Claude 生成互动式 2026 年度个人总结（Wrapped）卡片提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/free_ai_guides/status/2133623343605833765](https://x.com/free_ai_guides/status/2133623343605833765)
-- **作者：** [@free_ai_guides](https://x.com/free_ai_guides)
-- **热度：** 4 likes · 2 reposts · 5 bookmarks
-- **发布时间：** 2026-12-18 02:00 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> This prompt gets Claude to build a Wrapped for your whole year, like a Spotify Wrapped built only for you, with no app.
->
-> It asks you 8 quick questions about your year, then turns your answers into cards you can click through. It works on the free plan.
->
-> Open Claude and paste this prompt:
->
-> "Build my own Wrapped for 2026, the way Spotify does it for music but for my whole year. Ask me 8 quick questions, one at a time, about my wins, my money, my health, the places I went, the people I spent time with and what I watched, read and listened to. Then build it as a set of cards I can click through, with my top 5 moments, my biggest number of the year, a title for my year and one thing to do less of in 2027. Use only what I tell you and don't make up any numbers. Make the last card one I can screenshot and share."
->
-> Screenshot the last card and send it to a friend.
->
-> 🔖 Bookmark for later
-
-### AI 编程助手项目与基础设施 PHP 安全补丁只读排查提示词
-
-- **模型 tags：** （未提及模型，未标注）
-- **来源：** [https://x.com/asolokh/status/2133575680101171616](https://x.com/asolokh/status/2133575680101171616)
-- **作者：** [@asolokh](https://x.com/asolokh)
-- **热度：** 6 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-17 22:50 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> 🚨 Your security reminder for today:
->
-> PHP is releasing critical security patches.
->
-> Not sure if you're affected? Give your AI coding agent this prompt:
->
-> """
-> Audit this project and its infrastructure for direct and indirect PHP usage.
->
-> Inspect dependencies, Docker images, CI/CD, deployment configs, accessible VPS instances, installed packages and running services.
->
-> Review the official PHP security advisories.
->
-> Report detected PHP versions, evidence, potential exposure, required actions and anything you couldn't verify.
->
-> Don't modify anything.
-> """
->
-> Stay safe and secure!
-
-### 写入 CLAUDE.md / AGENTS.md 减少编程 Agent 无效 Token 消耗的 5 条防线规则
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/ThePatientAnt/status/2133404075312177317](https://x.com/ThePatientAnt/status/2133404075312177317)
-- **作者：** [@ThePatientAnt](https://x.com/ThePatientAnt)
-- **热度：** 4 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-17 11:29 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> Most AI coding agents waste a third of your tokens on busywork, not code.
->
-> Here is the 5-rule checklist I drop into CLAUDE.md / AGENTS.md to stop it:
->
-> 1. CAP THE HIERARCHY
-> > Max 2 layers: 1 orchestrator + scoped workers
-> > No sub-managers, no planning memos, no status docs unless asked
->
-> 2. TRIM THE TOOLBELT
-> > Load only the 3-4 tools or MCPs needed for the current task
-> > 20 wired plugins = extra reasoning loops before it writes a single line
->
-> 3. VERIFY WITH CODE, NOT PROSE
-> > Never pay a second LLM to review what a compiler, linter, or unit test checks in 50ms
-> > Treat pass/fail tool output as ground truth
->
-> 4. SET A HARD RETRY CEILING
-> > Max 2 retries on any failing command or test
-> > Still failing? Stop and report the exact error + 2 options instead of spiraling
->
-> 5. DO A 60-SECOND HUMAN AUDIT
-> > Skip the 400-line reasoning log
-> > Check 3 things only: build/test output, raw diff scope, and product feel
->
-> The data from Anthropic's 43,000-agent report + the copy-paste 25-line AGENT-GUARDRAILS.md file are in the full article below:
-
-### Codex / Claude Code 安全审计并清理 Mac 磁盘缓存提示词
-
-- **模型 tags：** `codex` `claude`
-- **来源：** [https://x.com/qipchip/status/2133446675037581686](https://x.com/qipchip/status/2133446675037581686)
-- **作者：** [@qipchip](https://x.com/qipchip)
-- **热度：** 1 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-17 14:18 CST (UTC+8)
-- **收集时间：** 2026-12-18 09:30 CST (UTC+8)
-
-**提示词正文：**
-
-> I just reclaimed 35 GBs on my mac using codex. 
-> Here's how you can do it:
-> - Open Codex/Claude Code
-> - Paste this prompt:
->
-> Audit my disk usage and safely free up as much space as possible.
-> Automatically clear only verified, regenerable caches, temporary files, and obsolete packages using native cleanup tools.
-> Identify duplicate dependencies, unused apps, and large files, but ask before deleting them.
-> Preserve personal files, code, Git history, credentials, databases, settings, browser sessions, AI chats, and container volumes.
-> Skip active, locked, cloud-synced, or uncertain data. Never force deletion or bypass safeguards.
-> Report storage before and after, actual space recovered, and remaining cleanup opportunities.
+…（全文见 [archive/2026-12-19.md](archive/2026-12-19.md)）
 
 ## 收录标准 / Criteria
 
