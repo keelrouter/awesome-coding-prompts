@@ -8,22 +8,26 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-20 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-21 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 8 |
-| [`codex`](#tag-codex) | 4 |
+| [`claude`](#tag-claude) | 5 |
+| [`codex`](#tag-codex) | 3 |
+| [`chatgpt`](#tag-chatgpt) | 1 |
 | [`cursor`](#tag-cursor) | 1 |
 | [`gemini`](#tag-gemini) | 1 |
 | [`muse`](#tag-muse) | 1 |
-| [`nano-banana`](#tag-nano-banana) | 1 |
-| [`seedream`](#tag-seedream) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [每个编程 Agent 仓库都可加入的 5 行系统提示词规则（Claude Code / Codex / Cursor）](https://x.com/divyanshu_me/status/2134816131521118532) — @divyanshu_me · 0 likes · 0 reposts · 0 bookmarks
+- [Claude：从零构建本地自适应配乐工具（截图理解 → 音乐提示词 → 分层循环）的完整项目提示词](https://x.com/AIProjectIdeas/status/2134711430834512007) — @AIProjectIdeas · 1 likes · 0 reposts · 0 bookmarks
+- [让 Claude Code / Codex 安装开源视频提示词 Skill 并检查依赖的提示词](https://x.com/fan1769311/status/2134484201277890825) — @fan1769311 · 1 likes · 0 reposts · 1 bookmarks
+- [用 Claude 构建多 canister ICP 应用的流程说明（ICP skills、CLAUDE.md 与状态文档）](https://x.com/danf25971/status/2134525356078256334) — @danf25971 · 5 likes · 2 reposts · 1 bookmarks
+- [让 Codex / Claude Code 开启 Google Antigravity 内置简体中文界面的提示词（作者自回）](https://x.com/asi5201/status/2134465924015010252) — @asi5201 · 34 likes · 1 reposts · 41 bookmarks
 - [Claude Code / Codex：克隆 TsubuNova 并注册其 MCP Server，为游戏制作 3D 粒子/着色器特效的提示词](https://x.com/GeekyPlaya/status/2134261215807308072) — @GeekyPlaya · 0 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词](https://x.com/IntimacyLabX/status/2134317849556508997) — @IntimacyLabX · 2 likes · 0 reposts · 0 bookmarks
 - [Claude Code：用 yt-dlp 统计多个频道最新 Shorts 的最低/中位/最高播放量并比较格式下限的提示词](https://x.com/theoardley/status/2134440004352946426) — @theoardley · 1 likes · 0 reposts · 2 bookmarks
@@ -118,6 +122,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [每个编程 Agent 仓库都可加入的 5 行系统提示词规则（Claude Code / Codex / Cursor）](https://x.com/divyanshu_me/status/2134816131521118532) — @divyanshu_me · 0 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词](https://x.com/IntimacyLabX/status/2134317849556508997) — @IntimacyLabX · 2 likes · 0 reposts · 0 bookmarks
 - [AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）](https://x.com/awe0_io/status/2133177405057753353) — @awe0_io · 2 likes · 0 reposts · 0 bookmarks
 - [AI 工作流架构师提示词：按环境与痛点从 5 个开源项目中选型，并给出安装步骤与验收清单](https://x.com/Jackmudr/status/2133077866535678258) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
@@ -137,6 +142,9 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [每个编程 Agent 仓库都可加入的 5 行系统提示词规则（Claude Code / Codex / Cursor）](https://x.com/divyanshu_me/status/2134816131521118532) — @divyanshu_me · 0 likes · 0 reposts · 0 bookmarks
+- [让 Claude Code / Codex 安装开源视频提示词 Skill 并检查依赖的提示词](https://x.com/fan1769311/status/2134484201277890825) — @fan1769311 · 1 likes · 0 reposts · 1 bookmarks
+- [让 Codex / Claude Code 开启 Google Antigravity 内置简体中文界面的提示词（作者自回）](https://x.com/asi5201/status/2134465924015010252) — @asi5201 · 34 likes · 1 reposts · 41 bookmarks
 - [Claude Code / Codex：克隆 TsubuNova 并注册其 MCP Server，为游戏制作 3D 粒子/着色器特效的提示词](https://x.com/GeekyPlaya/status/2134261215807308072) — @GeekyPlaya · 0 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词](https://x.com/IntimacyLabX/status/2134317849556508997) — @IntimacyLabX · 2 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code（中文）：阅读 Three.js 人体解剖与 3D 角色系统文档并搭建可交互 Demo 的提示词](https://x.com/Jackmudr/status/2134132269573140680) — @Jackmudr · 4 likes · 0 reposts · 3 bookmarks
@@ -184,6 +192,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [Claude：从零构建本地自适应配乐工具（截图理解 → 音乐提示词 → 分层循环）的完整项目提示词](https://x.com/AIProjectIdeas/status/2134711430834512007) — @AIProjectIdeas · 1 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词](https://x.com/IntimacyLabX/status/2134317849556508997) — @IntimacyLabX · 2 likes · 0 reposts · 0 bookmarks
 - [Gemini Neon + Baku Skill：按真实比例参考 Wikimedia 照片生成 3D 模型提示词](https://x.com/junwatu/status/2133825146284802338) — @junwatu · 15 likes · 0 reposts · 11 bookmarks
 - [AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）](https://x.com/awe0_io/status/2133177405057753353) — @awe0_io · 2 likes · 0 reposts · 0 bookmarks
@@ -204,6 +213,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-chatgpt"></a>`chatgpt`
 
+- [Claude：从零构建本地自适应配乐工具（截图理解 → 音乐提示词 → 分层循环）的完整项目提示词](https://x.com/AIProjectIdeas/status/2134711430834512007) — @AIProjectIdeas · 1 likes · 0 reposts · 0 bookmarks
 - [基于 GPT-6.3 Astra 官方提示词指南提炼的 7 条通用提示词：可复制到 ChatGPT 自定义指令、Codex AGENTS.md 或 Claude Code CLAUDE.md](https://x.com/AIFinderLab/status/2132722057565835363) — @AIFinderLab · 295 likes · 48 reposts · 310 bookmarks
 - [让 ChatGPT Dot 连接 Codex 环境并启用 GPT-6.3 Astra 子代理的配置提示词](https://x.com/iadityavikram/status/2132033810305069143) — @iadityavikram · 0 likes · 0 reposts · 0 bookmarks
 - [GPT-6.3 Astra x AEO 入门：可粘贴的 AGENTS.md 规则与 Codex 站点审计修复提示词](https://x.com/thejayden/status/2131664164531610074) — @thejayden · 17 likes · 1 reposts · 19 bookmarks
@@ -212,6 +222,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-muse"></a>`muse`
 
+- [让 Codex / Claude Code 开启 Google Antigravity 内置简体中文界面的提示词（作者自回）](https://x.com/asi5201/status/2134465924015010252) — @asi5201 · 34 likes · 1 reposts · 41 bookmarks
 - [Claude + gethookd MCP：找出竞品表现最好的视频广告，并逐帧反推为 AI 视频提示词](https://x.com/simonecanciello/status/2134301037062218137) — @simonecanciello · 11 likes · 0 reposts · 16 bookmarks
 - [Muse「复活包」：自动备份到 Google Drive 与从备份恢复的两段提示词](https://x.com/kuk47377341/status/2132473181248049249) — @kuk47377341 · 10 likes · 2 reposts · 14 bookmarks
 
@@ -252,6 +263,9 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### 未标注模型
 
+- [在编程 Agent 中阅读 AGENTS.md 与 build-rattle skill 并逐步做原型的提示词](https://x.com/devanshumd/status/2134595876547084375) — @devanshumd · 0 likes · 0 reposts · 0 bookmarks
+- [重构前先让 AI 读文件、列依赖、不改代码的提示词](https://x.com/notjasonadno/status/2134772598751813917) — @notjasonadno · 1 likes · 0 reposts · 0 bookmarks
+- [让编程 Agent 先审计数据模型再写图表代码的提示词](https://x.com/kyleryan/status/2134740786130338257) — @kyleryan · 1 likes · 0 reposts · 1 bookmarks
 - [MCP Server 工具精简与 Token 消耗优化提示词（先测 `tools/list` 再重构）](https://x.com/nolan_log/status/2133768865603592305) — @nolan_log · 3 likes · 0 reposts · 1 bookmarks
 - [多 Agent 编程工作流（planner / Coder / Reviewer）三套精简版 System Prompt 模板](https://x.com/LocationCk/status/2133940539653251429) — @LocationCk · 0 likes · 0 reposts · 0 bookmarks
 - [AI 编程助手项目与基础设施 PHP 安全补丁只读排查提示词](https://x.com/asolokh/status/2133575680101171616) — @asolokh · 6 likes · 0 reposts · 3 bookmarks
@@ -277,6 +291,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-21](archive/2026-12-21.md)** — 8 条
 - **[2026-12-20](archive/2026-12-20.md)** — 8 条
 - **[2026-12-19](archive/2026-12-19.md)** — 8 条
 - **[2026-12-18](archive/2026-12-18.md)** — 9 条
@@ -302,209 +317,142 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-20 精选
+### 2026-12-21 精选
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-20.md](archive/2026-12-20.md)。下方长提示词只展示节选。
+完整正文、热度数字与原帖链接见 [archive/2026-12-21.md](archive/2026-12-21.md)。下方长提示词只展示节选。
 
-本日共收录 8 条完整可复制的编程与 Agent 提示词，例如：Claude Code：添加 Stop hook，在结束前自动跑测试、类型与 lint 检查并在失败时退回修复的提示词、用 Ollama 在本机免费运行 Claude Code：让编程 Agent 检查硬件、安装并测试的设置提示词、Claude + gethookd MCP：找出竞品表现最好的视频广告，并逐帧反推为 AI 视频提示词。
+本日共收录 8 条完整可复制的编程与 Agent 提示词，例如：让 Codex / Claude Code 开启 Google Antigravity 内置简体中文界面的提示词（作者自回）、用 Claude 构建多 canister ICP 应用的流程说明（ICP skills、CLAUDE.md 与状态文档）、让 Claude Code / Codex 安装开源视频提示词 Skill 并检查依赖的提示词。
 
-### Claude Code：添加 Stop hook，在结束前自动跑测试、类型与 lint 检查并在失败时退回修复的提示词
+### 让 Codex / Claude Code 开启 Google Antigravity 内置简体中文界面的提示词（作者自回）
+
+- **模型 tags：** `codex` `claude` `muse`
+- **来源：** [https://x.com/asi5201/status/2134465924015010252](https://x.com/asi5201/status/2134465924015010252)
+- **作者：** [@asi5201](https://x.com/asi5201)
+- 所属讨论串：完整提示词见作者自回 https://x.com/asi5201/status/2134595996172660813
+- **热度：** 34 likes · 1 reposts · 41 bookmarks
+- **发布时间：** 2026-12-20 09:48 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> 请帮我开启 Google Antigravity 内置简体中文界面，检查 zh-CN 语言资源及 enable-i18n 实验开关，优先使用本地配置启用，修改前备份，遇到风险先询问我。不要安装第三方汉化补丁或修改客户端签名文件。完成后重启并验证。
+
+### 用 Claude 构建多 canister ICP 应用的流程说明（ICP skills、CLAUDE.md 与状态文档）
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/addyosmani/status/2134453729986560380](https://x.com/addyosmani/status/2134453729986560380)
-- **作者：** [@addyosmani](https://x.com/addyosmani)
-- **热度：** 115 likes · 7 reposts · 152 bookmarks
-- **发布时间：** 2026-12-20 09:00 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+- **来源：** [https://x.com/danf25971/status/2134525356078256334](https://x.com/danf25971/status/2134525356078256334)
+- **作者：** [@danf25971](https://x.com/danf25971)
+- **热度：** 5 likes · 2 reposts · 1 bookmarks
+- **发布时间：** 2026-12-20 13:44 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> Tip: You can configure Claude to fix any failing tests it runs before it says it's done.
->
-> One little script solves this - no more copy-pasting errors. Just add a Stop hook in your repository that automatically fires whenever Claude attempts to complete. You could implement this in CLAUDE.md, but in long sessions Claude might ignore this. With a hook you don't need to worry. Just paste this into Claude Code:
+> Building a multi-canister ICP app with Claude
+> Dec 19, 2026 · @Jesse Danford
+> Start here: install the ICP skills
+> Install DFINITY’s ICP skills before writing any code. Coding agents often get ICP details wrong: APIs, package versions and deploy settings. The skills give the agent correct canister IDs, tested Motoko and Rust patterns, and known pitfalls.
+> Install into a project: npx skills add dfinity/icskills (it detects Claude Code and puts the skills in the right folder).
+> Keep them current in Claude Code: add the autosync-ic-skills skill, which refreshes them at the start of each session.
+> Tell Claude in your project rules that the skills come before its general knowledge for anything ICP.
 
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
 
-### 用 Ollama 在本机免费运行 Claude Code：让编程 Agent 检查硬件、安装并测试的设置提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/oliviscusAI/status/2134141525169000518](https://x.com/oliviscusAI/status/2134141525169000518)
-- **作者：** [@oliviscusAI](https://x.com/oliviscusAI)
-- **热度：** 28 likes · 3 reposts · 42 bookmarks
-- **发布时间：** 2026-12-19 12:19 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> you can now run Claude Code on your own machine for $0 with one prompt...
->
-> Ollama now speaks Claude Code's language out of the box, so a free model runs straight on your computer.
->
-> no API keys, no env files, no monthly bill.
->
-> the setup in 3 moves:
-> • Ollama runs the free model locally
-> • bump the context length to 64K so Claude Code has room to think
-> • `ollama launch claude` wires both together
->
-> pick the model that fits your machine:
-> • light laptops: qwen3.5
-> • gaming PCs: gemma4
-> • bigger Macs or workstations: qwen3-coder
->
-> fair warning: Claude Code sends a big system prompt and tool list with every message, so weaker laptops pause before replying.
-
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
-
-### Claude + gethookd MCP：找出竞品表现最好的视频广告，并逐帧反推为 AI 视频提示词
-
-- **模型 tags：** `claude` `seedream` `nano-banana` `muse`
-- **来源：** [https://x.com/simonecanciello/status/2134301037062218137](https://x.com/simonecanciello/status/2134301037062218137)
-- **作者：** [@simonecanciello](https://x.com/simonecanciello)
-- **热度：** 11 likes · 0 reposts · 16 bookmarks
-- **发布时间：** 2026-12-19 22:53 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> if you want to make $20k/month with your product + AI influencers, save this.
->
-> 1. connect gethookd mcp to claude
->
-> 2. paste this prompt to find your competitors’ best ads:
->
-> “Find the best-performing video ads from my competitors using gethookd and return the original video links.”
->
-> 3. download the videos & ask claude to reverse-engineer them:
->
-> “Analyze these video ads frame by frame and reverse-engineer them into detailed AI video prompts, matching their camera movements, acting, lighting, pacing and audio as closely as possible.”
->
-> 4. create your AI character with seedream 5.5 or nano banana 3
->
-> 5. use muse video 2 to recreate the videos with your own copy for $0
-
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
-
-### Claude Code / Codex：排查本地 MCP Server 是否绑定 localhost 且未校验 Host/Origin（DNS rebinding）的只读提示词
+### 让 Claude Code / Codex 安装开源视频提示词 Skill 并检查依赖的提示词
 
 - **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/StalwartCoder/status/2134317837204287749](https://x.com/StalwartCoder/status/2134317837204287749)
-- **作者：** [@StalwartCoder](https://x.com/StalwartCoder)
-- **热度：** 6 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-20 00:00 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+- **来源：** [https://x.com/fan1769311/status/2134484201277890825](https://x.com/fan1769311/status/2134484201277890825)
+- **作者：** [@fan1769311](https://x.com/fan1769311)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-20 11:01 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 127.0.0.1 isn't private if a web page can dns rebind to it. fastmcp's run() on loopback accepted any Host and Origin until 4.2.9 / 3.4.14.
+> 请帮我安装这个开源 Skill：
 >
-> prompt for claude code or codex:
->
-> "find every local mcp server in this repo and in my agent configs. for each one check if it binds to localhost without auth and whether it validates Host and Origin. list the ones a browser tab could reach, the fastmcp version if any, and the exact fix. don't change anything yet."
->
-> https://t.co/tKF8tiwGUY
+> 检查项目文件和运行依赖，将其安装到对应的 Skills 目录，检查 Python、FFmpeg 和 FFprobe 是否可用，并告诉我如何调用它。暂时不要生成视频或消耗任何付费额度。
 
-### Codex / Claude Code（中文）：阅读 Three.js 人体解剖与 3D 角色系统文档并搭建可交互 Demo 的提示词
+### 让编程 Agent 先审计数据模型再写图表代码的提示词
 
-- **模型 tags：** `codex` `claude`
-- **来源：** [https://x.com/Jackmudr/status/2134132269573140680](https://x.com/Jackmudr/status/2134132269573140680)
-- **作者：** [@Jackmudr](https://x.com/Jackmudr)
-- **热度：** 4 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-19 11:42 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+- **来源：** [https://x.com/kyleryan/status/2134740786130338257](https://x.com/kyleryan/status/2134740786130338257)
+- **作者：** [@kyleryan](https://x.com/kyleryan)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-21 04:00 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> 想把这套人体解剖和3D角色系统集成到自己的游戏、网页或者AI项目里的，可以直接把下面这段提示词丢给Codex或Claude Code：
->
-> 「你是一名精通Three.js、WebGL和3D角色渲染的工程师。
->
-> 请阅读 https://t.co/tGmwG0jpff 的官方文档及源码，完成以下任务：
->
-> 检查我的本地开发环境，安装依赖并启动项目。
-> 分析肌肉、脂肪、肌腱及皮肤网格形变的核心实现。
-> 创建一个可交互的局部人体解剖Demo，支持旋转、缩放、关节运动及不同组织层的显示和隐藏。
-> 根据我的项目需求，制定局部高精度渲染方案，尽可能降低性能开销。
-> 检查glTF和FBX格式的导出支持情况，列出兼容性问题及解决方案。」
+> "audit the data model before writing any chart code:
+> 1. state the exact grain of each table
+> 2. list every join key and flag any fan-out risk
+> 3. write the sql for each metric and print one sample output row
+> 4. stop for my yes before touching the ui"
 
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+### Claude：从零构建本地自适应配乐工具（截图理解 → 音乐提示词 → 分层循环）的完整项目提示词
 
-### Claude Code：用 yt-dlp 统计多个频道最新 Shorts 的最低/中位/最高播放量并比较格式下限的提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/theoardley/status/2134440004352946426](https://x.com/theoardley/status/2134440004352946426)
-- **作者：** [@theoardley](https://x.com/theoardley)
-- **热度：** 1 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-20 08:05 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+- **模型 tags：** `claude` `chatgpt` `gemini`
+- **来源：** [https://x.com/AIProjectIdeas/status/2134711430834512007](https://x.com/AIProjectIdeas/status/2134711430834512007)
+- **作者：** [@AIProjectIdeas](https://x.com/AIProjectIdeas)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-21 02:04 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> codebruh hit 111M views 44 days after its first Short
+> 🎭 ROLE:
+> Act as a patient senior developer and teacher. You explain things like I am a beginner, you never skip steps, and you check that each part works before we move on.
 >
-> paste this prompt in Claude Code before u copy a channel ↓
+> 🎯 GOAL:
+> Help me build, from zero to a finished working version, a local tool that composes adaptive music for my 3D scenes or game levels. I give it screenshots (for example one per time of day or weather). A vision model describes each one, the description becomes a music prompt, and a local music generator composes loops that fit. My scene then mixes the layers live depending on what happens (hour, weather). Everything must be free, run on my own computer and need no paid APIs.
 >
-> Read the views of the 10 newest Shorts on each channel below, and skip any posted in the last 3 days (their views are still climbing). Use yt-dlp, install it if it's missing.
-> https://t.co/o19MEp7nKj
-> https://t.co/FFGF7Ythqi
-> https://t.co/mBuoQjJ48g
-> Give me one table: channel, lowest, middle and highest views. Then tell me which channel has the biggest lowest number.
->
-> i ran it today, codebruh's worst recent Short had 698K views
->
-> another channel had a 2.4M hit and its worst was 471
->
-> a channel's best video can be luck, its WORST one shows what the format really does
+> 👤 ABOUT ME:
 
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+…（全文见 [archive/2026-12-21.md](archive/2026-12-21.md)）
 
-### Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词
+### 重构前先让 AI 读文件、列依赖、不改代码的提示词
 
-- **模型 tags：** `codex` `claude` `cursor` `gemini`
-- **来源：** [https://x.com/IntimacyLabX/status/2134317849556508997](https://x.com/IntimacyLabX/status/2134317849556508997)
-- **作者：** [@IntimacyLabX](https://x.com/IntimacyLabX)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-20 00:00 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+- **来源：** [https://x.com/notjasonadno/status/2134772598751813917](https://x.com/notjasonadno/status/2134772598751813917)
+- **作者：** [@notjasonadno](https://x.com/notjasonadno)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-21 06:07 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> GitHub:
-> https://t.co/UHDDg0Ab1x
->
-> Compatible with Codex, Claude Code, Cursor, Gemini CLI, and other AI agents.
->
-> Copy and paste this prompt:
->
-> Read https://t.co/DsWbbIRjEl and the official ToolUniverse repository. Install and configure ToolUniverse for my current operating system and AI agent.
->
-> 1. Check all required dependencies.
-> 2. Install ToolUniverse and configure its MCP server.
-> 3. Install the official scientific agent skills.
-> 4. Check API keys and tool availability.
-> 5. Validate literature search, protein information retrieval, and drug target analysis.
-> 6. Provide installation logs, available tools, and validation results.
+> "read the files first and list every dependency this touches.
+> do not edit code yet.
+> tell me the smallest change that fixes it and what could break."
 
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+### 每个编程 Agent 仓库都可加入的 5 行系统提示词规则（Claude Code / Codex / Cursor）
 
-### Claude Code / Codex：克隆 TsubuNova 并注册其 MCP Server，为游戏制作 3D 粒子/着色器特效的提示词
-
-- **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/GeekyPlaya/status/2134261215807308072](https://x.com/GeekyPlaya/status/2134261215807308072)
-- **作者：** [@GeekyPlaya](https://x.com/GeekyPlaya)
+- **模型 tags：** `claude` `codex` `cursor`
+- **来源：** [https://x.com/divyanshu_me/status/2134816131521118532](https://x.com/divyanshu_me/status/2134816131521118532)
+- **作者：** [@divyanshu_me](https://x.com/divyanshu_me)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-19 20:15 CST (UTC+8)
-- **收集时间：** 2026-12-20 09:23 CST (UTC+8)
+- **发布时间：** 2026-12-21 09:00 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
 
 **提示词正文：**
 
-> indie devs: paste this into Claude Code or Codex if you're tired of spending half a day tweaking particles and shaders by hand.
->
-> someone just open-sourced TsubuNova (MIT), a local 3D VFX editor that exports to Unity, Unreal, Godot, or transparent PNG flipbooks and ships with its own stdio MCP server (no extra API key).
->
-> prompt to paste into your bot:
+> "Before editing any file:
+> 1. List the exact files you will touch and why.
+> 2. Never invent API keys, endpoints, or metrics.
+> 3. Run the typecheck or test command after every change.
+> 4. If a step fails twice, stop and show the exact error instead of guessing.
+> 5. Keep diffs minimal. Do not refactor unrelated code."
 
-…（全文见 [archive/2026-12-20.md](archive/2026-12-20.md)）
+### 在编程 Agent 中阅读 AGENTS.md 与 build-rattle skill 并逐步做原型的提示词
+
+- **来源：** [https://x.com/devanshumd/status/2134595876547084375](https://x.com/devanshumd/status/2134595876547084375)
+- **作者：** [@devanshumd](https://x.com/devanshumd)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-20 18:24 CST (UTC+8)
+- **收集时间：** 2026-12-21 09:28 CST (UTC+8)
+
+**提示词正文：**
+
+> “Read AGENTS.md and the build-rattle skill. Ask me what I want to build in Rattle. Help me turn the idea into a working prototype, one feature at a time. Show me what you tested.”
 
 ## 收录标准 / Criteria
 
