@@ -8,18 +8,25 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-23 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-24 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 8 |
-| [`gemini`](#tag-gemini) | 1 |
-| [`nano-banana`](#tag-nano-banana) | 1 |
+| [`claude`](#tag-claude) | 7 |
+| [`codex`](#tag-codex) | 2 |
+| [`cursor`](#tag-cursor) | 2 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [AI 编程代理本地 Skills 安全审计完整提示词（排查恶意脚本与凭证窃取）](https://x.com/Akintola_steve/status/2135791318727045243) — @Akintola_steve · 74 likes · 7 reposts · 164 bookmarks
+- [对比过去 30 天 Claude Code 历史记录与 Boris Cherny 工作流的差距诊断提示词](https://x.com/cathrynlavery/status/2135868203477663903) — @cathrynlavery · 20 likes · 3 reposts · 49 bookmarks
+- [Opus 5.6 适配：写入 CLAUDE.md 的 4 条测试精简规则与冲突规则审计提示词](https://x.com/JoMorency/status/2135618103887192065) — @JoMorency · 21 likes · 0 reposts · 38 bookmarks
+- [重塑代码库 SDLC 让编程代理自主检错修复的全仓审计提示词（倒金字塔约束法）](https://x.com/simplifyinAI/status/2135745833790562581) — @simplifyinAI · 18 likes · 0 reposts · 11 bookmarks
+- [Opus 5.6 中文规则审查提示词：排查 CLAUDE.md / AGENTS.md 中卡住代理的死规则](https://x.com/GreatSage2026/status/2135649210532020629) — @GreatSage2026 · 1 likes · 0 reposts · 0 bookmarks
+- [全仓与全局 CLAUDE.md / AGENTS.md / Skills 冗余规则清理与 Token 节省评估提示词](https://x.com/shawntenam/status/2135882666167972090) — @shawntenam · 1 likes · 0 reposts · 0 bookmarks
+- [省 Token 工作流双规则：换窗/下班 20 行交接指令 + CLAUDE.md/.cursorrules 最小 Diff 约束](https://x.com/MerrymoonYong/status/2135575894744011186) — @MerrymoonYong · 0 likes · 0 reposts · 0 bookmarks
 - [让 Claude Code 通读 Opus 5.6 指南并重写精简 CLAUDE.md 与 skills（保留个人偏好和项目规则，先展示改动）](https://x.com/JoachimDan87142/status/2135359929493885246) — @JoachimDan87142 · 21 likes · 0 reposts · 88 bookmarks
 - [写入 CLAUDE.md / AGENTS.md 的 4 条 Opus 5.6 行为约束规则（独立思考、精简测试、禁止擅自跑基准与额外任务）](https://x.com/ITS_MSW/status/2135191679195857096) — @ITS_MSW · 36 likes · 1 reposts · 75 bookmarks
 - [配合 /doctor prompt-audit 排查 CLAUDE.md 冲突规则与影响可读性规则的对比审计提示词](https://x.com/andrewmichaelio/status/2135284310081241499) — @andrewmichaelio · 8 likes · 0 reposts · 7 bookmarks
@@ -136,6 +143,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [AI 编程代理本地 Skills 安全审计完整提示词（排查恶意脚本与凭证窃取）](https://x.com/Akintola_steve/status/2135791318727045243) — @Akintola_steve · 74 likes · 7 reposts · 164 bookmarks
+- [省 Token 工作流双规则：换窗/下班 20 行交接指令 + CLAUDE.md/.cursorrules 最小 Diff 约束](https://x.com/MerrymoonYong/status/2135575894744011186) — @MerrymoonYong · 0 likes · 0 reposts · 0 bookmarks
 - [每个编程 Agent 仓库都可加入的 5 行系统提示词规则（Claude Code / Codex / Cursor）](https://x.com/divyanshu_me/status/2134816131521118532) — @divyanshu_me · 0 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词](https://x.com/IntimacyLabX/status/2134317849556508997) — @IntimacyLabX · 2 likes · 0 reposts · 0 bookmarks
 - [AI 团队架构师提示词：设计 3–5 个智能体、生成 Mermaid 工作流图并带质检与纠错循环（Gemini 4 Neon / Antigravity / Cursor，作者自回）](https://x.com/awe0_io/status/2133177405057753353) — @awe0_io · 2 likes · 0 reposts · 0 bookmarks
@@ -156,6 +165,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [AI 编程代理本地 Skills 安全审计完整提示词（排查恶意脚本与凭证窃取）](https://x.com/Akintola_steve/status/2135791318727045243) — @Akintola_steve · 74 likes · 7 reposts · 164 bookmarks
+- [重塑代码库 SDLC 让编程代理自主检错修复的全仓审计提示词（倒金字塔约束法）](https://x.com/simplifyinAI/status/2135745833790562581) — @simplifyinAI · 18 likes · 0 reposts · 11 bookmarks
 - [让 Codex / Claude Code 通过 FxTwitter API 免费读取 X 推文与长文，并写入 AGENTS.md 或 CLAUDE.md](https://x.com/linxuKieran/status/2134822253598773705) — @linxuKieran · 5 likes · 0 reposts · 3 bookmarks
 - [每个编程 Agent 仓库都可加入的 5 行系统提示词规则（Claude Code / Codex / Cursor）](https://x.com/divyanshu_me/status/2134816131521118532) — @divyanshu_me · 0 likes · 0 reposts · 0 bookmarks
 - [让 Claude Code / Codex 安装开源视频提示词 Skill 并检查依赖的提示词](https://x.com/fan1769311/status/2134484201277890825) — @fan1769311 · 1 likes · 0 reposts · 1 bookmarks
@@ -310,6 +321,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-24](archive/2026-12-24.md)** — 8 条
 - **[2026-12-23](archive/2026-12-23.md)** — 10 条
 - **[2026-12-22](archive/2026-12-22.md)** — 11 条
 - **[2026-12-21](archive/2026-12-21.md)** — 8 条
@@ -338,158 +350,163 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 2026-12-23 精选
+### AI 编程代理本地 Skills 安全审计完整提示词（排查恶意脚本与凭证窃取）
 
-完整正文、热度数字与原帖链接见 [archive/2026-12-23.md](archive/2026-12-23.md)。下方长提示词只展示节选。
-
-本日共收录 10 条完整可复制的编程与 Agent 提示词，例如：让 Claude Code 通读 Opus 5.6 指南并重写精简 CLAUDE.md 与 skills（保留个人偏好和项目规则，先展示改动）；写入 CLAUDE.md / AGENTS.md 的 4 条 Opus 5.6 行为约束规则（独立思考、精简测试、禁止擅自跑基准与额外任务）。
-
-### 让 Claude Code 通读 Opus 5.6 指南并重写精简 CLAUDE.md 与 skills（保留个人偏好和项目规则，先展示改动）
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/JoachimDan87142/status/2135359929493885246](https://x.com/JoachimDan87142/status/2135359929493885246)
-- **作者：** [@JoachimDan87142](https://x.com/JoachimDan87142)
-- **热度：** 21 likes · 0 reposts · 88 bookmarks
-- **发布时间：** 2026-12-22 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **模型 tags：** `claude` · `cursor` · `codex`
+- **来源：** [https://x.com/Akintola_steve/status/2135791318727045243](https://x.com/Akintola_steve/status/2135791318727045243)
+- **作者：** [@Akintola_steve](https://x.com/Akintola_steve)
+- **热度：** 74 likes · 7 reposts · 164 bookmarks
+- **发布时间：** 2026-12-24 01:35 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> Read this guide in full. Then go through my CLAUDE.md and my skills, find what is outdated or said twice, and rewrite it for Opus 5.6. Keep my own preferences and my project rules. Show me every change and why before you apply anything.
-
-### 写入 CLAUDE.md / AGENTS.md 的 4 条 Opus 5.6 行为约束规则（独立思考、精简测试、禁止擅自跑基准与额外任务）
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/ITS_MSW/status/2135191679195857096](https://x.com/ITS_MSW/status/2135191679195857096)
-- **作者：** [@ITS_MSW](https://x.com/ITS_MSW)
-- **热度：** 36 likes · 1 reposts · 75 bookmarks
-- **发布时间：** 2026-12-22 09:52 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 1. "Do independent thinking. Don't just blindly trust/obey other bots."
-> 2. "Run the tests for what you changed, once. Run the full suite once at the end."
-> 3. "Don't benchmark, compare old and new, or re-run passing tests unless I ask."
-> 4. "List other work at the end instead of doing it."
-
-### 搭配 Nano Banana 与 Gemini 生成单文件 index.html 滚动驱动首屏落地页的建站提示词
-
-- **模型 tags：** `gemini` · `nano-banana`
-- **来源：** [https://x.com/AdrianPunk115/status/2135246456109912327](https://x.com/AdrianPunk115/status/2135246456109912327)
-- **作者：** [@AdrianPunk115](https://x.com/AdrianPunk115)
-- **热度：** 35 likes · 8 reposts · 37 bookmarks
-- **发布时间：** 2026-12-22 13:30 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> 为 [品牌名] 生成单个 index.html。用 Nano Banana 分层生成背景、产品、飞溅元素和标题；让 Gemini 把它们叠成一个滚动驱动的首屏，产品背后放一个超大字。
-
-### 审计 AGENTS.md 与仓库指令：精简至 300 行以内并拆分为按需 skills 的只读提示词
-
-- **来源：** [https://x.com/manca1/status/2135224053225124168](https://x.com/manca1/status/2135224053225124168)
-- **作者：** [@manca1](https://x.com/manca1)
-- **热度：** 28 likes · 1 reposts · 42 bookmarks
-- **发布时间：** 2026-12-22 12:00 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> Audit my AGENTS.md and repo instructions.
->  1. List every rule that is vague, duplicated, or better enforced by a linter, test, or CLI check instead of prose.
->  2. Flag rules that contradict each other or only apply to one subfolder.
->  3. Propose a lean <300 line AGENTS.md and split everything else into small on-demand skills. Do not edit files yet. Show me the diff plan first.
-
-### 配合 /doctor prompt-audit 排查 CLAUDE.md 冲突规则与影响可读性规则的对比审计提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/andrewmichaelio/status/2135284310081241499](https://x.com/andrewmichaelio/status/2135284310081241499)
-- **作者：** [@andrewmichaelio](https://x.com/andrewmichaelio)
-- **热度：** 8 likes · 0 reposts · 7 bookmarks
-- **发布时间：** 2026-12-22 16:00 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> read my claude and the audit results. find rules that contradict each other.
+> Perform a comprehensive security audit of all AI agent skills installed on this machine.
 >
-> for each pair quote both lines and give me a real task from this repo where they’d tell you to do different things. leave the file alone.
+> Inspect all relevant directories, including ~/.claude/skills, ~/.agents/skills, ~/.cursor/skills and any other agent-specific or project-level skill directories.
 >
-> find any rule in claude.md that makes your answers harder to read.
+> Examine every SKILL.md file, referenced script, executable and dependency.
 >
-> show me how you’d explain the last commit with and without that rule. use the same facts in both versions so I can compare them.
->
-> show me the smallest edit to claude.md that fixes the problems we agreed on.
->
-> for each line you’d remove, tell me what behavior Id lose. keep project commands and safety rules intact. w
+> Look for malicious instructions, obfuscated commands, unexpected script execution, credential theft, browser cookie theft, cryptocurrency wallet access, suspicious network requests, remote pa
 > ...
-> （完整全文见 [archive/2026-12-23.md](archive/2026-12-23.md)）
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### 升级 Opus 5.6 后快速审计 CLAUDE.md 过时规则并生成精简 diff 的提示词
+### 对比过去 30 天 Claude Code 历史记录与 Boris Cherny 工作流的差距诊断提示词
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/garyoneill/status/2135272878975381803](https://x.com/garyoneill/status/2135272878975381803)
-- **作者：** [@garyoneill](https://x.com/garyoneill)
-- **热度：** 9 likes · 2 reposts · 1 bookmarks
-- **发布时间：** 2026-12-22 15:15 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/cathrynlavery/status/2135868203477663903](https://x.com/cathrynlavery/status/2135868203477663903)
+- **作者：** [@cathrynlavery](https://x.com/cathrynlavery)
+- **热度：** 20 likes · 3 reposts · 49 bookmarks
+- **发布时间：** 2026-12-24 06:40 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> audit my CLAUDE.md file, flag any old rules that the new model handles on its own and suggest a cleaner diff.
+> Read this whole thread by Boris Cherny. If you can't open it, ask me to paste it.
+>
+> Then go through my last 30 days of Claude Code history (~/.claude/projects) and compare how he works to how I actually work.
+>
+> Show me the 3-5 biggest gaps. For each one:
+> • what I do now, with a real count from my history
+> • what it's costing me, in plain English
+> • the fix, and whether you can set it up for me
+>
+> Skip anything I already do. Recount every number before you show me, and tell me where you're guessing.
+>
+> Then ask which one to
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### 对照官方指南审查 CLAUDE.md 中旧模型规则并在应用前展示删减方案
+### Opus 5.6 适配：写入 CLAUDE.md 的 4 条测试精简规则与冲突规则审计提示词
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/AdityaUmale17/status/2135260439697322450](https://x.com/AdityaUmale17/status/2135260439697322450)
-- **作者：** [@AdityaUmale17](https://x.com/AdityaUmale17)
-- **热度：** 4 likes · 1 reposts · 3 bookmarks
-- **发布时间：** 2026-12-22 14:25 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/JoMorency/status/2135618103887192065](https://x.com/JoMorency/status/2135618103887192065)
+- **作者：** [@JoMorency](https://x.com/JoMorency)
+- **热度：** 21 likes · 0 reposts · 38 bookmarks
+- **发布时间：** 2026-12-23 14:06 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> review my CLAUDE.md, flag every rule written for older models, show me the cuts before you apply them
+> Run the tests for what you changed, once. Run the full suite once at the end.
+> Don't benchmark, compare old and new, or re-run passing tests unless I ask.
+> Do what I asked. If you notice other work worth doing, list it at the end and leave it alone.
+> For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
+>
+> Then run /doctor prompt-audit and paste this into Claude Code:
+>
+> Read https://t.co/WylTc06SIU and audit my CLAUDE.md. Flag every rule that conflicts with Opus 5.6 default
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### 对照两份指南审计仓库 CLAUDE.md、skills、规则与代码注释是否符合 Opus 5.6 最佳实践
+### 重塑代码库 SDLC 让编程代理自主检错修复的全仓审计提示词（倒金字塔约束法）
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/100F_exe/status/2135299780146512009](https://x.com/100F_exe/status/2135299780146512009)
-- **作者：** [@100F_exe](https://x.com/100F_exe)
-- **热度：** 5 likes · 0 reposts · 3 bookmarks
-- **发布时间：** 2026-12-22 17:01 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
-
-**提示词正文：**
-
-> See https://t.co/Dj9nhhfWMX and https://t.co/idSAYyphvM. Audit the repo, including CLAUDE.md, skills, and all rules (and code comments if necessary) to make sure we are using best practices for Opus 5.6 and the latest Claude Code version.
-
-### Anthropic 70% 字数上限系统提示词规则（防止 Opus 5.6 超出字数或字符限制）
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/gadi_neelesh/status/2135291756883345683](https://x.com/gadi_neelesh/status/2135291756883345683)
-- **作者：** [@gadi_neelesh](https://x.com/gadi_neelesh)
-- **热度：** 5 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-22 16:30 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **模型 tags：** `claude` · `codex`
+- **来源：** [https://x.com/simplifyinAI/status/2135745833790562581](https://x.com/simplifyinAI/status/2135745833790562581)（提示词正文见作者回复：[https://x.com/simplifyinAI/status/2135745837712237010](https://x.com/simplifyinAI/status/2135745837712237010)）
+- **作者：** [@simplifyinAI](https://x.com/simplifyinAI)
+- **热度：** 18 likes · 0 reposts · 11 bookmarks
+- **发布时间：** 2026-12-23 22:34 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> When you're given a maximum word or character count, by the user or in these instructions, aim for about 70% of it, because your replies come out longer than you estimate. When you edit the user's own text or write a piece for a form or application, stay just under the limit instead. A limit given with one request covers only that reply, and one set for the whole conversation holds for later replies until the user asks for something longer. Go over a limit rather than leave out safety information.
+> You are helping reinvent this repository's software development lifecycle (SDLC) so coding agents can reliably ship high-quality software at scale without requiring a human to babysit every attempt.
+>
+> Treat this repository like a commercial kitchen where engineering judgment is embedded in the environment itself. The codebase is the memory future agents inherit, verification tools are their hands and eyes, and mechanical constraints beat repeated review comments.
+>
+> ### Optional Context (leave blank to infer from the
+> ...
+> （完整全文见 [archive/2026-12-24.md](archive/2026-12-24.md)）
 
-### 防止 Opus 5.6 在 Markdown 列表中插入引用或代码块时拆断列表的系统提示词规则
+### Opus 5.6 中文规则审查提示词：排查 CLAUDE.md / AGENTS.md 中卡住代理的死规则
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/gadi_neelesh/status/2135321953032445972](https://x.com/gadi_neelesh/status/2135321953032445972)
-- **作者：** [@gadi_neelesh](https://x.com/gadi_neelesh)
-- **热度：** 2 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-22 18:30 CST (UTC+8)
-- **收集时间：** 2026-12-23 09:26 CST (UTC+8)
+- **来源：** [https://x.com/GreatSage2026/status/2135649210532020629](https://x.com/GreatSage2026/status/2135649210532020629)
+- **作者：** [@GreatSage2026](https://x.com/GreatSage2026)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 16:10 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
 
 **提示词正文：**
 
-> When a quote or code block belongs to a bullet, indent it under that bullet so the list stays one list.
+> 读一遍我的 CLAUDE.md 和 AGENTS.md，只挑出下面三类规则：
+> 1. 要求你先汇报、先确认、先等我回复，但没写什么情况可以直接做的。
+> 2. 用了 所有、每次、任何、必须、NEVER、MUST，但明显存在例外的。
+> 3. 真的一次都不能破，却只写在这里、没有 deny 规则或 hook 拦着的。
+> 前两类，每条举一个会被它误伤的正常任务，再给一个带原因和例外的改写版。第三类，告诉我该放进 deny 规则、hook 还是 CI。
+> 只给清单，先不要改文件。
+
+### 全仓与全局 CLAUDE.md / AGENTS.md / Skills 冗余规则清理与 Token 节省评估提示词
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/shawntenam/status/2135882666167972090](https://x.com/shawntenam/status/2135882666167972090)
+- **作者：** [@shawntenam](https://x.com/shawntenam)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-24 07:38 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> Audit my coding agent setup across this repo and my global config.
+>
+> Read my CLAUDE.md, AGENTS.md, rules, and skills files from start to finish.
+>
+> Sort every item into keep, cut, or merge. Flag any rule that contradicts another rule, duplicates default model behavior, or is outdated.
+>
+> Show me each proposed cut with a one-line reason and the total token savings.
+>
+> Do not edit or delete any file until I approve the list.
+
+### AI 生成数据看板演示前 4 步数据口径与 KPI 对账审计提示词
+
+- **来源：** [https://x.com/kyleryan/status/2135769721832083820](https://x.com/kyleryan/status/2135769721832083820)
+- **作者：** [@kyleryan](https://x.com/kyleryan)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-24 00:09 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> audit this dashboard before rendering a single chart:
+> 1. state the grain of every table and flag any join that changes row count
+> 2. list every filter, null drop, or date truncation applied silently
+> 3. reconcile each KPI total against the raw source table and print mismatches
+> 4. replace any hardcoded or mock value with a live query or mark it [missing]
+
+### 省 Token 工作流双规则：换窗/下班 20 行交接指令 + CLAUDE.md/.cursorrules 最小 Diff 约束
+
+- **模型 tags：** `claude` · `cursor`
+- **来源：** [https://x.com/MerrymoonYong/status/2135575894744011186](https://x.com/MerrymoonYong/status/2135575894744011186)
+- **作者：** [@MerrymoonYong](https://x.com/MerrymoonYong)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-23 11:19 CST (UTC+8)
+- **收集时间：** 2026-12-24 09:30 CST (UTC+8)
+
+**提示词正文：**
+
+> 📌 换窗 / 下班交接指令（趁缓存热发）： 请用 20 行以内 Markdown 总结当前任务目标、已改文件及关键逻辑、剩余待办与已踩坑点，方便我新开干净会话无缝接续。
+>
+> 📌 写入 CLAUDE.md / .cursorrules： 修改代码仅用最小局部 Diff，禁输出完整未改文件；直接给结论与变更，避免客套复述；测试输出限制 80 行内。
 
 ## 收录标准 / Criteria
 
