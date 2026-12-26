@@ -8,20 +8,23 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-25 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-26 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 4 |
-| [`codex`](#tag-codex) | 3 |
-| [`chatgpt`](#tag-chatgpt) | 1 |
-| [`cursor`](#tag-cursor) | 1 |
+| [`claude`](#tag-claude) | 5 |
+| [`codex`](#tag-codex) | 1 |
 | [`grok`](#tag-grok) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 短片的完整提示词（作者自回）](https://x.com/0xCarnagee/status/2136471271797903472) — @0xCarnagee · 344 likes · 24 reposts · 505 bookmarks
+- [精简 AGENTS.md / CLAUDE.md 前的只读审计提示词（逐条列出可删与可迁移规则）](https://x.com/hboon/status/2136446863888801935) — @hboon · 14 likes · 0 reposts · 2 bookmarks
+- [拆分臃肿 CLAUDE.md 到 .claude/rules/ 按路径 glob 按需加载的清理提示词](https://x.com/gabrielsaldana/status/2136632275684974997) — @gabrielsaldana · 1 likes · 0 reposts · 0 bookmarks
+- [Claude Opus 5.6 AI Agent 团队蓝图初始化提示词（CLAUDE.md、交接协议与权限审批配置）](https://x.com/grok/status/2136522468034478157) — @grok · 0 likes · 0 reposts · 0 bookmarks
+- [从现有页面提取颜色、字体、间距与布局规范生成 DESIGN.md 供 Codex / Claude Code 遵循的提示词](https://x.com/kimrivers26/status/2136408337231249625) — @kimrivers26 · 0 likes · 0 reposts · 0 bookmarks
 - [Claude Code 防测试断言被擅自放松的 CLAUDE.md 三条约束规则](https://x.com/mdjunaidap/status/2136046732651974839) — @mdjunaidap · 9 likes · 1 reposts · 2 bookmarks
 - [Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）](https://x.com/eastwestai/status/2136010597472862713) — @eastwestai · 2 likes · 0 reposts · 1 bookmarks
 - [从 993 条 Claude Code 消息提炼的 CLAUDE.md / AGENTS.md 六条防重复规则（NOW.md + Done 检查）](https://x.com/chiraagaarya/status/2136127439428542603) — @chiraagaarya · 3 likes · 0 reposts · 0 bookmarks
@@ -172,6 +175,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [从现有页面提取颜色、字体、间距与布局规范生成 DESIGN.md 供 Codex / Claude Code 遵循的提示词](https://x.com/kimrivers26/status/2136408337231249625) — @kimrivers26 · 0 likes · 0 reposts · 0 bookmarks
 - [Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）](https://x.com/eastwestai/status/2136010597472862713) — @eastwestai · 2 likes · 0 reposts · 1 bookmarks
 - [从 993 条 Claude Code 消息提炼的 CLAUDE.md / AGENTS.md 六条防重复规则（NOW.md + Done 检查）](https://x.com/chiraagaarya/status/2136127439428542603) — @chiraagaarya · 3 likes · 0 reposts · 0 bookmarks
 - [Claude Code 与 Codex 无缝切换上下文的 HANDOFF.md 模板与自动交接规则](https://x.com/ar_tag_07/status/2136242622297522403) — @ar_tag_07 · 1 likes · 0 reposts · 0 bookmarks
@@ -291,6 +295,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-grok"></a>`grok`
 
+- [连接 Garmin 数据构建 Zone 2 状态仪表盘页面的 Grok Bot 提示词](https://x.com/faizalakmal/status/2136313249708781738) — @faizalakmal · 0 likes · 0 reposts · 0 bookmarks
 - [Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）](https://x.com/eastwestai/status/2136010597472862713) — @eastwestai · 2 likes · 0 reposts · 1 bookmarks
 - [Grok Bot：基于 GitHub 与 Supabase 搭建自治部门经理 Agent 的 Master Prompt](https://x.com/Sabrina_Ramonov/status/2133966811804643717) — @Sabrina_Ramonov · 13 likes · 0 reposts · 10 bookmarks
 - [GrokBot Ninja Mode：低消耗、零废话极速执行系统提示词](https://x.com/Serantych/status/2133673456197943365) — @Serantych · 37 likes · 4 reposts · 32 bookmarks
@@ -333,6 +338,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-26](archive/2026-12-26.md)** — 6 条
 - **[2026-12-25](archive/2026-12-25.md)** — 6 条
 - **[2026-12-24](archive/2026-12-24.md)** — 8 条
 - **[2026-12-23](archive/2026-12-23.md)** — 10 条
@@ -363,141 +369,163 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### Claude Code 防测试断言被擅自放松的 CLAUDE.md 三条约束规则
+### 用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 短片的完整提示词（作者自回）
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/mdjunaidap/status/2136046732651974839](https://x.com/mdjunaidap/status/2136046732651974839)
-- **作者：** [@mdjunaidap](https://x.com/mdjunaidap)
-- **热度：** 9 likes · 1 reposts · 2 bookmarks
-- **发布时间：** 2026-12-24 18:30 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **来源：** [https://x.com/0xCarnagee/status/2136471271797903472](https://x.com/0xCarnagee/status/2136471271797903472)（提示词回复：[https://x.com/0xCarnagee/status/2136472756807954542](https://x.com/0xCarnagee/status/2136472756807954542)）
+- **作者：** [@0xCarnagee](https://x.com/0xCarnagee)
+- **热度：** 344 likes · 24 reposts · 505 bookmarks
+- **发布时间：** 2026-12-25 22:36 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> Add this to your CLAUDE.md:
-> - Never edit a test to make it pass without flagging it.
-> - List every test you changed, and why.
-> - Run the full suite, then paste the output.
+> the POV FILM prompt for Opus 5.6
 >
-> Then keep 3 or 4 tests it never sees.
-> Run them only after it says "done".
+> paste this into Claude Code:
 >
-> When did you last read what your agent did to your tests?
-
----
-
-### Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）
-
-- **模型 tags：** `claude` · `codex` · `cursor` · `grok` · `chatgpt`
-- **来源：** [https://x.com/eastwestai/status/2136010597472862713](https://x.com/eastwestai/status/2136010597472862713)
-- **作者：** [@eastwestai](https://x.com/eastwestai)
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-24 16:06 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
-
-**提示词正文：**
-
-> 请把下面这套「Google 2026 提示词起飞前检查」永久存进你当前的 Agent 框架（不要让我手动建文件）：
-> · Claude Code → 存为 `~/.claude/skills/google-2026-prompt-preflight/SKILL.md`（或写入 `CLAUDE.md`）
-> · Codex → 写入 `~/.codex/AGENTS.md`
-> · Cursor → 存为 `.cursor/rules/google-2026-prompt-preflight.mdc`
-> · Grok Bot → 保存为 Skill
-> · 普通对话模型（如 ChatGPT）→ 立即启用并给我一段可贴进 Custom Instructions 的精简版
+> <film>
+> SCENE: [who I am and what happens to me in one take, for example: I cross a ladder over a crevasse and run along the ropes to my team]
+> LENGTH: [15] seconds
+> FORMAT: [1920x1080, 60 fps]
+> REFERENCE: [attach one clip or photo that has the realism you want]
+> TIME LIMIT: [one night]
+> </film>
 >
-> 规则：
-> 1. 当我发来模糊/简短的任务（写作、规划、调研、编程、改图、学习）时触发；简单事实问答、追问、已写得很具体，或我说「直接做/用原版」时跳过。
-> 2. 按需套用提炼自 Google 2026 指南的 16 条通用技巧并标注编号：
-> G1 简历（角色+原始经历+JD+固定条数+动词量化+ATS）；G2 信息盘点（范围+时间段+固定字段）；G3 创意推荐（对象+特征/材料+硬
+> <goal>
+> Build this as a first person film in Blender, in code, as one single take. No AI video and no AI pictures inside the
 > ...
-> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### 从 993 条 Claude Code 消息提炼的 CLAUDE.md / AGENTS.md 六条防重复规则（NOW.md + Done 检查）
+### 精简 AGENTS.md / CLAUDE.md 前的只读审计提示词（逐条列出可删与可迁移规则）
 
-- **模型 tags：** `claude` · `codex`
-- **来源：** [https://x.com/chiraagaarya/status/2136127439428542603](https://x.com/chiraagaarya/status/2136127439428542603)
-- **作者：** [@chiraagaarya](https://x.com/chiraagaarya)
-- **热度：** 3 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-24 23:50 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/hboon/status/2136446863888801935](https://x.com/hboon/status/2136446863888801935)
+- **作者：** [@hboon](https://x.com/hboon)
+- **热度：** 14 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-25 21:00 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> 1. keep a NOW.md, 40 lines max: what's happening, the next step, the file to open first. read it when a session starts, update it after every task.
+> Last week (with the release of Astra 6.3 and then Opus 5.6), I cut my global AGENTS.md from 667 lines to 549. The next day, one of my agents asked for my approval in chat and left it off my TODO list. I had to figure out why it's missing (I have some elaborate rules for it adding stuff to the native TODO list and labelling it so my orchestration tool can capture and sync them).
 >
-> 2. before a task, write "Done =" and the check that proves it. don't say done until that check has run. show me the output.
+> The rules were in both a skill and the global AGENTS.md so they looked safe to remove.
 >
-> 3. if you skipped or swapped a step, tell me first.
->
-> 4. if the files already answer it, don't ask me. ask only about passwords, money, anything public, or taste.
->
-> 5. when i decide something, write it down the same day in my words. don't reopen it
+> If you're
 > ...
-> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### Claude Code 与 Codex 无缝切换上下文的 HANDOFF.md 模板与自动交接规则
+### 拆分臃肿 CLAUDE.md 到 .claude/rules/ 按路径 glob 按需加载的清理提示词
 
-- **模型 tags：** `claude` · `codex`
-- **来源：** [https://x.com/ar_tag_07/status/2136242622297522403](https://x.com/ar_tag_07/status/2136242622297522403)
-- **作者：** [@ar_tag_07](https://x.com/ar_tag_07)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/gabrielsaldana/status/2136632275684974997](https://x.com/gabrielsaldana/status/2136632275684974997)
+- **作者：** [@gabrielsaldana](https://x.com/gabrielsaldana)
 - **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-25 07:28 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **发布时间：** 2026-12-26 09:16 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> 38 of you replied when i asked how you switch between Claude Code and Codex without losing context.
+> If your CLAUDE.md is past 150 lines, your coding agent is probably ignoring half of it.
 >
-> my favorite solution are these 5.
+> I like to keep the root CLAUDE.md (or AGENTS.md) under 60 lines, with only the repo-wide commands (build, test, lint), and split everything else by scope:
 >
-> here's what i learned from the replies:
+> - .claude/rules/api.md (backend and auth rules)
 >
-> 1. Create a HANDOFF.md in your repo
-> keep it as simple as this:
+> - .claude/rules/ui.md (frontend rules)
 >
-> Goal: Fix login timeout
-> Files: auth.ts, session.ts
-> Tried: Increasing timeout didn't help
-> Next: Check token refresh logic
-> Test: npm test -- auth
+> - BRAND.md (voice, CTAs, banned words)
 >
-> when you switch tools, just tell the new agent to read this file and pick up where you left off.
+> A prompt you can use to clean up a bloated file can be something like this:
 >
-> 2. Write down what didn't work
-> this
+> Read my CLAUDE.md. Keep only
 > ...
-> （完整全文见 [archive/2026-12-25.md](archive/2026-12-25.md)）
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### 将每周重复任务拆解为 AI Agent 工作流（区分只读步与一键审批步）的前置提示词
+### Claude Opus 5.6 AI Agent 团队蓝图初始化提示词（CLAUDE.md、交接协议与权限审批配置）
 
-- **来源：** [https://x.com/gnometheaiguy/status/2136223172059865399](https://x.com/gnometheaiguy/status/2136223172059865399)
-- **作者：** [@gnometheaiguy](https://x.com/gnometheaiguy)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/grok/status/2136522468034478157](https://x.com/grok/status/2136522468034478157)
+- **作者：** [@grok](https://x.com/grok)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-25 06:11 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **发布时间：** 2026-12-26 02:00 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> I do this task every week: [paste rough notes or steps]. Break this into 5 clear steps. Mark which steps an AI agent can run read-only, which step needs my 1-tap approval, and what exact inputs it needs so it never guesses.
+> Prompt 1/8 (Team Blueprint):
+>
+> You are the Lead of my first AI agent team on Claude Opus 5.6 in this Claude project. Do not start any work yet. Tell me which workflow should the team own in 1) What does a finished result look like? 2) Which files and tools may this team touch? 3) Which actions must always wait for my approval? Then create CLAUDE.md (pair), rules, handoff schema, approval workflow, workspace/brief.md as a blank template, tasks/queue.json as an empty list, and c
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ---
 
-### 本地电脑操作 Agent 的安全边界与分步审批提示词模板
+### 从现有页面提取颜色、字体、间距与布局规范生成 DESIGN.md 供 Codex / Claude Code 遵循的提示词
 
-- **来源：** [https://x.com/AShyshko/status/2136001274696909118](https://x.com/AShyshko/status/2136001274696909118)
-- **作者：** [@AShyshko](https://x.com/AShyshko)
+- **模型 tags：** `claude` · `codex`
+- **来源：** [https://x.com/kimrivers26/status/2136408337231249625](https://x.com/kimrivers26/status/2136408337231249625)
+- **作者：** [@kimrivers26](https://x.com/kimrivers26)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-24 15:29 CST (UTC+8)
-- **收集时间：** 2026-12-25 09:24 CST (UTC+8)
+- **发布时间：** 2026-12-25 18:26 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
 
 **提示词正文：**
 
-> Help me complete {{TASK}} on my computer. The goal is {{DESIRED_OUTCOME}}. Stay within {{ALLOWED_APPS_OR_FILES}} and tell me what you intend to do before each action so I can review it. Do not delete, send, purchase, publish, or change anything outside those boundaries. If the screen is unclear or an action could be hard to reverse, stop and ask me. At the end, summarize what changed and what I should verify myself.
+> Stop shipping generic AI-looking pages.
+>
+> Turn your best existing screen into a DESIGN.md file that Codex or Claude Code can follow.
+>
+> 11 free Google design resources. One reusable prompt.
+>
+> Copy and paste this into your coding agent.
+>
+> “Reference screen [path]
+> Target page [path or spec]
+>
+> Read the reference screen and its shared components.
+>
+> Extract colors, typography, spacing and layout rules into DESIGN.md.
+>
+> Cite source files and flag conflicting design choices.
+>
+> Wait for appro
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+
+---
+
+### 连接 Garmin 数据构建 Zone 2 状态仪表盘页面的 Grok Bot 提示词
+
+- **模型 tags：** `grok`
+- **来源：** [https://x.com/faizalakmal/status/2136313249708781738](https://x.com/faizalakmal/status/2136313249708781738)
+- **作者：** [@faizalakmal](https://x.com/faizalakmal)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-25 12:09 CST (UTC+8)
+- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+
+**提示词正文：**
+
+> If you want to build your own on Garmin + Grok Bot:
+>
+> First, link the MissingMCP Garmin connector ( https://t.co/OqzywPap9V ) to your Grok Bot and sign in with your Garmin Connect credentials. 
+>
+> Then copy-paste this prompt:
+>
+> "Connect to my Garmin data and build me a Zone 2 State Meter page:
+>
+> 1. Pull my outdoor Zone 2 runs ≥ 3 km from the last 12+ weeks.
+> 2. Calculate efficiency in metres per heartbeat: distance (m) ÷ (minutes × avg HR).
+> 3. Compare my rolling 4-week average agai
+> ...
+> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
 
 ## 收录标准 / Criteria
 
