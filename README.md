@@ -8,18 +8,25 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-26 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-27 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 5 |
-| [`codex`](#tag-codex) | 1 |
-| [`grok`](#tag-grok) | 1 |
+| [`claude`](#tag-claude) | 7 |
+| [`codex`](#tag-codex) | 4 |
+| [`cursor`](#tag-cursor) | 3 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [Anthropic 官方 Opus 5.6 视觉优化 4 词提示词与 Sonnet/Haiku/Opus 协作流程](https://x.com/shirahareads/status/2136823621582458887) — @shirahareads · 47 likes · 1 reposts · 31 bookmarks
+- [Claude Code 升级 Opus 5.6 后用 /doctor prompt-audit 审计过时 CLAUDE.md 与冲突规则](https://x.com/thegreatola/status/2136865455922876831) — @thegreatola · 52 likes · 4 reposts · 16 bookmarks
+- [用 Claude Code / Codex 扫描全仓循环依赖与跨层导入并生成 ArchUnit CI 门禁测试的提示词](https://x.com/heimannjanm/status/2136784542807503302) — @heimannjanm · 4 likes · 0 reposts · 1 bookmarks
+- [结合 Anthropic 官方指南逐行审查并精简 CLAUDE.md / AGENTS.md 冗余规则的中文提示词](https://x.com/duoyun_77/status/2136838732322058583) — @duoyun_77 · 3 likes · 0 reposts · 2 bookmarks
+- [在代码库初始化 .collab/ 共享持久记忆目录供 Claude Code / Codex / Cursor 协同使用的完整提示词](https://x.com/moritzlinn/status/2136880026058649629) — @moritzlinn · 3 likes · 1 reposts · 0 bookmarks
+- [让 Claude Code / Cursor / Codex 零 SOL 部署 Solana Devnet 程序并校验字节码的提示词](https://x.com/0sumTX/status/2136918990899576904) — @0sumTX · 2 likes · 0 reposts · 1 bookmarks
+- [在 Claude / Cursor 自动化工作流前排查 5 种静默失败与检测兜底机制的提示词](https://x.com/gnometheaiguy/status/2136838529095234023) — @gnometheaiguy · 1 likes · 0 reposts · 0 bookmarks
 - [用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 短片的完整提示词（作者自回）](https://x.com/0xCarnagee/status/2136471271797903472) — @0xCarnagee · 344 likes · 24 reposts · 505 bookmarks
 - [精简 AGENTS.md / CLAUDE.md 前的只读审计提示词（逐条列出可删与可迁移规则）](https://x.com/hboon/status/2136446863888801935) — @hboon · 14 likes · 0 reposts · 2 bookmarks
 - [拆分臃肿 CLAUDE.md 到 .claude/rules/ 按路径 glob 按需加载的清理提示词](https://x.com/gabrielsaldana/status/2136632275684974997) — @gabrielsaldana · 1 likes · 0 reposts · 0 bookmarks
@@ -152,6 +159,9 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [在代码库初始化 .collab/ 共享持久记忆目录供 Claude Code / Codex / Cursor 协同使用的完整提示词](https://x.com/moritzlinn/status/2136880026058649629) — @moritzlinn · 3 likes · 1 reposts · 0 bookmarks
+- [让 Claude Code / Cursor / Codex 零 SOL 部署 Solana Devnet 程序并校验字节码的提示词](https://x.com/0sumTX/status/2136918990899576904) — @0sumTX · 2 likes · 0 reposts · 1 bookmarks
+- [在 Claude / Cursor 自动化工作流前排查 5 种静默失败与检测兜底机制的提示词](https://x.com/gnometheaiguy/status/2136838529095234023) — @gnometheaiguy · 1 likes · 0 reposts · 0 bookmarks
 - [Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）](https://x.com/eastwestai/status/2136010597472862713) — @eastwestai · 2 likes · 0 reposts · 1 bookmarks
 - [AI 编程代理本地 Skills 安全审计完整提示词（排查恶意脚本与凭证窃取）](https://x.com/Akintola_steve/status/2135791318727045243) — @Akintola_steve · 74 likes · 7 reposts · 164 bookmarks
 - [省 Token 工作流双规则：换窗/下班 20 行交接指令 + CLAUDE.md/.cursorrules 最小 Diff 约束](https://x.com/MerrymoonYong/status/2135575894744011186) — @MerrymoonYong · 0 likes · 0 reposts · 0 bookmarks
@@ -175,6 +185,10 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [用 Claude Code / Codex 扫描全仓循环依赖与跨层导入并生成 ArchUnit CI 门禁测试的提示词](https://x.com/heimannjanm/status/2136784542807503302) — @heimannjanm · 4 likes · 0 reposts · 1 bookmarks
+- [结合 Anthropic 官方指南逐行审查并精简 CLAUDE.md / AGENTS.md 冗余规则的中文提示词](https://x.com/duoyun_77/status/2136838732322058583) — @duoyun_77 · 3 likes · 0 reposts · 2 bookmarks
+- [在代码库初始化 .collab/ 共享持久记忆目录供 Claude Code / Codex / Cursor 协同使用的完整提示词](https://x.com/moritzlinn/status/2136880026058649629) — @moritzlinn · 3 likes · 1 reposts · 0 bookmarks
+- [让 Claude Code / Cursor / Codex 零 SOL 部署 Solana Devnet 程序并校验字节码的提示词](https://x.com/0sumTX/status/2136918990899576904) — @0sumTX · 2 likes · 0 reposts · 1 bookmarks
 - [从现有页面提取颜色、字体、间距与布局规范生成 DESIGN.md 供 Codex / Claude Code 遵循的提示词](https://x.com/kimrivers26/status/2136408337231249625) — @kimrivers26 · 0 likes · 0 reposts · 0 bookmarks
 - [Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）](https://x.com/eastwestai/status/2136010597472862713) — @eastwestai · 2 likes · 0 reposts · 1 bookmarks
 - [从 993 条 Claude Code 消息提炼的 CLAUDE.md / AGENTS.md 六条防重复规则（NOW.md + Done 检查）](https://x.com/chiraagaarya/status/2136127439428542603) — @chiraagaarya · 3 likes · 0 reposts · 0 bookmarks
@@ -338,6 +352,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-27](archive/2026-12-27.md)** — 8 条
 - **[2026-12-26](archive/2026-12-26.md)** — 6 条
 - **[2026-12-25](archive/2026-12-25.md)** — 6 条
 - **[2026-12-24](archive/2026-12-24.md)** — 8 条
@@ -369,163 +384,168 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 短片的完整提示词（作者自回）
+### Anthropic 官方 Opus 5.6 视觉优化 4 词提示词与 Sonnet/Haiku/Opus 协作流程
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/0xCarnagee/status/2136471271797903472](https://x.com/0xCarnagee/status/2136471271797903472)（提示词回复：[https://x.com/0xCarnagee/status/2136472756807954542](https://x.com/0xCarnagee/status/2136472756807954542)）
-- **作者：** [@0xCarnagee](https://x.com/0xCarnagee)
-- **热度：** 344 likes · 24 reposts · 505 bookmarks
-- **发布时间：** 2026-12-25 22:36 CST (UTC+8)
-- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+- **来源：** [https://x.com/shirahareads/status/2136823621582458887](https://x.com/shirahareads/status/2136823621582458887)
+- **作者：** [@shirahareads](https://x.com/shirahareads)
+- **热度：** 47 likes · 1 reposts · 31 bookmarks
+- **发布时间：** 2026-12-26 21:57 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> the POV FILM prompt for Opus 5.6
+> Anthropic just published the 4 words that make Opus 5.6 design better: "Make visuals look better."
 >
-> paste this into Claude Code:
+> That's the whole prompt. It sits in their official Opus 5.6 guide, because the model keeps visual work simple until you ask for more
 >
-> <film>
-> SCENE: [who I am and what happens to me in one take, for example: I cross a ladder over a crevasse and run along the ropes to my team]
-> LENGTH: [15] seconds
-> FORMAT: [1920x1080, 60 fps]
-> REFERENCE: [attach one clip or photo that has the realism you want]
-> TIME LIMIT: [one night]
-> </film>
+> Sonnet 5.6 builds → Haiku 5.5 takes screenshots → Opus 5.6 makes it look good
 >
-> <goal>
-> Build this as a first person film in Blender, in code, as one single take. No AI video and no AI pictures inside the
-> ...
-> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+> 4 words + 1 command = the same page, minus the "AI made this" look
+>
+> First, understand how it works:
+>
+> • In Anthropic's own tests those 4 words improved most visuals, illustrations and graphics the most. The p
+>
+> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
 
----
-
-### 精简 AGENTS.md / CLAUDE.md 前的只读审计提示词（逐条列出可删与可迁移规则）
+### Claude Code 升级 Opus 5.6 后用 /doctor prompt-audit 审计过时 CLAUDE.md 与冲突规则
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/hboon/status/2136446863888801935](https://x.com/hboon/status/2136446863888801935)
-- **作者：** [@hboon](https://x.com/hboon)
-- **热度：** 14 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-25 21:00 CST (UTC+8)
-- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+- **来源：** [https://x.com/thegreatola/status/2136865455922876831](https://x.com/thegreatola/status/2136865455922876831)
+- **作者：** [@thegreatola](https://x.com/thegreatola)
+- **热度：** 52 likes · 4 reposts · 16 bookmarks
+- **发布时间：** 2026-12-27 00:43 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Last week (with the release of Astra 6.3 and then Opus 5.6), I cut my global AGENTS.md from 667 lines to 549. The next day, one of my agents asked for my approval in chat and left it off my TODO list. I had to figure out why it's missing (I have some elaborate rules for it adding stuff to the native TODO list and labelling it so my orchestration tool can capture and sync them).
+> You moved to Opus 5.6 but your Claude is still following rules you wrote for an older model
 >
-> The rules were in both a skill and the global AGENTS.md so they looked safe to remove.
+> Type this in Claude Code:
 >
-> If you're
-> ...
-> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+> /doctor prompt-audit
+>
+> It goes through your CLAUDE.md and skills, finds the old rules and the ones fighting each other
+>
+> Nothing changes till you say yes.
 
----
+### Addy Osmani 推荐的架构需求澄清逐题访谈提示词
 
-### 拆分臃肿 CLAUDE.md 到 .claude/rules/ 按路径 glob 按需加载的清理提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/gabrielsaldana/status/2136632275684974997](https://x.com/gabrielsaldana/status/2136632275684974997)
-- **作者：** [@gabrielsaldana](https://x.com/gabrielsaldana)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-26 09:16 CST (UTC+8)
-- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+- **来源：** [https://x.com/Hem_chandiran/status/2136763307352785288](https://x.com/Hem_chandiran/status/2136763307352785288)
+- **作者：** [@Hem_chandiran](https://x.com/Hem_chandiran)
+- **热度：** 18 likes · 2 reposts · 35 bookmarks
+- **发布时间：** 2026-12-26 17:57 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> If your CLAUDE.md is past 150 lines, your coding agent is probably ignoring half of it.
+> Must-read Article; 
 >
-> I like to keep the root CLAUDE.md (or AGENTS.md) under 60 lines, with only the repo-wide commands (build, test, lint), and split everything else by scope:
+> Here is the prompt @addyosmani mentioned in the article! 
 >
-> - .claude/rules/api.md (backend and auth rules)
+> Copy and paste this prompt:
 >
-> - .claude/rules/ui.md (frontend rules)
+> “Interview me one question at a time about anything ambiguous, prioritize questions where my answer would change the architecture."
 >
-> - BRAND.md (voice, CTAs, banned words)
->
-> A prompt you can use to clean up a bloated file can be something like this:
->
-> Read my CLAUDE.md. Keep only
-> ...
-> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+> Source : https://t.co/AE8MTrGmd9 https://t.co/pQfEUEtfcr
 
----
-
-### Claude Opus 5.6 AI Agent 团队蓝图初始化提示词（CLAUDE.md、交接协议与权限审批配置）
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/grok/status/2136522468034478157](https://x.com/grok/status/2136522468034478157)
-- **作者：** [@grok](https://x.com/grok)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-26 02:00 CST (UTC+8)
-- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt 1/8 (Team Blueprint):
->
-> You are the Lead of my first AI agent team on Claude Opus 5.6 in this Claude project. Do not start any work yet. Tell me which workflow should the team own in 1) What does a finished result look like? 2) Which files and tools may this team touch? 3) Which actions must always wait for my approval? Then create CLAUDE.md (pair), rules, handoff schema, approval workflow, workspace/brief.md as a blank template, tasks/queue.json as an empty list, and c
-> ...
-> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
-
----
-
-### 从现有页面提取颜色、字体、间距与布局规范生成 DESIGN.md 供 Codex / Claude Code 遵循的提示词
+### 用 Claude Code / Codex 扫描全仓循环依赖与跨层导入并生成 ArchUnit CI 门禁测试的提示词
 
 - **模型 tags：** `claude` · `codex`
-- **来源：** [https://x.com/kimrivers26/status/2136408337231249625](https://x.com/kimrivers26/status/2136408337231249625)
-- **作者：** [@kimrivers26](https://x.com/kimrivers26)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-25 18:26 CST (UTC+8)
-- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+- **来源：** [https://x.com/heimannjanm/status/2136784542807503302](https://x.com/heimannjanm/status/2136784542807503302)
+- **作者：** [@heimannjanm](https://x.com/heimannjanm)
+- **热度：** 4 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-26 19:21 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> Stop shipping generic AI-looking pages.
+> if your team runs Claude Code or Codex, paste this prompt into your repo tonight:
 >
-> Turn your best existing screen into a DESIGN.md file that Codex or Claude Code can follow.
+> "scan our entire codebase for circular dependencies and cross-layer imports (like ui importing db or core importing features). list the worst 5 violations with exact file paths, explain what breaks if we keep shipping on top of them, and write one architecture test using archunit that fails CI if any new cycle or bad import gets added."
 >
-> 11 free Google design resources. One reusable prompt.
+> most engineering teams have no idea how tangled their codebase already is. we ran this on 8 of th
 >
-> Copy and paste this into your coding agent.
->
-> “Reference screen [path]
-> Target page [path or spec]
->
-> Read the reference screen and its shared components.
->
-> Extract colors, typography, spacing and layout rules into DESIGN.md.
->
-> Cite source files and flag conflicting design choices.
->
-> Wait for appro
-> ...
-> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
 
----
+### 结合 Anthropic 官方指南逐行审查并精简 CLAUDE.md / AGENTS.md 冗余规则的中文提示词
 
-### 连接 Garmin 数据构建 Zone 2 状态仪表盘页面的 Grok Bot 提示词
-
-- **模型 tags：** `grok`
-- **来源：** [https://x.com/faizalakmal/status/2136313249708781738](https://x.com/faizalakmal/status/2136313249708781738)
-- **作者：** [@faizalakmal](https://x.com/faizalakmal)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-25 12:09 CST (UTC+8)
-- **收集时间：** 2026-12-26 09:32 CST (UTC+8)
+- **模型 tags：** `claude` · `codex`
+- **来源：** [https://x.com/duoyun_77/status/2136838732322058583](https://x.com/duoyun_77/status/2136838732322058583)
+- **作者：** [@duoyun_77](https://x.com/duoyun_77)
+- **热度：** 3 likes · 0 reposts · 2 bookmarks
+- **发布时间：** 2026-12-26 22:57 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
 
 **提示词正文：**
 
-> If you want to build your own on Garmin + Grok Bot:
+> 卧槽，原来我收藏的“神级提示词”，全是在给自己的 AI 降智😱
 >
-> First, link the MissingMCP Garmin connector ( https://t.co/OqzywPap9V ) to your Grok Bot and sign in with your Garmin Connect credentials. 
+> 建议所有用 Claude Code 和 Codex 的人，立刻把 Anthropic 的这篇 38 分钟官方指南，直接丢给你的 AI，附上这段提示词做一次大扫除：
 >
-> Then copy-paste this prompt:
+> 「通读这份 Anthropic 官方指南，结合你当前版本的真实能力，逐行审查我现有的全局指令、CLAUDE.md / AGENTS.md、项目配置、Skills 和工作流。
 >
-> "Connect to my Garmin data and build me a Zone 2 State Meter page:
+> 不要给我写泛泛的优化建议，直接揪出所有过时、冗余、互相打架、或者靠 IMPORTANT/MUST 强行限制你发挥的规则，告诉我删掉哪几行、为什么删。
 >
-> 1. Pull my outdoor Zone 2 runs ≥ 3 km from the last 12+ weeks.
-> 2. Calculate efficiency in metres per heartbeat: distance (m) ÷ (minutes × avg HR).
-> 3. Compare my rolling 4-week average agai
-> ...
-> （完整全文见 [archive/2026-12-26.md](archive/2026-12-26.md)）
+> 按‘删减清单 + 自主执行/自动纠错/结果验证机制重构’输出具体改动方案。保留核心安全边界，不要客套，先列 Diff 方案给我确认，确认前不准直接改文件。」
+
+### 在代码库初始化 .collab/ 共享持久记忆目录供 Claude Code / Codex / Cursor 协同使用的完整提示词
+
+- **模型 tags：** `claude` · `codex` · `cursor`
+- **来源：** [https://x.com/moritzlinn/status/2136880026058649629](https://x.com/moritzlinn/status/2136880026058649629)
+- **作者：** [@moritzlinn](https://x.com/moritzlinn)
+- **热度：** 3 likes · 1 reposts · 0 bookmarks
+- **发布时间：** 2026-12-27 01:41 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Prompt:
+> You are setting up a.collab/` folder in this repository. It will be the shared, durable memory for every person and every coding agent who works here.
+>
+> WHY THIS EXISTS
+> Coding agents don't share memory. Claude Code, Codex, Cursor and chat assistants each keep context in their own conversations, tool-local folders (.claude/, .codex/, .cursor/) or vendor "memory" features. Nobody else can see that context. It is lost when a session ends, and it can't be reviewed. The fix is to put durable project knowledge in
+>
+> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
+
+### 让 Claude Code / Cursor / Codex 零 SOL 部署 Solana Devnet 程序并校验字节码的提示词
+
+- **模型 tags：** `claude` · `cursor` · `codex`
+- **来源：** [https://x.com/0sumTX/status/2136918990899576904](https://x.com/0sumTX/status/2136918990899576904)
+- **作者：** [@0sumTX](https://x.com/0sumTX)
+- **热度：** 2 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-27 04:16 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> @magicblock @0txio Building on Solana with Claude Code, Cursor, or Codex?
+>
+> Try this prompt with your agent:
+>
+> "Deploy this program to Solana devnet with 0 SOL using https://t.co/WhhTpundqK. Verify the deployed bytes and send me the preview link."
+>
+> https://t.co/WhhTpundqK
+
+### 在 Claude / Cursor 自动化工作流前排查 5 种静默失败与检测兜底机制的提示词
+
+- **模型 tags：** `claude` · `cursor`
+- **来源：** [https://x.com/gnometheaiguy/status/2136838529095234023](https://x.com/gnometheaiguy/status/2136838529095234023)
+- **作者：** [@gnometheaiguy](https://x.com/gnometheaiguy)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-26 22:56 CST (UTC+8)
+- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+
+**提示词正文：**
+
+> Most AI agents look great in a 5-minute demo and break on day two.
+>
+> Before you automate anything in Claude or Cursor, paste this prompt first:
+>
+> "Here is the workflow I want to automate: [describe task]. List the 5 most likely ways this fails silently, what check catches each failure, and what the agent should do instead of guessing."
+>
+> That one step saves more hours than switching models ever will. Save this.
 
 ## 收录标准 / Criteria
 
