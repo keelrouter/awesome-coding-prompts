@@ -8,17 +8,24 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-27 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-28 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 7 |
+| [`claude`](#tag-claude) | 5 |
 | [`codex`](#tag-codex) | 4 |
-| [`cursor`](#tag-cursor) | 3 |
+| [`cursor`](#tag-cursor) | 2 |
+| [`grok`](#tag-grok) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
+
+- [在 Claude Code / Codex 提示词末尾追加：列出实现中擅自做出的品味、架构与 UX 决定](https://x.com/LDT0545/status/2137018844363268520) — @LDT0545 · 212 likes · 14 reposts · 275 bookmarks
+- [审计本机 Agent Skill 近两个月真实使用情况并列出可删除清单（先只读）](https://x.com/shing19_eth/status/2137005553998295322) — @shing19_eth · 14 likes · 2 reposts · 20 bookmarks
+- [告诉 Claude 何时停止：只跑与改动相关的测试，通过即停](https://x.com/dani_avila7/status/2137245288993529889) — @dani_avila7 · 5 likes · 1 reposts · 8 bookmarks
+- [把 Boris Cherny 的 Claude Code 实践提炼成可交给 Codex 或 Claude Code 的提示词](https://x.com/PatForAI/status/2137040860474974453) — @PatForAI · 1 likes · 0 reposts · 1 bookmarks
+- [让编码代理按设计系统、Playwright 与 WCAG 审计，连续两轮无新问题才算完成（作者自回）](https://x.com/CodyInBeta/status/2137218137275678911) — @CodyInBeta · 0 likes · 0 reposts · 0 bookmarks
 
 - [Anthropic 官方 Opus 5.6 视觉优化 4 词提示词与 Sonnet/Haiku/Opus 协作流程](https://x.com/shirahareads/status/2136823621582458887) — @shirahareads · 47 likes · 1 reposts · 31 bookmarks
 - [Claude Code 升级 Opus 5.6 后用 /doctor prompt-audit 审计过时 CLAUDE.md 与冲突规则](https://x.com/thegreatola/status/2136865455922876831) — @thegreatola · 52 likes · 4 reposts · 16 bookmarks
@@ -159,6 +166,9 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [让编码代理按设计系统、Playwright 与 WCAG 审计，连续两轮无新问题才算完成（作者自回）](https://x.com/CodyInBeta/status/2137218137275678911) — @CodyInBeta · 0 likes · 0 reposts · 0 bookmarks
+- [审计仓库中面向代理的非结构化文本，并尽量改成可执行代码、类型、lint 与测试](https://x.com/BuiltByStephen/status/2137205279468990800) — @BuiltByStephen · 0 likes · 0 reposts · 0 bookmarks
+
 - [在代码库初始化 .collab/ 共享持久记忆目录供 Claude Code / Codex / Cursor 协同使用的完整提示词](https://x.com/moritzlinn/status/2136880026058649629) — @moritzlinn · 3 likes · 1 reposts · 0 bookmarks
 - [让 Claude Code / Cursor / Codex 零 SOL 部署 Solana Devnet 程序并校验字节码的提示词](https://x.com/0sumTX/status/2136918990899576904) — @0sumTX · 2 likes · 0 reposts · 1 bookmarks
 - [在 Claude / Cursor 自动化工作流前排查 5 种静默失败与检测兜底机制的提示词](https://x.com/gnometheaiguy/status/2136838529095234023) — @gnometheaiguy · 1 likes · 0 reposts · 0 bookmarks
@@ -184,6 +194,11 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
 
 ### <a id="tag-codex"></a>`codex`
+
+- [在 Claude Code / Codex 提示词末尾追加：列出实现中擅自做出的品味、架构与 UX 决定](https://x.com/LDT0545/status/2137018844363268520) — @LDT0545 · 212 likes · 14 reposts · 275 bookmarks
+- [审计本机 Agent Skill 近两个月真实使用情况并列出可删除清单（先只读）](https://x.com/shing19_eth/status/2137005553998295322) — @shing19_eth · 14 likes · 2 reposts · 20 bookmarks
+- [把 Boris Cherny 的 Claude Code 实践提炼成可交给 Codex 或 Claude Code 的提示词](https://x.com/PatForAI/status/2137040860474974453) — @PatForAI · 1 likes · 0 reposts · 1 bookmarks
+- [让编码代理按设计系统、Playwright 与 WCAG 审计，连续两轮无新问题才算完成（作者自回）](https://x.com/CodyInBeta/status/2137218137275678911) — @CodyInBeta · 0 likes · 0 reposts · 0 bookmarks
 
 - [用 Claude Code / Codex 扫描全仓循环依赖与跨层导入并生成 ArchUnit CI 门禁测试的提示词](https://x.com/heimannjanm/status/2136784542807503302) — @heimannjanm · 4 likes · 0 reposts · 1 bookmarks
 - [结合 Anthropic 官方指南逐行审查并精简 CLAUDE.md / AGENTS.md 冗余规则的中文提示词](https://x.com/duoyun_77/status/2136838732322058583) — @duoyun_77 · 3 likes · 0 reposts · 2 bookmarks
@@ -309,6 +324,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-grok"></a>`grok`
 
+- [把 Boris Cherny 的 Claude Code 实践提炼成可交给 Codex 或 Claude Code 的提示词](https://x.com/PatForAI/status/2137040860474974453) — @PatForAI · 1 likes · 0 reposts · 1 bookmarks
+
 - [连接 Garmin 数据构建 Zone 2 状态仪表盘页面的 Grok Bot 提示词](https://x.com/faizalakmal/status/2136313249708781738) — @faizalakmal · 0 likes · 0 reposts · 0 bookmarks
 - [Google 2026 提示词起飞前检查（16 条跨模型通用技巧 + 人类审批闸门，自动写入 Agent 规则）](https://x.com/eastwestai/status/2136010597472862713) — @eastwestai · 2 likes · 0 reposts · 1 bookmarks
 - [Grok Bot：基于 GitHub 与 Supabase 搭建自治部门经理 Agent 的 Master Prompt](https://x.com/Sabrina_Ramonov/status/2133966811804643717) — @Sabrina_Ramonov · 13 likes · 0 reposts · 10 bookmarks
@@ -352,6 +369,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-28](archive/2026-12-28.md)** — 6 条
 - **[2026-12-27](archive/2026-12-27.md)** — 8 条
 - **[2026-12-26](archive/2026-12-26.md)** — 6 条
 - **[2026-12-25](archive/2026-12-25.md)** — 6 条
@@ -384,168 +402,161 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### Anthropic 官方 Opus 5.6 视觉优化 4 词提示词与 Sonnet/Haiku/Opus 协作流程
+### 在 Claude Code / Codex 提示词末尾追加：列出实现中擅自做出的品味、架构与 UX 决定
+
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/LDT0545/status/2137018844363268520](https://x.com/LDT0545/status/2137018844363268520)
+- **作者：** [@LDT0545](https://x.com/LDT0545)
+- **热度：** 212 likes · 14 reposts · 275 bookmarks
+- **发布时间：** 2026-12-27 10:52 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> paste this at the end of your next prompt:
+>
+> "while you implement this, keep a running list of every taste, architecture, or UX decision that wasn't in my prompt. show me the list at the end with the other options you considered."
+
+### 审计本机 Agent Skill 近两个月真实使用情况并列出可删除清单（先只读）
+
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/shing19_eth/status/2137005553998295322](https://x.com/shing19_eth/status/2137005553998295322)
+- **作者：** [@shing19_eth](https://x.com/shing19_eth)
+- **热度：** 14 likes · 2 reposts · 20 bookmarks
+- **发布时间：** 2026-12-27 10:00 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+
+**提示词正文：**
+
+> 帮我审计最近 2 个月本机所有 Skill 的真实使用情况，列出可删除清单（**先严格只读，不要直接删**）：
+>
+> 1. **全量盘点**：扫描 `~/.claude/skills`、`~/.codex/skills`、`~/.agents/skills`、`~/.gemini/config/skills` 及本地 Skill 托管仓库，去重汇总全部已装 Skill。
+> 2. **只算真实展开**：解析本机 Claude Code / Codex / Antigravity 等历史会话日志，仅统计工具调用里真正完整读取了 `<skill>/SKILL.md` 或触发 `Skill` 工具的次数；**排除** system prompt 里的 `<skills>` 摘要列表，以及 `find`/`grep`/`ls`/批量巡检脚本的噪音，同时统计「总次数」和「独立会话数」。
+> 3. **保护检查**：近 2 个月 0 次使用的 Skill 里，有自动化/配置静态引用或近 14 天新装的，单独标为「暂留保护区」。
+> 4. **输出结果**：给我一份简明报告（支持画图可顺手配一张分布+Top图）：① 已装/用过/0 次总数与占比；② 高频 Top 15；③ 按前缀/功能分组的 0 次清理候选 + 暂留保护区。最后等我确认后再删（非 Git 托管的先移废纸篓方便撤回）。
+
+### 告诉 Claude 何时停止：只跑与改动相关的测试，通过即停
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/shirahareads/status/2136823621582458887](https://x.com/shirahareads/status/2136823621582458887)
-- **作者：** [@shirahareads](https://x.com/shirahareads)
-- **热度：** 47 likes · 1 reposts · 31 bookmarks
-- **发布时间：** 2026-12-26 21:57 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **来源：** [https://x.com/dani_avila7/status/2137245288993529889](https://x.com/dani_avila7/status/2137245288993529889)
+- **作者：** [@dani_avila7](https://x.com/dani_avila7)
+- **热度：** 5 likes · 1 reposts · 8 bookmarks
+- **发布时间：** 2026-12-28 01:52 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Anthropic just published the 4 words that make Opus 5.6 design better: "Make visuals look better."
->
-> That's the whole prompt. It sits in their official Opus 5.6 guide, because the model keeps visual work simple until you ask for more
->
-> Sonnet 5.6 builds → Haiku 5.5 takes screenshots → Opus 5.6 makes it look good
->
-> 4 words + 1 command = the same page, minus the "AI made this" look
->
-> First, understand how it works:
->
-> • In Anthropic's own tests those 4 words improved most visuals, illustrations and graphics the most. The p
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
+> Only run the tests related to these changes. If they pass, stop
 
-### Claude Code 升级 Opus 5.6 后用 /doctor prompt-audit 审计过时 CLAUDE.md 与冲突规则
+### 把 Boris Cherny 的 Claude Code 实践提炼成可交给 Codex 或 Claude Code 的提示词
 
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/thegreatola/status/2136865455922876831](https://x.com/thegreatola/status/2136865455922876831)
-- **作者：** [@thegreatola](https://x.com/thegreatola)
-- **热度：** 52 likes · 4 reposts · 16 bookmarks
-- **发布时间：** 2026-12-27 00:43 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **模型 tags：** `claude` `codex` `grok`
+- **来源：** [https://x.com/PatForAI/status/2137040860474974453](https://x.com/PatForAI/status/2137040860474974453)
+- **作者：** [@PatForAI](https://x.com/PatForAI)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-27 12:20 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> You moved to Opus 5.6 but your Claude is still following rules you wrote for an older model
+> Don't just bookmark this thread by the creator of Claude Code.
 >
-> Type this in Claude Code:
+> Send the link to Grok Bot and give it this prompt:
 >
-> /doctor prompt-audit
+> “Read the entire thread by Boris Cherny, including all 12 Claude Code practices and his relevant follow-up replies.
 >
-> It goes through your CLAUDE.md and skills, finds the old rules and the ones fighting each other
+> Extract the underlying principles behind each practice and turn them into actionable prompts I can give directly to Codex or Claude Code.
 >
-> Nothing changes till you say yes.
+> Cover the following:
+>
+> > Auditing my existing workflow
+> > Running multiple agents in parallel
+> > Optimizing Skills and MCP configurations
+> > Automating recurring tasks and maintenance
+> > Automated testing, verification, and self-correction
+> > Optimizing AGENTS.md and CLAUDE.md
+> > Minimizing unnecessary human intervention
+>
+> Generate two separate, copy-paste-ready prompts, one for Codex and one for Claude Code.
+>
+> Each prompt should instruct the agent to inspect my actual working environment, identify inefficiencies, propose personalized improvements, and implement them once I approve.
+>
+> Don't just summarize the thread. Give me prompts I can actually use.”
+>
+> Use Grok to read X.
+> Use the creator of Claude Code's expertise to upgrade your Codex.
+>
+> This is the kind of cross-platform collaboration I love.
 
-### Addy Osmani 推荐的架构需求澄清逐题访谈提示词
+### 让编码代理按设计系统、Playwright 与 WCAG 审计，连续两轮无新问题才算完成（作者自回）
 
-- **来源：** [https://x.com/Hem_chandiran/status/2136763307352785288](https://x.com/Hem_chandiran/status/2136763307352785288)
-- **作者：** [@Hem_chandiran](https://x.com/Hem_chandiran)
-- **热度：** 18 likes · 2 reposts · 35 bookmarks
-- **发布时间：** 2026-12-26 17:57 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **模型 tags：** `claude` `codex` `cursor`
+- **来源：** [https://x.com/CodyInBeta/status/2137218137275678911](https://x.com/CodyInBeta/status/2137218137275678911)
+- **主帖：** [https://x.com/CodyInBeta/status/2137218002777198912](https://x.com/CodyInBeta/status/2137218002777198912)
+- **作者：** [@CodyInBeta](https://x.com/CodyInBeta)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-28 00:04 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> Must-read Article; 
+> Act as a senior design engineer in an isolated Git worktree for this web app. Upgrade the visual system, layout hierarchy, interactivity, and mobile ergonomics until it feels top-tier.
 >
-> Here is the prompt @addyosmani mentioned in the article! 
+> A green build is not done. Stop only after 2 consecutive audit rounds return zero new High/Blocker findings (max 3 repair cycles).
 >
-> Copy and paste this prompt:
+> BOUNDARIES
+> - Feature branch in this worktree only. Never commit to main, push, deploy, run migrations, or touch auth, backend contracts, or CSP/security headers.
+> - Keep real copy, claims, and legal text. Never invent testimonials, counts, ratings, or fluff.
+> - Keep existing framework and UI primitives. No trackers or external font CDNs; self-host open-source fonts and update licences.
+> - Ban list: Inter/Roboto/Arial/Space Grotesk display defaults, #000000/#FFFFFF glare, untinted greys, purple/indigo/neon gradients, gradient text, blobs, nested cards, eyebrow pills, identical 3-col icon grids, childish gamification, transition: all, scale(0)/ease-in entrances, bouncy springs, opacity: 0 SSR states.
 >
-> “Interview me one question at a time about anything ambiguous, prioritize questions where my answer would change the architecture."
+> DISCIPLINE
+> - Never bulk-read huge data files, lockfiles, or build output. Read only relevant layouts, tokens, styles, and UI components.
+> - Log state to .agent-run/RUN_LEDGER.md after each phase (timestamp, SHAs, findings, next step); re-read after compaction; keep .agent-run/ uncommitted.
+> - Commit atomically per verified milestone. Prove every fix via browser, DOM/CSS, or CLI.
+> - After 3 failed attempts on a blocker, switch approach or log the decision needed and continue elsewhere.
 >
-> Source : https://t.co/AE8MTrGmd9 https://t.co/pQfEUEtfcr
+> TOOLS (AUTO-DETECT; FALL BACK IF ABSENT)
+> - Design/anti-slop: Impeccable (init, critique, audit, polish, harden; never live) + npx impeccable detect.
+> - Motion (Phase 3): emil-design-eng, review-animations.
+> - Audits/docs: web-design-guidelines, React/frontend best-practices, Context7 MCP.
+> - Browser QA: Playwright CLI, @axe-core/playwright, Chrome DevTools MCP or Lighthouse CLI.
+>
+> PHASE 0: BASELINE
+> Read package.json, AGENTS.md, styling/token configs, routing, and CSP. Run dev server on 127.0.0.1 (never 0.0.0.0). Capture 1440x900 and 390x844 screenshots plus impeccable detect, WCAG 2.2 AA, console/CSP, and CWV baselines.
+>
+> PHASE 1: TOKENS
+> Lock OKLCH CSS variables (60:30:10 palette, tinted canvas/ink, 1 primary accent, WCAG AA/AAA contrast). Pair an editorial display font with a crisp UI sans (body >=16px, 45-75ch, text-wrap: balance, tabular-nums). Enforce 4px grid, restrained radii, clear focus rings. Verify build + 0 CSP errors; commit.
+>
+> PHASE 2: SURFACES
+> One route at a time (landing/core flow, auth/legal, main app). Critique first, flatten nested cards, verify default/loading/empty/error/interactive states, screenshot desktop + mobile, and commit each route.
+>
+> PHASE 3: MOTION
+> Max 2-3 motion types/view, GPU-only transform/opacity, sub-250ms ease-out, @starting-style disclosures. Keep repetitive taps instant. Gate hovers with @media (hover: hover); honour prefers-reduced-motion. Audit and commit.
+>
+> PHASE 4: QA LOOP (UNTIL 2 QUIET ROUNDS)
+> 1. Run all repo lint/typecheck/build/test gates.
+> 2. Run npx impeccable detect on source and 127.0.0.1 (desktop + mobile).
+> 3. Run @axe-core/playwright for WCAG 2.2 AA (0 violations).
+> 4. Playwright checks: 0 horizontal overflow (320/390/1440px), mobile targets >=44x44px, unobscured Tab focus, reduced-motion stability.
+> 5. Verify 0 console/CSP/network errors, CLS <0.1, INP <200ms, LCP <2.5s.
+> 6. Record <45s desktop + mobile Playwright walkthroughs. Review natively if video-capable, else inspect keyframes + DOM/CSS assertions.
+>
+> HANDOFF
+> Return: (1) commit SHAs + active tools, (2) before/after fidelity table, (3) raw pass/fail matrix, (4) residual risks needing human/device review.
 
-### 用 Claude Code / Codex 扫描全仓循环依赖与跨层导入并生成 ArchUnit CI 门禁测试的提示词
+### 审计仓库中面向代理的非结构化文本，并尽量改成可执行代码、类型、lint 与测试
 
-- **模型 tags：** `claude` · `codex`
-- **来源：** [https://x.com/heimannjanm/status/2136784542807503302](https://x.com/heimannjanm/status/2136784542807503302)
-- **作者：** [@heimannjanm](https://x.com/heimannjanm)
-- **热度：** 4 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-26 19:21 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
+- **模型 tags：** `cursor`
+- **来源：** [https://x.com/BuiltByStephen/status/2137205279468990800](https://x.com/BuiltByStephen/status/2137205279468990800)
+- **作者：** [@BuiltByStephen](https://x.com/BuiltByStephen)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-27 23:13 CST (UTC+8)
+- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
 
 **提示词正文：**
 
-> if your team runs Claude Code or Codex, paste this prompt into your repo tonight:
->
-> "scan our entire codebase for circular dependencies and cross-layer imports (like ui importing db or core importing features). list the worst 5 violations with exact file paths, explain what breaks if we keep shipping on top of them, and write one architecture test using archunit that fails CI if any new cycle or bad import gets added."
->
-> most engineering teams have no idea how tangled their codebase already is. we ran this on 8 of th
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
-
-### 结合 Anthropic 官方指南逐行审查并精简 CLAUDE.md / AGENTS.md 冗余规则的中文提示词
-
-- **模型 tags：** `claude` · `codex`
-- **来源：** [https://x.com/duoyun_77/status/2136838732322058583](https://x.com/duoyun_77/status/2136838732322058583)
-- **作者：** [@duoyun_77](https://x.com/duoyun_77)
-- **热度：** 3 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-26 22:57 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> 卧槽，原来我收藏的“神级提示词”，全是在给自己的 AI 降智😱
->
-> 建议所有用 Claude Code 和 Codex 的人，立刻把 Anthropic 的这篇 38 分钟官方指南，直接丢给你的 AI，附上这段提示词做一次大扫除：
->
-> 「通读这份 Anthropic 官方指南，结合你当前版本的真实能力，逐行审查我现有的全局指令、CLAUDE.md / AGENTS.md、项目配置、Skills 和工作流。
->
-> 不要给我写泛泛的优化建议，直接揪出所有过时、冗余、互相打架、或者靠 IMPORTANT/MUST 强行限制你发挥的规则，告诉我删掉哪几行、为什么删。
->
-> 按‘删减清单 + 自主执行/自动纠错/结果验证机制重构’输出具体改动方案。保留核心安全边界，不要客套，先列 Diff 方案给我确认，确认前不准直接改文件。」
-
-### 在代码库初始化 .collab/ 共享持久记忆目录供 Claude Code / Codex / Cursor 协同使用的完整提示词
-
-- **模型 tags：** `claude` · `codex` · `cursor`
-- **来源：** [https://x.com/moritzlinn/status/2136880026058649629](https://x.com/moritzlinn/status/2136880026058649629)
-- **作者：** [@moritzlinn](https://x.com/moritzlinn)
-- **热度：** 3 likes · 1 reposts · 0 bookmarks
-- **发布时间：** 2026-12-27 01:41 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Prompt:
-> You are setting up a.collab/` folder in this repository. It will be the shared, durable memory for every person and every coding agent who works here.
->
-> WHY THIS EXISTS
-> Coding agents don't share memory. Claude Code, Codex, Cursor and chat assistants each keep context in their own conversations, tool-local folders (.claude/, .codex/, .cursor/) or vendor "memory" features. Nobody else can see that context. It is lost when a session ends, and it can't be reviewed. The fix is to put durable project knowledge in
->
-> ...（完整提示词见 [archive/2026-12-27.md](archive/2026-12-27.md)）
-
-### 让 Claude Code / Cursor / Codex 零 SOL 部署 Solana Devnet 程序并校验字节码的提示词
-
-- **模型 tags：** `claude` · `cursor` · `codex`
-- **来源：** [https://x.com/0sumTX/status/2136918990899576904](https://x.com/0sumTX/status/2136918990899576904)
-- **作者：** [@0sumTX](https://x.com/0sumTX)
-- **热度：** 2 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-27 04:16 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> @magicblock @0txio Building on Solana with Claude Code, Cursor, or Codex?
->
-> Try this prompt with your agent:
->
-> "Deploy this program to Solana devnet with 0 SOL using https://t.co/WhhTpundqK. Verify the deployed bytes and send me the preview link."
->
-> https://t.co/WhhTpundqK
-
-### 在 Claude / Cursor 自动化工作流前排查 5 种静默失败与检测兜底机制的提示词
-
-- **模型 tags：** `claude` · `cursor`
-- **来源：** [https://x.com/gnometheaiguy/status/2136838529095234023](https://x.com/gnometheaiguy/status/2136838529095234023)
-- **作者：** [@gnometheaiguy](https://x.com/gnometheaiguy)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-26 22:56 CST (UTC+8)
-- **收集时间：** 2026-12-27 09:23 CST (UTC+8)
-
-**提示词正文：**
-
-> Most AI agents look great in a 5-minute demo and break on day two.
->
-> Before you automate anything in Claude or Cursor, paste this prompt first:
->
-> "Here is the workflow I want to automate: [describe task]. List the 5 most likely ways this fails silently, what check catches each failure, and what the agent should do instead of guessing."
->
-> That one step saves more hours than switching models ever will. Save this.
+> Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests.
 
 ## 收录标准 / Criteria
 
