@@ -8,18 +8,23 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-28 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2026-12-29 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
 | [`claude`](#tag-claude) | 5 |
-| [`codex`](#tag-codex) | 4 |
+| [`codex`](#tag-codex) | 3 |
 | [`cursor`](#tag-cursor) | 2 |
-| [`grok`](#tag-grok) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
+
+- [用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 动作片的完整提示词（作者自回）](https://x.com/0xCarnagee/status/2137624316019908664) — @0xCarnagee · 8 likes · 0 reposts · 4 bookmarks
+- [审计并精简 CLAUDE.md / AGENTS.md：列出冗余、冲突与可迁移规则（作者自回）](https://x.com/vinicioreis3/status/2137619092668571989) — @vinicioreis3 · 0 likes · 0 reposts · 1 bookmarks
+- [用 Claude Code / Codex / Cursor 按 7 步编码代理手册只读审计仓库的 Prompt A 与 Prompt B](https://x.com/SIGuyAI/status/2137670666488799648) — @SIGuyAI · 0 likes · 0 reposts · 0 bookmarks
+- [可写入 AGENTS.md / CLAUDE.md 的工具无关护栏片段：硬门禁、预审三问与反过拟合回归](https://x.com/yuqi_builder/status/2137555217302573403) — @yuqi_builder · 0 likes · 0 reposts · 0 bookmarks
+- [逐行标注 KEEP / CUT / CONFLICT 并精简过时提示词与技能说明](https://x.com/Schlooppp/status/2137503856057573861) — @Schlooppp · 1 likes · 0 reposts · 0 bookmarks
 
 - [在 Claude Code / Codex 提示词末尾追加：列出实现中擅自做出的品味、架构与 UX 决定](https://x.com/LDT0545/status/2137018844363268520) — @LDT0545 · 212 likes · 14 reposts · 275 bookmarks
 - [审计本机 Agent Skill 近两个月真实使用情况并列出可删除清单（先只读）](https://x.com/shing19_eth/status/2137005553998295322) — @shing19_eth · 14 likes · 2 reposts · 20 bookmarks
@@ -166,6 +171,9 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [用 Claude Code / Codex / Cursor 按 7 步编码代理手册只读审计仓库的 Prompt A 与 Prompt B](https://x.com/SIGuyAI/status/2137670666488799648) — @SIGuyAI · 0 likes · 0 reposts · 0 bookmarks
+- [可写入 AGENTS.md / CLAUDE.md 的工具无关护栏片段：硬门禁、预审三问与反过拟合回归](https://x.com/yuqi_builder/status/2137555217302573403) — @yuqi_builder · 0 likes · 0 reposts · 0 bookmarks
+
 - [让编码代理按设计系统、Playwright 与 WCAG 审计，连续两轮无新问题才算完成（作者自回）](https://x.com/CodyInBeta/status/2137218137275678911) — @CodyInBeta · 0 likes · 0 reposts · 0 bookmarks
 - [审计仓库中面向代理的非结构化文本，并尽量改成可执行代码、类型、lint 与测试](https://x.com/BuiltByStephen/status/2137205279468990800) — @BuiltByStephen · 0 likes · 0 reposts · 0 bookmarks
 
@@ -194,6 +202,10 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - [先搜索 GitHub 再决定是否从零开发的 Agent 提示词](https://x.com/yxl44/status/2126127754492166394) — @yxl44 · 62 likes · 5 reposts · 35 bookmarks
 
 ### <a id="tag-codex"></a>`codex`
+
+- [用 Claude Code / Codex / Cursor 按 7 步编码代理手册只读审计仓库的 Prompt A 与 Prompt B](https://x.com/SIGuyAI/status/2137670666488799648) — @SIGuyAI · 0 likes · 0 reposts · 0 bookmarks
+- [可写入 AGENTS.md / CLAUDE.md 的工具无关护栏片段：硬门禁、预审三问与反过拟合回归](https://x.com/yuqi_builder/status/2137555217302573403) — @yuqi_builder · 0 likes · 0 reposts · 0 bookmarks
+- [让 Codex Cloud 构建原生 SwiftUI 应用并打开交互预览的提示词](https://x.com/dan_ohn/status/2137652512010506363) — @dan_ohn · 1 likes · 0 reposts · 0 bookmarks
 
 - [在 Claude Code / Codex 提示词末尾追加：列出实现中擅自做出的品味、架构与 UX 决定](https://x.com/LDT0545/status/2137018844363268520) — @LDT0545 · 212 likes · 14 reposts · 275 bookmarks
 - [审计本机 Agent Skill 近两个月真实使用情况并列出可删除清单（先只读）](https://x.com/shing19_eth/status/2137005553998295322) — @shing19_eth · 14 likes · 2 reposts · 20 bookmarks
@@ -339,6 +351,11 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### 未标注模型
 
+- [每周上下文卫生：整理代理文件夹索引并标记过时、重复文档](https://x.com/chriskim_dev/status/2137591908952133690) — @chriskim_dev · 0 likes · 0 reposts · 0 bookmarks
+- [写入 CLAUDE.md / AGENTS.md：优先用 jq -c 输出紧凑 JSON 以节省 token](https://x.com/agent101ai/status/2137626274613047747) — @agent101ai · 0 likes · 0 reposts · 0 bookmarks
+- [把任务拆成并行代理通道并标出文件归属与冲突的提示词](https://x.com/tiagojardins/status/2137718609195704591) — @tiagojardins · 0 likes · 0 reposts · 0 bookmarks
+- [对工作区、记忆与提示词文件做 5S 清理并先给出待批准清单](https://x.com/Gman_McCann/status/2137564164969074815) — @Gman_McCann · 0 likes · 0 reposts · 0 bookmarks
+
 - [代码审查提示词：找出破坏需求的最小输入，给出期望/实际输出并写一个失败测试](https://x.com/panditdhamdhere/status/2135041556117962978) — @panditdhamdhere · 1 likes · 0 reposts · 1 bookmarks
 - [盘点近 12 个月项目并规划迁移到 Rust 原生工具链的审计提示词](https://x.com/contrahacks/status/2134835585798095212) — @contrahacks · 4 likes · 0 reposts · 3 bookmarks
 - [在编程 Agent 中阅读 AGENTS.md 与 build-rattle skill 并逐步做原型的提示词](https://x.com/devanshumd/status/2134595876547084375) — @devanshumd · 0 likes · 0 reposts · 0 bookmarks
@@ -369,6 +386,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2026-12-29](archive/2026-12-29.md)** — 10 条
 - **[2026-12-28](archive/2026-12-28.md)** — 6 条
 - **[2026-12-27](archive/2026-12-27.md)** — 8 条
 - **[2026-12-26](archive/2026-12-26.md)** — 6 条
@@ -402,161 +420,277 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 在 Claude Code / Codex 提示词末尾追加：列出实现中擅自做出的品味、架构与 UX 决定
-
-- **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/LDT0545/status/2137018844363268520](https://x.com/LDT0545/status/2137018844363268520)
-- **作者：** [@LDT0545](https://x.com/LDT0545)
-- **热度：** 212 likes · 14 reposts · 275 bookmarks
-- **发布时间：** 2026-12-27 10:52 CST (UTC+8)
-- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
-
-**提示词正文：**
-
-> paste this at the end of your next prompt:
->
-> "while you implement this, keep a running list of every taste, architecture, or UX decision that wasn't in my prompt. show me the list at the end with the other options you considered."
-
-### 审计本机 Agent Skill 近两个月真实使用情况并列出可删除清单（先只读）
-
-- **模型 tags：** `claude` `codex`
-- **来源：** [https://x.com/shing19_eth/status/2137005553998295322](https://x.com/shing19_eth/status/2137005553998295322)
-- **作者：** [@shing19_eth](https://x.com/shing19_eth)
-- **热度：** 14 likes · 2 reposts · 20 bookmarks
-- **发布时间：** 2026-12-27 10:00 CST (UTC+8)
-- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
-
-**提示词正文：**
-
-> 帮我审计最近 2 个月本机所有 Skill 的真实使用情况，列出可删除清单（**先严格只读，不要直接删**）：
->
-> 1. **全量盘点**：扫描 `~/.claude/skills`、`~/.codex/skills`、`~/.agents/skills`、`~/.gemini/config/skills` 及本地 Skill 托管仓库，去重汇总全部已装 Skill。
-> 2. **只算真实展开**：解析本机 Claude Code / Codex / Antigravity 等历史会话日志，仅统计工具调用里真正完整读取了 `<skill>/SKILL.md` 或触发 `Skill` 工具的次数；**排除** system prompt 里的 `<skills>` 摘要列表，以及 `find`/`grep`/`ls`/批量巡检脚本的噪音，同时统计「总次数」和「独立会话数」。
-> 3. **保护检查**：近 2 个月 0 次使用的 Skill 里，有自动化/配置静态引用或近 14 天新装的，单独标为「暂留保护区」。
-> 4. **输出结果**：给我一份简明报告（支持画图可顺手配一张分布+Top图）：① 已装/用过/0 次总数与占比；② 高频 Top 15；③ 按前缀/功能分组的 0 次清理候选 + 暂留保护区。最后等我确认后再删（非 Git 托管的先移废纸篓方便撤回）。
-
-### 告诉 Claude 何时停止：只跑与改动相关的测试，通过即停
+### 用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 动作片的完整提示词（作者自回）
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/dani_avila7/status/2137245288993529889](https://x.com/dani_avila7/status/2137245288993529889)
-- **作者：** [@dani_avila7](https://x.com/dani_avila7)
-- **热度：** 5 likes · 1 reposts · 8 bookmarks
-- **发布时间：** 2026-12-28 01:52 CST (UTC+8)
-- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+- **来源：** [https://x.com/0xCarnagee/status/2137624316019908664](https://x.com/0xCarnagee/status/2137624316019908664)
+- **主帖：** [https://x.com/0xCarnagee/status/2137623573627875602](https://x.com/0xCarnagee/status/2137623573627875602)
+- **作者：** [@0xCarnagee](https://x.com/0xCarnagee)
+- **热度：** 8 likes · 0 reposts · 4 bookmarks
+- **发布时间：** 2026-12-29 02:58 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Only run the tests related to these changes. If they pass, stop
+> the POV ACTION FILM prompt for Opus 5.6
+>
+> paste this into Claude Code:
+>
+> <film>
+> SCENE: [who I am and what happens to me in one take, for example: I jump off a snow ridge in a wingsuit, two men chase me and an avalanche comes down behind us]
+> LENGTH: [15] seconds
+> FORMAT: [1920x1080, 60 fps]
+> REFERENCE: [attach one clip or photo that has the realism you want]
+> TIME LIMIT: [one night]
+> </film>
+>
+> <goal>
+> Build this as a first person action film in Blender, in code, as one single take. No AI video and no AI pictures inside the film. The result is a finished video with sound plus the code that renders it again, so I can change one thing and get a new version. You are the director, 3D artist, animator, lighting artist and editor.
+> </goal>
+>
+> <setup>
+> 1. Check what this computer already has: Blender, Python with numpy, scipy, opencv-python, pillow, warp-lang and mujoco, FFmpeg, a GPU. Show me one list of what is missing, with sizes and official sources, and wait for my OK before you install anything.
+> 2. Write the story first: what I see, what my body does and what hits me in every second.
+> 3. Make three stills: the start, the most dangerous moment and the end. Wait for my pick before you animate anything.
+> 4. Then make a rough moving draft with sound. Do not start the final render before I approve it.
+> </setup>
+>
+> <realism>
+> RULE 1. DANGER IN THE FIRST FRAME. The film starts in motion with the threat already in the picture. The first hit lands within 3 seconds and it hits ME, not the background.
+> RULE 2. LIGHT BEFORE DETAIL. One low sun from the side and a cooler sky. Read the darkest, middle and brightest tones from my reference and match them. Compare both pictures side by side at full size.
+> RULE 3. REAL DATA, NOT INVENTED SHAPES. Mountains come from open height maps (swisstopo, USGS), snow and rock from Poly Haven scans, running from the free CMU motion capture database. Keep a list of every source with its license.
+> RULE 4. FLIGHT OBEYS FORCES. Weight, lift and drag move the body in every step, the camera is the head on that body. Compare speed and drop with a real measured jump before you animate anything on top.
+> RULE 5. FIGHTS ARE SIMULATED. Give both bodies real weights and joints in MuJoCo. A blow pushes both people, a grip has to close around something, a body that loses its grip falls away in the wind.
+> RULE 6. BODIES STAY HUMAN. Bones never change length. A turned neck stays under 45 degrees, a wrist under 60. Measure this on the drawn body in every frame, not on the skeleton.
+> RULE 7. REAL FOOTAGE GOES IN WHOLE. If snow, fire or water still looks like foam, take one free licensed recording and use the entire picture as the background behind my figures. Never cut it out and glue it onto another mountain. Name the author.
+> RULE 8. CHECK MOTION WITH NUMBERS. Compare every frame with the frames around it: no jumps in hands, head, light or speed, also where two scenes join. Then measure the flicker of fine texture and steady it. Add no film grain.
+> </realism>
+>
+> <render>
+> Blender Cycles with real motion blur and the Open Image Denoise denoiser. Render one frame, tell me how long the whole film will take on this computer and wait for my OK. Render the far world, the figures and the snow as separate layers, so a change in one of them does not mean rendering everything again. Save every frame as a file, so a stopped render continues where it ended.
+> </render>
+>
+> <critic>
+> After every big step a fresh subagent that has not worked on the film gets my reference and your frames at full size. It lists what looks like 3D and what looks like a photo: hands and necks first, then the ground near the camera, then the far background. Fix the worst thing first.
+> </critic>
+>
+> <rules>
+> - One take, no cuts, no text and no logos in the picture.
+> - Something new happens every 3 to 5 seconds.
+> - One mountain in one picture, no empty zones at the edges.
+> - Stay inside TIME LIMIT. If it is not enough, make the film shorter, not worse.
+> - At the end tell me what is still weak and what you could not check.
+> </rules>
+>
+> ---
+>
+> real sources in the film:
+> avalanche behind us: "Avalanche on the Pobeda peak" by One half 3544, Wikimedia Commons, CC BY 4.0, edited
+> terrain: (c) swisstopo
+> ice photos: Jakub Hałun, CC BY 4.0
 
-### 把 Boris Cherny 的 Claude Code 实践提炼成可交给 Codex 或 Claude Code 的提示词
+### 审计并精简 CLAUDE.md / AGENTS.md：列出冗余、冲突与可迁移规则（作者自回）
 
-- **模型 tags：** `claude` `codex` `grok`
-- **来源：** [https://x.com/PatForAI/status/2137040860474974453](https://x.com/PatForAI/status/2137040860474974453)
-- **作者：** [@PatForAI](https://x.com/PatForAI)
-- **热度：** 1 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-27 12:20 CST (UTC+8)
-- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/vinicioreis3/status/2137619092668571989](https://x.com/vinicioreis3/status/2137619092668571989)
+- **主帖：** [https://x.com/vinicioreis3/status/2137618769446936844](https://x.com/vinicioreis3/status/2137618769446936844)
+- **作者：** [@vinicioreis3](https://x.com/vinicioreis3)
+- **热度：** 0 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2026-12-29 02:38 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Don't just bookmark this thread by the creator of Claude Code.
+> Pra quem preferir copiar o prompt do último slide em texto (em vez de mandar a imagem pro agente):
 >
-> Send the link to Grok Bot and give it this prompt:
+>  "Audite meu CLAUDE.md / AGENTS.md:
 >
-> “Read the entire thread by Boris Cherny, including all 12 Claude Code practices and his relevant follow-up replies.
+> > Liste regras redundantes, conflitantes ou que o modelo atual já segue sem instrução.
+> > Classifique cada regra: manter no arquivo raiz, mover pra skill sob demanda ou apagar.
+> > Para cada regra removida, diga o risco e qual teste valida que nada quebrou.
+> > Estime a redução de tokens antes/depois.
+> > Proponha uma versão enxuta (meta: até 80 linhas) só com decisões de arquitetura que o código não mostra e comandos reais do projeto."
 >
-> Extract the underlying principles behind each practice and turn them into actionable prompts I can give directly to Codex or Claude Code.
->
-> Cover the following:
->
-> > Auditing my existing workflow
-> > Running multiple agents in parallel
-> > Optimizing Skills and MCP configurations
-> > Automating recurring tasks and maintenance
-> > Automated testing, verification, and self-correction
-> > Optimizing AGENTS.md and CLAUDE.md
-> > Minimizing unnecessary human intervention
->
-> Generate two separate, copy-paste-ready prompts, one for Codex and one for Claude Code.
->
-> Each prompt should instruct the agent to inspect my actual working environment, identify inefficiencies, propose personalized improvements, and implement them once I approve.
->
-> Don't just summarize the thread. Give me prompts I can actually use.”
->
-> Use Grok to read X.
-> Use the creator of Claude Code's expertise to upgrade your Codex.
->
-> This is the kind of cross-platform collaboration I love.
+> Fonte dos números de custo (teste ilustrativo com 44 tickets de suporte no Opus 5.5):
+> https://t.co/PZ4A0XxZ4H
 
-### 让编码代理按设计系统、Playwright 与 WCAG 审计，连续两轮无新问题才算完成（作者自回）
+### 用 Claude Code / Codex / Cursor 按 7 步编码代理手册只读审计仓库的 Prompt A 与 Prompt B
 
 - **模型 tags：** `claude` `codex` `cursor`
-- **来源：** [https://x.com/CodyInBeta/status/2137218137275678911](https://x.com/CodyInBeta/status/2137218137275678911)
-- **主帖：** [https://x.com/CodyInBeta/status/2137218002777198912](https://x.com/CodyInBeta/status/2137218002777198912)
-- **作者：** [@CodyInBeta](https://x.com/CodyInBeta)
+- **来源：** [https://x.com/SIGuyAI/status/2137670666488799648](https://x.com/SIGuyAI/status/2137670666488799648)
+- **作者：** [@SIGuyAI](https://x.com/SIGuyAI)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-28 00:04 CST (UTC+8)
-- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+- **发布时间：** 2026-12-29 06:02 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Act as a senior design engineer in an isolated Git worktree for this web app. Upgrade the visual system, layout hierarchy, interactivity, and mobile ergonomics until it feels top-tier.
+> Paste Prompt A into Claude Code, Codex, Cursor, or your AI to audit your repo right now:
 >
-> A green build is not done. Stop only after 2 consecutive audit rounds return zero new High/Blocker findings (max 3 repair cycles).
+> "Audit THIS repo against the 7-step coding-agent playbook. Work read-only first (use a scratch branch only for step 4). Never fabricate results or merge anything.
+> 1. Context: count root AGENTS.md / CLAUDE.md lines and flag every rule a type, lint, or hook could enforce.
+> 2. Disproof & Diff Cap: from our last 20 PRs, propose a default file/line cap and write the disproof observation for our most recent PR.
+> 3. Guardrail Ladder: scan the last 30 days of bug-fix commits; map the top 5 repeat classes to the highest viable rung (types → module boundaries → lints → PreToolUse hooks → regression tests → docs).
+> 4. Proof: on an isolated scratch branch, plant 5 realistic bugs one at a time, reset between runs, run our checks with no hints, and report catch rate (X/5) + which layer missed each.
+> 5. Land: measure CI wall time, retry rounds, and flag any --no-verify or unapproved high-risk paths (auth, billing, migrations, deletes).
+> 6. Cost: estimate total delivery cost + agent wait time per accepted merged change.
+> 7. Prune: list automations with no measured benefit and check whether we have replay evals and a <10 min kill-switch/revert path.
+> Return a table: Step | Current | Gate | Pass/Fail | Smallest Fix — plus our X/5 score and top 3 next actions."
 >
-> BOUNDARIES
-> - Feature branch in this worktree only. Never commit to main, push, deploy, run migrations, or touch auth, backend contracts, or CSP/security headers.
-> - Keep real copy, claims, and legal text. Never invent testimonials, counts, ratings, or fluff.
-> - Keep existing framework and UI primitives. No trackers or external font CDNs; self-host open-source fonts and update licences.
-> - Ban list: Inter/Roboto/Arial/Space Grotesk display defaults, #000000/#FFFFFF glare, untinted greys, purple/indigo/neon gradients, gradient text, blobs, nested cards, eyebrow pills, identical 3-col icon grids, childish gamification, transition: all, scale(0)/ease-in entrances, bouncy springs, opacity: 0 SSR states.
+> Paste Prompt B to have your AI build YOUR repo's own custom visual playbook:
 >
-> DISCIPLINE
-> - Never bulk-read huge data files, lockfiles, or build output. Read only relevant layouts, tokens, styles, and UI components.
-> - Log state to .agent-run/RUN_LEDGER.md after each phase (timestamp, SHAs, findings, next step); re-read after compaction; keep .agent-run/ uncommitted.
-> - Commit atomically per verified milestone. Prove every fix via browser, DOM/CSS, or CLI.
-> - After 3 failed attempts on a blocker, switch approach or log the decision needed and continue elsewhere.
->
-> TOOLS (AUTO-DETECT; FALL BACK IF ABSENT)
-> - Design/anti-slop: Impeccable (init, critique, audit, polish, harden; never live) + npx impeccable detect.
-> - Motion (Phase 3): emil-design-eng, review-animations.
-> - Audits/docs: web-design-guidelines, React/frontend best-practices, Context7 MCP.
-> - Browser QA: Playwright CLI, @axe-core/playwright, Chrome DevTools MCP or Lighthouse CLI.
->
-> PHASE 0: BASELINE
-> Read package.json, AGENTS.md, styling/token configs, routing, and CSP. Run dev server on 127.0.0.1 (never 0.0.0.0). Capture 1440x900 and 390x844 screenshots plus impeccable detect, WCAG 2.2 AA, console/CSP, and CWV baselines.
->
-> PHASE 1: TOKENS
-> Lock OKLCH CSS variables (60:30:10 palette, tinted canvas/ink, 1 primary accent, WCAG AA/AAA contrast). Pair an editorial display font with a crisp UI sans (body >=16px, 45-75ch, text-wrap: balance, tabular-nums). Enforce 4px grid, restrained radii, clear focus rings. Verify build + 0 CSP errors; commit.
->
-> PHASE 2: SURFACES
-> One route at a time (landing/core flow, auth/legal, main app). Critique first, flatten nested cards, verify default/loading/empty/error/interactive states, screenshot desktop + mobile, and commit each route.
->
-> PHASE 3: MOTION
-> Max 2-3 motion types/view, GPU-only transform/opacity, sub-250ms ease-out, @starting-style disclosures. Keep repetitive taps instant. Gate hovers with @media (hover: hover); honour prefers-reduced-motion. Audit and commit.
->
-> PHASE 4: QA LOOP (UNTIL 2 QUIET ROUNDS)
-> 1. Run all repo lint/typecheck/build/test gates.
-> 2. Run npx impeccable detect on source and 127.0.0.1 (desktop + mobile).
-> 3. Run @axe-core/playwright for WCAG 2.2 AA (0 violations).
-> 4. Playwright checks: 0 horizontal overflow (320/390/1440px), mobile targets >=44x44px, unobscured Tab focus, reduced-motion stability.
-> 5. Verify 0 console/CSP/network errors, CLS <0.1, INP <200ms, LCP <2.5s.
-> 6. Record <45s desktop + mobile Playwright walkthroughs. Review natively if video-capable, else inspect keyframes + DOM/CSS assertions.
->
-> HANDOFF
-> Return: (1) commit SHAs + active tools, (2) before/after fidelity table, (3) raw pass/fail matrix, (4) residual risks needing human/device review.
+> "Inspect THIS repo read-only: stack, AGENTS.md/CLAUDE.md, CI, tests, lints, hooks, and the last 30–50 commits/PRs. Build one self-contained, mobile-friendly HTML Operator Card (max-width 728px, inline CSS) tailored to THIS repo with: 1-line core law + top 3 measured risks, 6 hard gates calibrated to our real data, 7-step loop table with real files/commands, Guardrail Ladder of our top 5 recurring bugs, 4 tailored copy-paste prompts, and a skip list. Also return our top 5 recommendations ranked by risk reduced per hour. Do not edit any repo files."
 
-### 审计仓库中面向代理的非结构化文本，并尽量改成可执行代码、类型、lint 与测试
+### 可写入 AGENTS.md / CLAUDE.md 的工具无关护栏片段：硬门禁、预审三问与反过拟合回归
 
-- **模型 tags：** `cursor`
-- **来源：** [https://x.com/BuiltByStephen/status/2137205279468990800](https://x.com/BuiltByStephen/status/2137205279468990800)
-- **作者：** [@BuiltByStephen](https://x.com/BuiltByStephen)
+- **模型 tags：** `claude` `codex` `cursor`
+- **来源：** [https://x.com/yuqi_builder/status/2137555217302573403](https://x.com/yuqi_builder/status/2137555217302573403)
+- **作者：** [@yuqi_builder](https://x.com/yuqi_builder)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-27 23:13 CST (UTC+8)
-- **收集时间：** 2026-12-28 09:24 CST (UTC+8)
+- **发布时间：** 2026-12-28 22:24 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
 
 **提示词正文：**
 
-> Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests.
+> Here's the tool-agnostic guardrail snippet you can drop straight into AGENTS.md / .cursorrules / CLAUDE.md (works with Antigravity, Claude Code, Codex & Cursor) 👇
+>
+> 1. Static Hard Gate (Android Compose example — runs in ~3s):
+> "After modifying any .kt file, you MUST run:
+> ktlint -R compose-rules-ktlint.jar "app/src/main/**/*.kt"
+> (Note: compose-rules 0.7.0 requires ktlint 2.0.0). Zero errors required before finishing."
+>
+> 2. Pre-Review Checklist (adapted from @addyosmani Tip 12):
+> "Before I review your diff, answer 3 questions:
+> 1) Which change is hardest to roll back if it breaks?
+> 2) What exact verification did you run for each change?
+> 3) What edge cases remain untested, and what implicit decisions did you make?"
+>
+> 3. Anti-Overfitting Regression Prompt (combining @bcherny + @sendilkumarn):
+> "Analyze bug/regression/perf fix commits from >3 months ago in git log. Extract general type-check or lint CI guardrails (never hardcode rules for a single old bug). Then blind-test them against the last 3 months of bug-fix commits — keep only rules that catch unseen regressions."
+>
+> Repo: https://t.co/DvDvvbDvyz
+
+### 逐行标注 KEEP / CUT / CONFLICT 并精简过时提示词与技能说明
+
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/Schlooppp/status/2137503856057573861](https://x.com/Schlooppp/status/2137503856057573861)
+- **作者：** [@Schlooppp](https://x.com/Schlooppp)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-28 19:00 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Anthropic deleted more than 80% of the instructions inside Claude Code and saw no measurable drop on its coding tests. A lot of those rules were patches for older, weaker models.
+>
+> Your prompts and skills probably have the same junk in them. To clean one up:
+>
+> Save a copy of the original.
+> Paste it into Claude with this:
+>
+> "Go through these instructions line by line. Label each line KEEP (a fact about me, my audience or my standards that you couldn't know), CUT (something you'd do anyway) or CONFLICT (it fights another line, say which). Then rewrite it using only the KEEP lines. Ask me about every CONFLICT before you decide."
+>
+> Run the same real task with the old version and the new one, in separate chats.
+> Compare them without checking which is which. If the short one loses, add lines back one at a time until it stops losing.
+>
+> If you use Claude Code, /doctor prompt-audit checks your CLAUDE.md file for you.
+
+### 让 Codex Cloud 构建原生 SwiftUI 应用并打开交互预览的提示词
+
+- **模型 tags：** `codex`
+- **来源：** [https://x.com/dan_ohn/status/2137652512010506363](https://x.com/dan_ohn/status/2137652512010506363)
+- **作者：** [@dan_ohn](https://x.com/dan_ohn)
+- **热度：** 1 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-29 04:50 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Try starting a new Codex Cloud task and paste this prompt:
+>
+> “Build a native SwiftUI iPhone app displaying Hello. Use Codex Cloud’s interactive SwiftUI WebAssembly preview to build and launch it. Use the iPhone and iPad Apps and Games skill. Do not generate an HTML mockup. Open the interactive phone preview beside the chat and provide the private HTTPS preview link.”
+>
+> It worked for me! It’s an interactive SwiftUI preview, although Apple’s actual iOS Simulator still requires macOS and Xcode.
+
+### 每周上下文卫生：整理代理文件夹索引并标记过时、重复文档
+
+- **模型 tags：** （未提及模型）
+- **来源：** [https://x.com/chriskim_dev/status/2137591908952133690](https://x.com/chriskim_dev/status/2137591908952133690)
+- **作者：** [@chriskim_dev](https://x.com/chriskim_dev)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-29 00:50 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Stop dumping every note into your AI agent's context folder and hoping it figures it out. 
+>
+> Start running a weekly context hygiene pass.
+>
+> Paste this prompt:
+>
+> "Look through my [folder] folder and optimize it for token-efficient agent navigation: maintain a compact root index with paths and one-line descriptions so you pull heavy files on demand, not upfront. Flag stale, duplicate, or conflicting docs to archive, and clean up filenames and headers so you can locate memories, preferences, and key files fast."
+>
+> It bakes in the basics of agent context retrieval like thin index, lazy loading, and pruning stale notes.
+
+### 写入 CLAUDE.md / AGENTS.md：优先用 jq -c 输出紧凑 JSON 以节省 token
+
+- **模型 tags：** （未提及模型）
+- **来源：** [https://x.com/agent101ai/status/2137626274613047747](https://x.com/agent101ai/status/2137626274613047747)
+- **作者：** [@agent101ai](https://x.com/agent101ai)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-29 03:06 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> You're paying your AI agent to read spaces.
+>
+> Pretty-printed JSON is full of them. Strip them out and the same data takes 27% fewer tokens (median, 10 real files).
+>
+> Add this to your CLAUDE.md or AGENTS.md:
+>
+> "Prefer compact JSON output with jq -c when formatting isn't needed."
+>
+> On 8 of those 10 files, jq -c even beat TOON, a format designed to save tokens. TOON won the two flat tables by 23%.
+>
+> Savings ranged from 4% to 43%, depending on the data.
+
+### 把任务拆成并行代理通道并标出文件归属与冲突的提示词
+
+- **模型 tags：** （未提及模型）
+- **来源：** [https://x.com/tiagojardins/status/2137718609195704591](https://x.com/tiagojardins/status/2137718609195704591)
+- **作者：** [@tiagojardins](https://x.com/tiagojardins)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-29 09:13 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Copy this prompt:
+>
+> "Split this task into parallel agent lanes. For each lane: files it owns, files it must not touch, the shared plan section it follows, and how its diff gets reviewed before merge. Flag any two lanes that could collide."
+
+### 对工作区、记忆与提示词文件做 5S 清理并先给出待批准清单
+
+- **模型 tags：** （未提及模型）
+- **来源：** [https://x.com/Gman_McCann/status/2137564164969074815](https://x.com/Gman_McCann/status/2137564164969074815)
+- **作者：** [@Gman_McCann](https://x.com/Gman_McCann)
+- **热度：** 0 likes · 0 reposts · 0 bookmarks
+- **发布时间：** 2026-12-28 22:59 CST (UTC+8)
+- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+
+**提示词正文：**
+
+> Want to keep your AI agent from getting worse over time? Copy this prompt and hand it to your @bot:
+>
+> "Run a 5S pass on our workspace, memory, and prompt files.
+> 1. Sort: list stale, duplicate, or conflicting docs and rules.
+> 2. Set in order: propose a clean folder and index layout so every active file has one home.
+> 3. Shine: flag bloated instructions we can rewrite shorter instead of stacking new rules on top.
+> 4. Standardize: update the main index and naming rules so future files stay clean.
+> 5. Sustain: set up a weekly 5S routine to repeat this pass.
+> Show me the cleanup list for approval before deleting or archiving anything.”
 
 ## 收录标准 / Criteria
 
