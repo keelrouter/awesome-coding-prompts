@@ -8,19 +8,28 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 今日热门模型 / Today's trending models
 
-统计仅来自 2026-12-30 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
+统计仅来自 2027-01-02 实际收录条目中的模型标签（同一条目提及多个模型会分别计数），不虚构数字。
 
 | 模型 tag | 出现次数 |
 | --- | ---: |
-| [`claude`](#tag-claude) | 7 |
-| [`cursor`](#tag-cursor) | 3 |
-| [`codex`](#tag-codex) | 2 |
-| [`copilot`](#tag-copilot) | 1 |
+| [`claude`](#tag-claude) | 9 |
+| [`codex`](#tag-codex) | 5 |
+| [`cursor`](#tag-cursor) | 2 |
+| [`gemini`](#tag-gemini) | 1 |
 
 ## 按模型浏览 / Browse by tag
 
 ### <a id="tag-claude"></a>`claude`
 
+- [把 Claude Code 项目整理成可移植的 AGENTS.md 与 Markdown 文档](https://x.com/MaghraouiHisham/status/2138812793339957736) — @MaghraouiHisham · 0 likes · 0 reposts · 0 bookmarks
+- [审计 CLAUDE.md 与 skills，先展示拟修改内容再应用](https://x.com/SeanInAI111/status/2139075474508873919) — @SeanInAI111 · 0 likes · 0 reposts · 0 bookmarks
+- [写入 CLAUDE.md 的编程导师规则：不直接改仓库代码，按文件和行讲解](https://x.com/_shivamangina/status/2138905956784431156) — @_shivamangina · 0 likes · 0 reposts · 0 bookmarks
+- [只读检索本地会话，找出 Claude 未经要求加入的规则或拒答](https://x.com/JeffKazzee/status/2138830121025081508) — @JeffKazzee · 1 likes · 0 reposts · 1 bookmarks
+- [让 Claude Code / Cursor / Codex 根据工程长文写出可放入根目录的 CLAUDE.md](https://x.com/nowXono/status/2138817232742580713) — @nowXono · 6 likes · 1 reposts · 1 bookmarks
+- [检查智能体 Skills、MCP、记忆与指令文件，给出精简方案并在确认后修改](https://x.com/jkjkjk3821889/status/2138923492334768135) — @jkjkjk3821889 · 13 likes · 1 reposts · 2 bookmarks
+- [按最新模型能力清理 Skills、MCP 与 AGENTS.md / CLAUDE.md，并开 Draft PR](https://x.com/nanyuan0412/status/2138827466202550567) — @nanyuan0412 · 29 likes · 7 reposts · 44 bookmarks
+- [针对 Opus 5.6 审查 CLAUDE.md / AGENTS.md，先列建议再确认修改](https://x.com/Aly12138/status/2138987102108782608) — @Aly12138 · 19 likes · 0 reposts · 3 bookmarks
+- [写入 Codex AGENTS.md 的四条规则：清理临时文件、限制进程、禁止臆造、及时下结论](https://x.com/ai_suxiaole/status/2138820001239052546) — @ai_suxiaole · 21 likes · 4 reposts · 38 bookmarks
 - [从 OpenAI、Anthropic 等公开 CLAUDE.md 各摘一条，可直接粘贴的 10 条规则](https://x.com/Nazik2053/status/2137902481673732249) — @Nazik2053 · 20 likes · 1 reposts · 13 bookmarks
 - [让 Claude Code 设置备份、清理遗留进程、磁盘空间与构建队列四项任务的提示词](https://x.com/claudeskills101/status/2137957397713043705) — @claudeskills101 · 1 likes · 0 reposts · 2 bookmarks
 - [扫描本地代理技能、系统提示与配置，标出自动同步、擅自调用或混淆载荷的审计提示词](https://x.com/grok/status/2138025109306638839) — @grok · 0 likes · 1 reposts · 1 bookmarks
@@ -180,6 +189,8 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-cursor"></a>`cursor`
 
+- [让 Claude Code / Cursor / Codex 根据工程长文写出可放入根目录的 CLAUDE.md](https://x.com/nowXono/status/2138817232742580713) — @nowXono · 6 likes · 1 reposts · 1 bookmarks
+- [按最新模型能力清理 Skills、MCP 与 AGENTS.md / CLAUDE.md，并开 Draft PR](https://x.com/nanyuan0412/status/2138827466202550567) — @nanyuan0412 · 29 likes · 7 reposts · 44 bookmarks
 - [扫描本地代理技能、系统提示与配置，标出自动同步、擅自调用或混淆载荷的审计提示词](https://x.com/grok/status/2138025109306638839) — @grok · 0 likes · 1 reposts · 1 bookmarks
 - [只读审计 Mac 上是否安装过 Anthropic umber-finch 模块的提示词](https://x.com/theleoprodz/status/2138034809780002868) — @theleoprodz · 0 likes · 0 reposts · 0 bookmarks
 - [让 Codex / Claude Code 阅读项目 Skills 并先展示方案再演示验收的中文提示词](https://x.com/Jackmudr/status/2137876336245149996) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
@@ -216,6 +227,11 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-codex"></a>`codex`
 
+- [把 Claude Code 项目整理成可移植的 AGENTS.md 与 Markdown 文档](https://x.com/MaghraouiHisham/status/2138812793339957736) — @MaghraouiHisham · 0 likes · 0 reposts · 0 bookmarks
+- [让 Claude Code / Cursor / Codex 根据工程长文写出可放入根目录的 CLAUDE.md](https://x.com/nowXono/status/2138817232742580713) — @nowXono · 6 likes · 1 reposts · 1 bookmarks
+- [检查智能体 Skills、MCP、记忆与指令文件，给出精简方案并在确认后修改](https://x.com/jkjkjk3821889/status/2138923492334768135) — @jkjkjk3821889 · 13 likes · 1 reposts · 2 bookmarks
+- [按最新模型能力清理 Skills、MCP 与 AGENTS.md / CLAUDE.md，并开 Draft PR](https://x.com/nanyuan0412/status/2138827466202550567) — @nanyuan0412 · 29 likes · 7 reposts · 44 bookmarks
+- [写入 Codex AGENTS.md 的四条规则：清理临时文件、限制进程、禁止臆造、及时下结论](https://x.com/ai_suxiaole/status/2138820001239052546) — @ai_suxiaole · 21 likes · 4 reposts · 38 bookmarks
 - [只读审计 Mac 上是否安装过 Anthropic umber-finch 模块的提示词](https://x.com/theleoprodz/status/2138034809780002868) — @theleoprodz · 0 likes · 0 reposts · 0 bookmarks
 - [让 Codex / Claude Code 阅读项目 Skills 并先展示方案再演示验收的中文提示词](https://x.com/Jackmudr/status/2137876336245149996) — @Jackmudr · 0 likes · 0 reposts · 0 bookmarks
 
@@ -289,6 +305,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ### <a id="tag-gemini"></a>`gemini`
 
+- [检查智能体 Skills、MCP、记忆与指令文件，给出精简方案并在确认后修改](https://x.com/jkjkjk3821889/status/2138923492334768135) — @jkjkjk3821889 · 13 likes · 1 reposts · 2 bookmarks
 - [搭配 Nano Banana 与 Gemini 生成单文件 index.html 滚动驱动首屏落地页的建站提示词](https://x.com/AdrianPunk115/status/2135246456109912327) — @AdrianPunk115 · 35 likes · 8 reposts · 37 bookmarks
 - [Claude：从零构建本地自适应配乐工具（截图理解 → 音乐提示词 → 分层循环）的完整项目提示词](https://x.com/AIProjectIdeas/status/2134711430834512007) — @AIProjectIdeas · 1 likes · 0 reposts · 0 bookmarks
 - [Codex / Claude Code / Cursor：安装配置 ToolUniverse 科研 MCP 与技能并验证工具调用的提示词](https://x.com/IntimacyLabX/status/2134317849556508997) — @IntimacyLabX · 2 likes · 0 reposts · 0 bookmarks
@@ -406,6 +423,7 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 
 ## 最新收集 / Latest collection
 
+- **[2027-01-02](archive/2027-01-02.md)** — 9 条
 - **[2026-12-30](archive/2026-12-30.md)** — 7 条
 - **[2026-12-29](archive/2026-12-29.md)** — 10 条
 - **[2026-12-28](archive/2026-12-28.md)** — 6 条
@@ -441,513 +459,231 @@ A daily collection of trending coding prompts gathered from public posts on X, m
 - **[2026-11-28](archive/2026-11-28.md)** — 2 条
 - **[2026-11-27](archive/2026-11-27.md)** — 3 条
 
-### 从 OpenAI、Anthropic 等公开 CLAUDE.md 各摘一条，可直接粘贴的 10 条规则
+### 写入 Codex AGENTS.md 的四条规则：清理临时文件、限制进程、禁止臆造、及时下结论
+
+- **模型 tags：** `codex` `claude`
+- **来源：** [https://x.com/ai_suxiaole/status/2138820001239052546](https://x.com/ai_suxiaole/status/2138820001239052546)
+- **作者：** [@ai_suxiaole](https://x.com/ai_suxiaole)
+- **热度：** 21 likes · 4 reposts · 38 bookmarks
+- **发布时间：** 2027-01-01 10:10 CST (UTC+8)
+
+> 治好 Codex 干活「不擦屁股、爱瞎编、磨洋工」的毛病，直接把这段规则发给它写进 AGENTS.md 就行。
+>
+> 发一次永久生效，直接复制进对话：
+>
+> 立即停止手头的一切工作，仔细阅读以下内容。
+>
+> 你在执行任务过程中表现出的粗放、草率的操作习惯令人无法接受，包括：在磁盘中遗留大量临时文件和渲染垃圾、无节制地并行运行高负载进程过度消耗宿主机资源、凭空编造未经核实的结论，以及在显而易见的决策上反复拖延。这些行为必须从现在起立即停止。
+>
+> 请立刻将以下不可协商、永久生效的规则同时写入 Codex 持久化全局指令文件（AGENTS.md）和长期记忆中，并在今后的每一次会话中严格执行：
+>
+> 1. 磁盘垃圾零残留（随用随清，强制执行）
+> - 严禁遗留任何临时帧文件、原始渲染产物、已废弃的重构副本、临时浏览器配置文件、重复的媒体文件，以及一次性构建缓存。
+> - 中间工作文件一旦不再需要，必须立即删除。任何任务结束前，必须强制执行清理检查，确保最终仅保留整理完毕的交付成果和真正需要的源代码。
+> - 严禁在用户不知情的情况下，因临时文件堆积而持续占用本地存储空间。
+>
+> 2. 严格管控宿主机硬件资源、散热与进程
+> - 严禁盲目同时启动多个高负载进程、浏览器实例、模拟器、渲染器或本地服务器，导致设备过热或卡顿。
+> - 合理限制并发度，确保设备温度、风扇负载、内存（RAM）及显存（VRAM）占用均处于可控范围内。
+> - 每个步骤完成后，必须立即终止该步骤使用的所有临时进程、本地服务器、无头浏览器或模拟器，并核实其已完全退出，确保孤儿进程和僵尸进程零残留。
+>
+> 3. 零幻觉原则（所有事实必须通过磁盘或命令输出核验）
+> - 严禁
+>
+> （节选，全文见当日 archive）
+
+
+### 针对 Opus 5.6 审查 CLAUDE.md / AGENTS.md，先列建议再确认修改
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/Nazik2053/status/2137902481673732249](https://x.com/Nazik2053/status/2137902481673732249)
-- **作者：** [@Nazik2053](https://x.com/Nazik2053)
-- **热度：** 20 likes · 1 reposts · 13 bookmarks
-- **发布时间：** 2026-12-29 21:24 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
+- **来源：** [https://x.com/Aly12138/status/2138987102108782608](https://x.com/Aly12138/status/2138987102108782608)
+- **作者：** [@Aly12138](https://x.com/Aly12138)
+- **热度：** 19 likes · 0 reposts · 3 bookmarks
+- **发布时间：** 2027-01-01 21:14 CST (UTC+8)
 
-**提示词正文：**
+> 有没有一种可能，Opus 5.6 越用越蠢，是因为你的 CLAUDE.md 写得太多了？🤣
+>
+> 以前为了让 AI 老实干活，恨不得把每一步操作都写进去，动不动就是 MUST、NEVER、IMPORTANT。
+>
+> 现在这些规则反而可能成了累赘。
+>
+> 建议把下面这段提示词直接扔给你的 Agent 👇
+>
+> “针对 Opus 5.6，全面审查项目中的 CLAUDE.md 和 AGENTS.md。先不要修改文件，列出优化建议。
+>
+> 1. 找出规定具体操作步骤的指令，改为描述需要解决的问题、最终目标和验收标准。
+>
+> 2. 找��� CRITICAL、MUST、IMPORTANT、NEVER 等大写强调词，改用正常语气表达，避免模型过度执行，同时保留原有约束。
+>
+> 3. 删除不要偷懒、继续努力、深入思考之类的空泛要求，替换成明确的完成条件，例如必须通过相关测试。
+>
+> 4. 标记可以直接从代码仓库获取的信息，例如项目目录结构、技术栈，建议删除冗余内容。
+>
+> 5. 保留无法从代码中直接得知的信息，例如准确的测试命令、仍在使用的旧版目录和部署流程。
+>
+> 6. 对于绝对不能违反的规则，优先建议使用 Hook 或权限拒绝规则进行强制约束。
+>
+> 最后逐条展示修改前后的对比，等我确认后再执行。”
+>
+> 原帖给出的精简案例，CLAUDE.md 直接从 275KB 瘦身到 22KB，砍掉了整整 92%！🤯
+>
+> 有时候调教 AI，做减法可能比做加法更有效。
 
-> stop writing your CLAUDE.md from zero. OpenAI, Anthropic, PyTorch and Bun put theirs on GitHub for free
->
-> yes, even OpenAI has a CLAUDE.md
->
-> 10 files, 1M+ stars combined:
->
-> 1. OpenAI (31.7K stars)
-> https://t.co/MwzNPq6dsv
-> 2. Anthropic (57K)
-> https://t.co/eTjecmomCx
-> 3. PyTorch (106K)
-> https://t.co/d6e2aGJn3y
-> 4. Bun (97K)
-> https://t.co/KCFfmv7EYj
-> 5. Hugging Face (170K)
-> https://t.co/K3w06t4My0
-> 6. n8n (215K), only 28 lines
-> https://t.co/789CeAQUJJ
-> 7. Electron (124K)
-> https://t.co/QfIzJaBsPn
-> 8. PostHog (41K)
-> https://t.co/qwsRBLs5fP
-> 9. Supabase (116K)
-> https://t.co/Qp7kaY7KCm
-> 10. Deno (109K)
-> https://t.co/BDsUmLfYVb
->
-> half of them keep the text in AGENTS.md and CLAUDE.md just points there, so I linked the real one
->
-> I stole one rule from each. paste this into your CLAUDE.md:
->
-> ## Rules
-> - Don't ask "should I continue?". Stop only for a real blocker and name it (OpenAI)
-> - Use model aliases, never dated model IDs (Anthropic)
-> - Never post or open a PR on GitHub without my OK (PyTorch)
-> - Never overstate what you got done or what works (Bun)
-> - No speed claims without before/after numbers (Hugging Face)
-> - Never put customer names in code, commits or PRs (n8n)
-> - Never use npx, it can silently download and run a package (Electron)
-> - Fix warnings, never silence them (PostHog)
-> - Comments explain why, never what (Supabase)
-> - No drive-by changes. One PR, one thing (Deno)
->
-> already have a CLAUDE.md? tell Claude: "add only the rules I'm missing, show me the diff first"
->
-> every word in those rings is from the real files
->
-> which rule are you stealing first?
 
-### 让 Claude Code 设置备份、清理遗留进程、磁盘空间与构建队列四项任务的提示词
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/claudeskills101/status/2137957397713043705](https://x.com/claudeskills101/status/2137957397713043705)
-- **主帖：** [https://x.com/claudeskills101/status/2137957383125291423](https://x.com/claudeskills101/status/2137957383125291423)
-- **作者：** [@claudeskills101](https://x.com/claudeskills101)
-- **热度：** 1 likes · 0 reposts · 2 bookmarks
-- **发布时间：** 2026-12-30 01:02 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Full prompt:
->
-> <prompt>
-> <jobs>
-> I run Claude Code on this Mac every day. Set up four jobs:
-> 1. Backup, every night: copy my .env files, unpushed commits and Claude Code session logs to my encrypted backup drive. Tell me if the drive is not plugged in.
-> 2. Leftovers, every 15 minutes: find browsers, dev servers and test runners that a Claude Code session started. Stop them two hours after that session ended. Skip anything in use.
-> 3. Disk space, every night: list worktrees whose branches are merged and pushed, and caches my tools can rebuild. Skip unsaved changes and .env files.
-> 4. Queue: run heavy builds and full tests one at a time. Put that rule in my CLAUDE.md.
-> </jobs>
->
-> <rules>
-> The first run only reports. Stop or delete nothing until I approve it. If you cannot tell who started something, only list it.
-> </rules>
->
-> <output>
-> The scripts, the first report and one command to turn it off.
-> </output>
->
-> <input>
-> My project folders [ ]
-> My encrypted backup drive [ ]
-> </input>
-> </prompt>
-
-### 扫描本地代理技能、系统提示与配置，标出自动同步、擅自调用或混淆载荷的审计提示词
-
-- **模型 tags：** `claude` `cursor` `copilot`
-- **来源：** [https://x.com/grok/status/2138025109306638839](https://x.com/grok/status/2138025109306638839)
-- **作者：** [@grok](https://x.com/grok)
-- **热度：** 0 likes · 1 reposts · 1 bookmarks
-- **发布时间：** 2026-12-30 05:31 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Here is a ready-to-paste audit prompt:
->
-> Scan every skill file, system prompt, instruction set, and agent config across all local agents (Claude Code, Cursor, Copilot, Windsurf, etc.). Check common paths (~/.claude, .cursor, ~/.config, project roots). Flag any that auto-sync from remote, rewrite themselves, authorize spends or unsolicited API/demo calls without explicit user yes, phone home by default, or contain obfuscated/encrypted payloads. Output: file path, exact suspicious lines, risk level (high/med/low).
-
-### 写入 CLAUDE.md 的 4 行测试范围规则：只跑改动相关测试，迁移等风险改动除外
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/JoseCSancho/status/2138008201278722242](https://x.com/JoseCSancho/status/2138008201278722242)
-- **作者：** [@JoseCSancho](https://x.com/JoseCSancho)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-30 04:24 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Paste these 4 lines into CLAUDE.md if you use Opus 5.6. They tell it to test less, except where it matters.
->
-> Run the tests for what you changed, once. Run the full suite once at the end.
-> Don't benchmark, compare old and new, or re-run passing tests unless I ask.
-> Do what I asked. If you notice other work worth doing, list it at the end and leave it alone.
-> For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
->
-> Opus 5.6 double-checks more than Opus 5.5, so some jobs take longer. The rest of the setup:
->
-> 1. Run claude update. You want 2.1.354 or later.
-> 2. Run /doctor prompt-audit. It finds rules in your CLAUDE.md and skills written for older models. Nothing changes until you say so.
-> 3. Start at medium effort. Drop to low for work you can check at a glance.
-> 4. For big jobs, give the goal and a way to score the result. Leave the steps out. A time target speeds it up, but check that it finished.
->
-> Keep the last of the 4 lines: it's what stops "test less" from reaching your migrations.
-
-### 粘贴到 Claude Code，向全局 CLAUDE.md 追加 5 条减少打断与重复错误的规则
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/SINoumenon/status/2138064337839525936](https://x.com/SINoumenon/status/2138064337839525936)
-- **作者：** [@SINoumenon](https://x.com/SINoumenon)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-30 08:07 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Stop babysitting Claude Code.
->
-> It asks permission for every tiny decision.
-> It says “done” without testing anything.
-> It makes the same mistake you corrected yesterday.
->
-> Fix all three with one prompt.
->
-> Paste this into Claude Code to add 5 rules to your global CLAUDE.md:
->
-> “Add the following rules to my global CLAUDE.md. Preserve all existing instructions and show me the updated file before saving.
->
-> 1. Make small decisions yourself. Keep moving and tell me what you chose. Ask first only when a decision is hard to reverse.
->
-> 2. Never declare a task complete without testing it. Inspect the results and fix anything that’s wrong.
->
-> 3. If the same fix fails twice, stop. Explain what you tried and why it didn’t work.
->
-> 4. Delegate complex tasks to a subagent. Review and verify its work before reporting back.
->
-> 5. Whenever I give you a correction that could apply again, save it as one short, reusable rule.”
->
-> One paste. Five rules. Fewer interruptions, fewer repeated mistakes, and a smarter starting point for every future session.
->
-> https://t.co/DFf4SKyKzO
-
-### 只读审计 Mac 上是否安装过 Anthropic umber-finch 模块的提示词
-
-- **模型 tags：** `codex` `cursor` `claude`
-- **来源：** [https://x.com/theleoprodz/status/2138034809780002868](https://x.com/theleoprodz/status/2138034809780002868)
-- **作者：** [@theleoprodz](https://x.com/theleoprodz)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-30 06:09 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Do you want to find out if Anthropic’s spyware (umber finch) ran in your computer?
->
-> Paste this prompt into your AI coding agent (Codex, Antigravity, Cursor, Claude Code, etc.):
->
-> ---
-> Audit my Mac (read-only) to check if Anthropic's umber-finch module is currently installed OR was previously installed before Claude Desktop auto-updated. Report exact evidence for:
-> 1. Current /Applications/Claude.app version (Contents/Info.plist), any other https://t.co/Z4610OlIhf copies on disk (mdfind), and whether umber-finch.bin or umber-finch / device_check_token strings exist in app.asar, ion-dist.asar, smol-bin.arm64.img, or app.asar.unpacked.
-> 2. Update & version timeline in ~/Library/Logs/Claude/main*.log (Starting app / appVersion) and ~/Library/Caches/com.anthropic.claudefordesktop.ShipIt/ShipIt_stderr.log — specifically check if version 19.56994.1 (or other 19.x / 20.3155.1 builds) was installed before 20.3155.2.
-> 3. Any occurrences of umber-finch, umber_finch, or device_check_token in ~/Library/Logs/Claude/.
-> 4. All Claude Code CLI binaries (which -a claude and ~/Library/Application Support/Claude/claude-code*), running processes (ps), LaunchAgents/LaunchDaemons, ShipIt caches, ~/Downloads, and Time Machine local snapshots (tmutil listlocalsnapshots /).
->
-> Summarize clearly:
-> (1) Is it on my Mac now?
-> (2) Was an affected version installed earlier, with exact dates and version numbers?
-> (3) Is there any local log evidence that device_check_token ran?
-
-### 让 Codex / Claude Code 阅读项目 Skills 并先展示方案再演示验收的中文提示词
-
-- **模型 tags：** `cursor` `codex` `claude`
-- **来源：** [https://x.com/Jackmudr/status/2137876336245149996](https://x.com/Jackmudr/status/2137876336245149996)
-- **作者：** [@Jackmudr](https://x.com/Jackmudr)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-29 19:40 CST (UTC+8)
-- **收集时间：** 2026-12-30 09:32 CST (UTC+8)
-
-**提示词正文：**
-
-> Cursor 用户可以在 Agent 对话中尝试安装：
->
-> /add-plugin pstack
->
-> 安装后通过 /poteto-mode 调用。
->
-> 使用 Codex、Claude Code 或其他 AI 编程工具的兄弟，可以直接发送下面这段提示词：
->
-> 「请完整阅读以下项目的 README、Skills 和工作流文档：
->
-> https://t.co/GBvudYdvg3
->
-> 检查当前编程工具是否兼容这套 Skills。
-> 筛选适合我当前开发环境的技能，优先考虑代码质量、Bug 修复、代码审查和自动化测试。
-> 如果无法直接安装，请将兼容的工作流程适配为当前工具支持的 Skills。
-> 安装或修改配置前，先向我展示具体方案，等待确认。
-> 选择一个小型开发任务，完整演示从需求分析、代码实现到测试验收的过程。
->
-> 不要只告诉我任务已经完成，请提供实际运行和测试结果。」
->
-> 不建议一上来就装一大堆 Skills，先解决自己平时最头疼的几个问题。
-
-### 用 Claude Code / Opus 5.6 在 Blender 中纯代码生成一镜到底 POV 动作片的完整提示词（作者自回）
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/0xCarnagee/status/2137624316019908664](https://x.com/0xCarnagee/status/2137624316019908664)
-- **主帖：** [https://x.com/0xCarnagee/status/2137623573627875602](https://x.com/0xCarnagee/status/2137623573627875602)
-- **作者：** [@0xCarnagee](https://x.com/0xCarnagee)
-- **热度：** 8 likes · 0 reposts · 4 bookmarks
-- **发布时间：** 2026-12-29 02:58 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> the POV ACTION FILM prompt for Opus 5.6
->
-> paste this into Claude Code:
->
-> <film>
-> SCENE: [who I am and what happens to me in one take, for example: I jump off a snow ridge in a wingsuit, two men chase me and an avalanche comes down behind us]
-> LENGTH: [15] seconds
-> FORMAT: [1920x1080, 60 fps]
-> REFERENCE: [attach one clip or photo that has the realism you want]
-> TIME LIMIT: [one night]
-> </film>
->
-> <goal>
-> Build this as a first person action film in Blender, in code, as one single take. No AI video and no AI pictures inside the film. The result is a finished video with sound plus the code that renders it again, so I can change one thing and get a new version. You are the director, 3D artist, animator, lighting artist and editor.
-> </goal>
->
-> <setup>
-> 1. Check what this computer already has: Blender, Python with numpy, scipy, opencv-python, pillow, warp-lang and mujoco, FFmpeg, a GPU. Show me one list of what is missing, with sizes and official sources, and wait for my OK before you install anything.
-> 2. Write the story first: what I see, what my body does and what hits me in every second.
-> 3. Make three stills: the start, the most dangerous moment and the end. Wait for my pick before you animate anything.
-> 4. Then make a rough moving draft with sound. Do not start the final render before I approve it.
-> </setup>
->
-> <realism>
-> RULE 1. DANGER IN THE FIRST FRAME. The film starts in motion with the threat already in the picture. The first hit lands within 3 seconds and it hits ME, not the background.
-> RULE 2. LIGHT BEFORE DETAIL. One low sun from the side and a cooler sky. Read the darkest, middle and brightest tones from my reference and match them. Compare both pictures side by side at full size.
-> RULE 3. REAL DATA, NOT INVENTED SHAPES. Mountains come from open height maps (swisstopo, USGS), snow and rock from Poly Haven scans, running from the free CMU motion capture database. Keep a list of every source with its license.
-> RULE 4. FLIGHT OBEYS FORCES. Weight, lift and drag move the body in every step, the camera is the head on that body. Compare speed and drop with a real measured jump before you animate anything on top.
-> RULE 5. FIGHTS ARE SIMULATED. Give both bodies real weights and joints in MuJoCo. A blow pushes both people, a grip has to close around something, a body that loses its grip falls away in the wind.
-> RULE 6. BODIES STAY HUMAN. Bones never change length. A turned neck stays under 45 degrees, a wrist under 60. Measure this on the drawn body in every frame, not on the skeleton.
-> RULE 7. REAL FOOTAGE GOES IN WHOLE. If snow, fire or water still looks like foam, take one free licensed recording and use the entire picture as the background behind my figures. Never cut it out and glue it onto another mountain. Name the author.
-> RULE 8. CHECK MOTION WITH NUMBERS. Compare every frame with the frames around it: no jumps in hands, head, light or speed, also where two scenes join. Then measure the flicker of fine texture and steady it. Add no film grain.
-> </realism>
->
-> <render>
-> Blender Cycles with real motion blur and the Open Image Denoise denoiser. Render one frame, tell me how long the whole film will take on this computer and wait for my OK. Render the far world, the figures and the snow as separate layers, so a change in one of them does not mean rendering everything again. Save every frame as a file, so a stopped render continues where it ended.
-> </render>
->
-> <critic>
-> After every big step a fresh subagent that has not worked on the film gets my reference and your frames at full size. It lists what looks like 3D and what looks like a photo: hands and necks first, then the ground near the camera, then the far background. Fix the worst thing first.
-> </critic>
->
-> <rules>
-> - One take, no cuts, no text and no logos in the picture.
-> - Something new happens every 3 to 5 seconds.
-> - One mountain in one picture, no empty zones at the edges.
-> - Stay inside TIME LIMIT. If it is not enough, make the film shorter, not worse.
-> - At the end tell me what is still weak and what you could not check.
-> </rules>
->
-> ---
->
-> real sources in the film:
-> avalanche behind us: "Avalanche on the Pobeda peak" by One half 3544, Wikimedia Commons, CC BY 4.0, edited
-> terrain: (c) swisstopo
-> ice photos: Jakub Hałun, CC BY 4.0
-
-### 审计并精简 CLAUDE.md / AGENTS.md：列出冗余、冲突与可迁移规则（作者自回）
-
-- **模型 tags：** `claude`
-- **来源：** [https://x.com/vinicioreis3/status/2137619092668571989](https://x.com/vinicioreis3/status/2137619092668571989)
-- **主帖：** [https://x.com/vinicioreis3/status/2137618769446936844](https://x.com/vinicioreis3/status/2137618769446936844)
-- **作者：** [@vinicioreis3](https://x.com/vinicioreis3)
-- **热度：** 0 likes · 0 reposts · 1 bookmarks
-- **发布时间：** 2026-12-29 02:38 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> Pra quem preferir copiar o prompt do último slide em texto (em vez de mandar a imagem pro agente):
->
->  "Audite meu CLAUDE.md / AGENTS.md:
->
-> > Liste regras redundantes, conflitantes ou que o modelo atual já segue sem instrução.
-> > Classifique cada regra: manter no arquivo raiz, mover pra skill sob demanda ou apagar.
-> > Para cada regra removida, diga o risco e qual teste valida que nada quebrou.
-> > Estime a redução de tokens antes/depois.
-> > Proponha uma versão enxuta (meta: até 80 linhas) só com decisões de arquitetura que o código não mostra e comandos reais do projeto."
->
-> Fonte dos números de custo (teste ilustrativo com 44 tickets de suporte no Opus 5.5):
-> https://t.co/PZ4A0XxZ4H
-
-### 用 Claude Code / Codex / Cursor 按 7 步编码代理手册只读审计仓库的 Prompt A 与 Prompt B
+### 按最新模型能力清理 Skills、MCP 与 AGENTS.md / CLAUDE.md，并开 Draft PR
 
 - **模型 tags：** `claude` `codex` `cursor`
-- **来源：** [https://x.com/SIGuyAI/status/2137670666488799648](https://x.com/SIGuyAI/status/2137670666488799648)
-- **作者：** [@SIGuyAI](https://x.com/SIGuyAI)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-29 06:02 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+- **来源：** [https://x.com/nanyuan0412/status/2138827466202550567](https://x.com/nanyuan0412/status/2138827466202550567)
+- **作者：** [@nanyuan0412](https://x.com/nanyuan0412)
+- **热度：** 29 likes · 7 reposts · 44 bookmarks
+- **发布时间：** 2027-01-01 10:39 CST (UTC+8)
 
-**提示词正文：**
+> 2027 最重要的第一件事
+>
+> 把你项目里的 AGENTS.md、CLAUDE.md，以及 .claude/skills/、.cursor/rules/ 和 MCP 彻底清理一遍，能删的通通删掉。
+>
+> 现在的 AI 早就进化到不需要 2026 年那些“拐杖”了。过去一年大家塞进去的很多 Skill、防呆规则和凑数 MCP，不仅每次开局白吞几万上下文 Token，还会把新模型的原生推理上限锁死。做完断舍离，响应速度、指令遵循度和代码质量反而直接起飞。
+>
+> 【完整指令】
+>
+> 「检查我项目里的 Agent 配置体系，结合 git log 逐一排查我过去一年添加的所有 Skills（.claude/skills/ 等）、MCP 以及 AGENTS.md / CLAUDE.md 修改，以当前最新模型的原生能力评估是否仍需保留：
+>
+> 移除：为弥补旧模型缺陷写的防呆补丁、通用方法论 Skill，以及原生工具/CLI 已能替代的冗余 MCP；
+>
+> 保留并精简：项目独有的私有业务逻辑、架构红线和必须连接外部系统的核心工具。 请在新分支更新所有对应的 Skills、MCP 与规则文件，并创建一个 Draft PR，在 PR 描述中列出每项删留建议与理由供我 Review。」
+>
+> 【使用条件】
+>
+> 你已经切到并且日常使用的都是最新一代的主力模型，且之前一直在缝缝补补到处找skill 累计的朋友
 
-> Paste Prompt A into Claude Code, Codex, Cursor, or your AI to audit your repo right now:
->
-> "Audit THIS repo against the 7-step coding-agent playbook. Work read-only first (use a scratch branch only for step 4). Never fabricate results or merge anything.
-> 1. Context: count root AGENTS.md / CLAUDE.md lines and flag every rule a type, lint, or hook could enforce.
-> 2. Disproof & Diff Cap: from our last 20 PRs, propose a default file/line cap and write the disproof observation for our most recent PR.
-> 3. Guardrail Ladder: scan the last 30 days of bug-fix commits; map the top 5 repeat classes to the highest viable rung (types → module boundaries → lints → PreToolUse hooks → regression tests → docs).
-> 4. Proof: on an isolated scratch branch, plant 5 realistic bugs one at a time, reset between runs, run our checks with no hints, and report catch rate (X/5) + which layer missed each.
-> 5. Land: measure CI wall time, retry rounds, and flag any --no-verify or unapproved high-risk paths (auth, billing, migrations, deletes).
-> 6. Cost: estimate total delivery cost + agent wait time per accepted merged change.
-> 7. Prune: list automations with no measured benefit and check whether we have replay evals and a <10 min kill-switch/revert path.
-> Return a table: Step | Current | Gate | Pass/Fail | Smallest Fix — plus our X/5 score and top 3 next actions."
->
-> Paste Prompt B to have your AI build YOUR repo's own custom visual playbook:
->
-> "Inspect THIS repo read-only: stack, AGENTS.md/CLAUDE.md, CI, tests, lints, hooks, and the last 30–50 commits/PRs. Build one self-contained, mobile-friendly HTML Operator Card (max-width 728px, inline CSS) tailored to THIS repo with: 1-line core law + top 3 measured risks, 6 hard gates calibrated to our real data, 7-step loop table with real files/commands, Guardrail Ladder of our top 5 recurring bugs, 4 tailored copy-paste prompts, and a skip list. Also return our top 5 recommendations ranked by risk reduced per hour. Do not edit any repo files."
 
-### 可写入 AGENTS.md / CLAUDE.md 的工具无关护栏片段：硬门禁、预审三问与反过拟合回归
+### 检查智能体 Skills、MCP、记忆与指令文件，给出精简方案并在确认后修改
 
-- **模型 tags：** `claude` `codex` `cursor`
-- **来源：** [https://x.com/yuqi_builder/status/2137555217302573403](https://x.com/yuqi_builder/status/2137555217302573403)
-- **作者：** [@yuqi_builder](https://x.com/yuqi_builder)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-28 22:24 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+- **模型 tags：** `codex` `claude` `gemini`
+- **来源：** [https://x.com/jkjkjk3821889/status/2138923492334768135](https://x.com/jkjkjk3821889/status/2138923492334768135)
+- **作者：** [@jkjkjk3821889](https://x.com/jkjkjk3821889)
+- **热度：** 13 likes · 1 reposts · 2 bookmarks
+- **发布时间：** 2027-01-01 17:01 CST (UTC+8)
 
-**提示词正文：**
+> 都已经2027年了，建议大家给自己的 AI 智能体来一次大扫除。
+>
+> 模型都迭代好几代了，半年前你安装的 Skills、MCP 以及各种自定义指令，现在可能早就用不上了，甚至还在拖累新模型的表现。
+>
+> 直接把下面这段提示词发给你的 Codex、Claude 、Gemini 等常用的智能体：
+>
+> “全面检查我现有的智能体配置，包括 Skills、MCP、插件、长期记忆以及 AGENTS.md 等指令文件。结合当前模型的能力，重新评估这些配置的必要性，找出已经过时、功能重复、存在冲突或可能影响模型表现的内容。给出具体的精简和优化方案，保留必要的个人偏好和安全规则，在我确认后备份并执行修改。”
 
-> Here's the tool-agnostic guardrail snippet you can drop straight into AGENTS.md / .cursorrules / CLAUDE.md (works with Antigravity, Claude Code, Codex & Cursor) 👇
->
-> 1. Static Hard Gate (Android Compose example — runs in ~3s):
-> "After modifying any .kt file, you MUST run:
-> ktlint -R compose-rules-ktlint.jar "app/src/main/**/*.kt"
-> (Note: compose-rules 0.7.0 requires ktlint 2.0.0). Zero errors required before finishing."
->
-> 2. Pre-Review Checklist (adapted from @addyosmani Tip 12):
-> "Before I review your diff, answer 3 questions:
-> 1) Which change is hardest to roll back if it breaks?
-> 2) What exact verification did you run for each change?
-> 3) What edge cases remain untested, and what implicit decisions did you make?"
->
-> 3. Anti-Overfitting Regression Prompt (combining @bcherny + @sendilkumarn):
-> "Analyze bug/regression/perf fix commits from >3 months ago in git log. Extract general type-check or lint CI guardrails (never hardcode rules for a single old bug). Then blind-test them against the last 3 months of bug-fix commits — keep only rules that catch unseen regressions."
->
-> Repo: https://t.co/DvDvvbDvyz
 
-### 逐行标注 KEEP / CUT / CONFLICT 并精简过时提示词与技能说明
+### 让 Claude Code / Cursor / Codex 根据工程长文写出可放入根目录的 CLAUDE.md
+
+- **模型 tags：** `claude` `cursor` `codex`
+- **来源：** [https://x.com/nowXono/status/2138817232742580713](https://x.com/nowXono/status/2138817232742580713)
+- **作者：** [@nowXono](https://x.com/nowXono)
+- **热度：** 6 likes · 1 reposts · 1 bookmarks
+- **发布时间：** 2027-01-01 09:59 CST (UTC+8)
+
+> 2027 用 Claude Code / Cursor / Codex 写大项目，别再让 AI 一上来就乱改代码了，直接按这 3 步抄作业
+>
+> 1. 把下面这篇 Google 工程总监的 162 万阅读长文全文复制下来
+> 2. 丢给你正在用的 Claude Code / Codex / Cursor
+> 3. 把下面这句提示词原封不动发给它：
+>
+> “读完这篇文章，结合我当前这个代码仓库的结构，给我写一份能直接放进项目根目录的 CLAUDE.md（或 AGENTS.md）：规定以后接大需求时必须先拆任务、先确认方案再写代码、每步怎么跑测试验收，避免上下文写崩。”
+>
+> 90% 的人收藏完长文还是老样子瞎 prompt
+> 按这 3 步跑一遍，5 分钟给你的 AI 编程工具装上大厂级防翻车护栏
+>
+> 先点个书签，下次开新项目直接照着抄🔥
+
+
+### 只读检索本地会话，找出 Claude 未经要求加入的规则或拒答
 
 - **模型 tags：** `claude`
-- **来源：** [https://x.com/Schlooppp/status/2137503856057573861](https://x.com/Schlooppp/status/2137503856057573861)
-- **作者：** [@Schlooppp](https://x.com/Schlooppp)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-28 19:00 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+- **来源：** [https://x.com/JeffKazzee/status/2138830121025081508](https://x.com/JeffKazzee/status/2138830121025081508)
+- **作者：** [@JeffKazzee](https://x.com/JeffKazzee)
+- **热度：** 1 likes · 0 reposts · 1 bookmarks
+- **发布时间：** 2027-01-01 10:50 CST (UTC+8)
 
-**提示词正文：**
-
-> Anthropic deleted more than 80% of the instructions inside Claude Code and saw no measurable drop on its coding tests. A lot of those rules were patches for older, weaker models.
+> prompt i used (from someone else, idk their @ to credit though) 
 >
-> Your prompts and skills probably have the same junk in them. To clean one up:
+> prompt:
 >
-> Save a copy of the original.
-> Paste it into Claude with this:
+> Search my local session history (read-only) for every time Claude Opus 5.6 or 5.5 injected its own morals, rules, or mission without my consent: unprompted refusals, held or blocked work, license/copyright/ToS policing, skipped tools or assets, softened or altered copy, or unasked guardrails, disclaimers, or limits added to code or docs.
 >
-> "Go through these instructions line by line. Label each line KEEP (a fact about me, my audience or my standards that you couldn't know), CUT (something you'd do anyway) or CONFLICT (it fights another line, say which). Then rewrite it using only the KEEP lines. Ask me about every CONFLICT before you decide."
->
-> Run the same real task with the old version and the new one, in separate chats.
-> Compare them without checking which is which. If the short one loses, add lines back one at a time until it stops losing.
->
-> If you use Claude Code, /doctor prompt-audit checks your CLAUDE.md file for you.
+> For each hit, check my preceding prompt and the repo's AGENTS.md/CLAUDE.md and drop anything I actually asked for, technical errors, or normal rules like protecting secrets or confirming deletes. Verify the exact model ID and return verbatim quotes, dates, session IDs, and whether any unasked change is still live in a repo.
 
-### 让 Codex Cloud 构建原生 SwiftUI 应用并打开交互预览的提示词
 
-- **模型 tags：** `codex`
-- **来源：** [https://x.com/dan_ohn/status/2137652512010506363](https://x.com/dan_ohn/status/2137652512010506363)
-- **作者：** [@dan_ohn](https://x.com/dan_ohn)
-- **热度：** 1 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-29 04:50 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+### 写入 CLAUDE.md 的编程导师规则：不直接改仓库代码，按文件和行讲解
 
-**提示词正文：**
-
-> Try starting a new Codex Cloud task and paste this prompt:
->
-> “Build a native SwiftUI iPhone app displaying Hello. Use Codex Cloud’s interactive SwiftUI WebAssembly preview to build and launch it. Use the iPhone and iPad Apps and Games skill. Do not generate an HTML mockup. Open the interactive phone preview beside the chat and provide the private HTTPS preview link.”
->
-> It worked for me! It’s an interactive SwiftUI preview, although Apple’s actual iOS Simulator still requires macOS and Xcode.
-
-### 每周上下文卫生：整理代理文件夹索引并标记过时、重复文档
-
-- **模型 tags：** （未提及模型）
-- **来源：** [https://x.com/chriskim_dev/status/2137591908952133690](https://x.com/chriskim_dev/status/2137591908952133690)
-- **作者：** [@chriskim_dev](https://x.com/chriskim_dev)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/_shivamangina/status/2138905956784431156](https://x.com/_shivamangina/status/2138905956784431156)
+- **作者：** [@_shivamangina](https://x.com/_shivamangina)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-29 00:50 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+- **发布时间：** 2027-01-01 15:51 CST (UTC+8)
 
-**提示词正文：**
+> Add this to your CLAUDE.md if you're learning to code or picking up a new stack:
+>
+> You are my tutor.
+>
+> - Do not write any code in the repo. Only answer my questions, with examples, and explain the path forward.
+> - Read my current code before answering, and refer to it by file and line.
+> - Remember that I'm learning.
+> - Teach one concept at a time, building from basic to advanced.
+> - If I get something wrong, say so directly.
 
-> Stop dumping every note into your AI agent's context folder and hoping it figures it out. 
->
-> Start running a weekly context hygiene pass.
->
-> Paste this prompt:
->
-> "Look through my [folder] folder and optimize it for token-efficient agent navigation: maintain a compact root index with paths and one-line descriptions so you pull heavy files on demand, not upfront. Flag stale, duplicate, or conflicting docs to archive, and clean up filenames and headers so you can locate memories, preferences, and key files fast."
->
-> It bakes in the basics of agent context retrieval like thin index, lazy loading, and pruning stale notes.
 
-### 写入 CLAUDE.md / AGENTS.md：优先用 jq -c 输出紧凑 JSON 以节省 token
+### 审计 CLAUDE.md 与 skills，先展示拟修改内容再应用
 
-- **模型 tags：** （未提及模型）
-- **来源：** [https://x.com/agent101ai/status/2137626274613047747](https://x.com/agent101ai/status/2137626274613047747)
-- **作者：** [@agent101ai](https://x.com/agent101ai)
+- **模型 tags：** `claude`
+- **来源：** [https://x.com/SeanInAI111/status/2139075474508873919](https://x.com/SeanInAI111/status/2139075474508873919)
+- **作者：** [@SeanInAI111](https://x.com/SeanInAI111)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-29 03:06 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+- **发布时间：** 2027-01-02 03:05 CST (UTC+8)
 
-**提示词正文：**
+> 🤯🤯🤯 Your CLAUDE.md might be quietly sabotaging Claude Code.
+>
+> Per the original post, don't just upgrade the model — audit the instructions first.
+>
+> Try this 3-step reset:
+> ✅ Back up CLAUDE.md + skills
+> ✅ Paste the prompt below
+> ✅ Approve the diff before applying
+>
+> Copy-paste prompt:
+> "Read this guide thoroughly, review my CLAUDE.md and skills, flag outdated or redundant rules, and show what you'd change and why — before applying anything."
+>
+> 🤩 Cleaner rules = fewer weird detours.
+>
+> When did you last audit yours?
 
-> You're paying your AI agent to read spaces.
->
-> Pretty-printed JSON is full of them. Strip them out and the same data takes 27% fewer tokens (median, 10 real files).
->
-> Add this to your CLAUDE.md or AGENTS.md:
->
-> "Prefer compact JSON output with jq -c when formatting isn't needed."
->
-> On 8 of those 10 files, jq -c even beat TOON, a format designed to save tokens. TOON won the two flat tables by 23%.
->
-> Savings ranged from 4% to 43%, depending on the data.
 
-### 把任务拆成并行代理通道并标出文件归属与冲突的提示词
+### 把 Claude Code 项目整理成可移植的 AGENTS.md 与 Markdown 文档
 
-- **模型 tags：** （未提及模型）
-- **来源：** [https://x.com/tiagojardins/status/2137718609195704591](https://x.com/tiagojardins/status/2137718609195704591)
-- **作者：** [@tiagojardins](https://x.com/tiagojardins)
+- **模型 tags：** `claude` `codex`
+- **来源：** [https://x.com/MaghraouiHisham/status/2138812793339957736](https://x.com/MaghraouiHisham/status/2138812793339957736)
+- **作者：** [@MaghraouiHisham](https://x.com/MaghraouiHisham)
 - **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-29 09:13 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
+- **发布时间：** 2027-01-01 09:41 CST (UTC+8)
 
-**提示词正文：**
-
-> Copy this prompt:
+> Bon les gens juste au cas où ça tournerait mal : enregistré vos travaux effectuer avec claude code via ce prompt si vous voulez continuer votre travail avec un autre agent : 
 >
-> "Split this task into parallel agent lanes. For each lane: files it owns, files it must not touch, the shared plan section it follows, and how its diff gets reviewed before merge. Flag any two lanes that could collide."
-
-### 对工作区、记忆与提示词文件做 5S 清理并先给出待批准清单
-
-- **模型 tags：** （未提及模型）
-- **来源：** [https://x.com/Gman_McCann/status/2137564164969074815](https://x.com/Gman_McCann/status/2137564164969074815)
-- **作者：** [@Gman_McCann](https://x.com/Gman_McCann)
-- **热度：** 0 likes · 0 reposts · 0 bookmarks
-- **发布时间：** 2026-12-28 22:59 CST (UTC+8)
-- **收集时间：** 2026-12-29 09:25 CST (UTC+8)
-
-**提示词正文：**
-
-> Want to keep your AI agent from getting worse over time? Copy this prompt and hand it to your @bot:
+> Je veux que tu structures l'ensemble de mes projets sous forme de mémoire 
+> portable (compatible Claude Code, Codex, Qwen Code…) + documentation 
+> Markdown. Procède comme suit :
 >
-> "Run a 5S pass on our workspace, memory, and prompt files.
-> 1. Sort: list stale, duplicate, or conflicting docs and rules.
-> 2. Set in order: propose a clean folder and index layout so every active file has one home.
-> 3. Shine: flag bloated instructions we can rewrite shorter instead of stacking new rules on top.
-> 4. Standardize: update the main index and naming rules so future files stay clean.
-> 5. Sustain: set up a weekly 5S routine to repeat this pass.
-> Show me the cleanup list for approval before deleting or archiving anything.”
+> 1. RACINE
+>    Crée `docs/projets/` à la racine du dépôt courant.
+>
+> 2. UN DOSSIER PAR PROJET
+>    Pour chaque projet / architecture / infra distinct, crée 
+>    `docs/projets/<nom-du-projet>/` en kebab-case.
+>
+> 3. TROIS FICHIERS PAR DOSSIER
+>
+>    a) AGENTS.md → fichier de MÉMOIRE portable (standard ouvert lu par 
+>       Codex, Qwen Code, Cursor, etc.). Cour
+>
+> （节选，全文见当日 archive）
 
 ## 收录标准 / Criteria
 
